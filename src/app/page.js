@@ -1,0 +1,358 @@
+import Image from "next/image";
+import CalCalendar from "@/components/cal";
+
+export default function Page() {
+  return (
+    <main>
+      <section className="relative min-h-screen overflow-hidden bg-neutral-950 text-white">
+        <div className="absolute inset-0">
+          <Image
+            src="/hero.png"
+            alt=""
+            fill
+            priority
+            className="object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-black/60" />
+        </div>
+
+        <div className="relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10 xl:px-24">
+          <img
+            src="/logo.svg"
+            alt="Logo de l'école"
+            className="absolute right-0 top-0 h-12 w-auto brightness-0 invert lg:h-22 m-8"
+          />
+
+          <div className="mt-auto w-full pb-6 sm:pb-8 lg:pb-10">
+            <div className="w-full">
+              <p className="mb-5 uppercase text-white/80">
+                Vous êtes de Genève et vous avez toujours rêvé d’apprendre à
+                peindre ?
+              </p>
+
+              <h1 className="lg:max-w-1/2 text-2xl font-extralight leading-[1.05] tracking-tight text-white sm:text-3xl lg:text-4xl">
+                Libérez votre potentiel artistique dès votre première séance de
+                3 heures complètes
+              </h1>
+
+              <p className="mt-7 max-w-[78ch] text-sm font-light leading-relaxed text-white/88 sm:text-base lg:text-[1.05rem]">
+                Même si vous débutez, profitez d’un accompagnement adapté à
+                votre niveau, grâce à un cours d’initiation dans un atelier
+                d’artiste.
+              </p>
+
+              <ul className="mt-7 max-w-[72ch] space-y-2 text-sm font-light leading-relaxed text-white/88 sm:text-base">
+                <li>– Tout matériel inclu</li>
+                <li>– Sans engagement</li>
+                <li>
+                  – En ce moment, pour seulement{" "}
+                  <span className="text-green-500">40 CHF</span>{" "}
+                  <span className="line-through text-red-400">60 CHF</span>.
+                </li>
+              </ul>
+
+              <p className="mt-8 max-w-[92ch] border-t border-white/20 pt-5 text-[11px] font-light uppercase tracking-[0.09em] text-white/72 sm:text-xs">
+                Professeur diplômé des Beaux-Arts de Milan en 1983 | École
+                ouverte depuis 1992
+              </p>
+
+              <div className="mt-9 max-w-[78ch]">
+                <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem]">
+                  Choisissez votre créneau en 1 minute pour enfin commencer la
+                  peinture
+                </p>
+
+                <div className="mt-6">
+                  <a
+                    href="#cal"
+                    className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                  >
+                    Je veux commencer la peinture
+                  </a>
+                </div>
+
+                <p className="mt-5 text-sm font-light leading-relaxed text-white/82">
+                  Sans engagement • Places limitées à 8 personnes par cours
+                </p>
+
+                <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
+                  Vous avez des questions ? Appelez l’école au{" "}
+                  <a
+                    href="tel:076666666"
+                    className="text-white underline underline-offset-4"
+                  >
+                    076666666
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#efefef] text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+            <div className="relative aspect-5/4 w-full overflow-hidden bg-neutral-200">
+              <Image
+                src="/alain.jpg"
+                alt="Alain Arlettaz dans son atelier"
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+
+            <div className="max-w-180">
+              <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
+                Votre professeur, Alain Arlettaz
+              </h2>
+
+              <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
+                Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école à
+                Genève en 1992.
+              </p>
+
+              <p className="mt-5 text-base font-light leading-relaxed sm:text-lg">
+                Depuis presque 40 ans,
+                <br />
+                <br />
+                il accompagne ses élèves de tous niveaux dans son atelier
+                d’artiste.
+              </p>
+
+              <p className="mt-5 text-base font-light leading-relaxed sm:text-lg">
+                Techniques, outils, créativité et ambiance de groupe conviviale
+                : <br />
+                <br />
+                tout est pensé pour vous offrir l’endroit parfait où créer.
+              </p>
+
+              <div className="mt-8 flex justify-end">
+                <img
+                  src="/logo.svg"
+                  alt="Signature Alain Arlettaz"
+                  className="h-10 w-auto sm:h-16 lg:h-22"
+                />
+              </div>
+
+              <div className="mt-6">
+                <a
+                  href="#reservation"
+                  className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                >
+                  Je veux commencer la peinture
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+          <div className="max-w-225">
+            <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl mb-12">
+              Comment se déroule votre cours ?
+            </h2>
+          </div>
+
+          <div className="flex flex-col max-w-170 gap-12">
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                Vous commencez sans aucun blocage
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Même si vous débutez, vous serez guidé dans un cadre pédagogique
+                pour enfin oser commencer la peinture.
+              </p>
+            </article>
+
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                Vous testez sérieusement et progressez en 3h
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Vous pratiquez suffisamment longtemps pour comprendre, tester et
+                appliquer concrètement, tout en découvrant la méthode,
+                l’ambiance et l’accompagnement de l’école.
+              </p>
+            </article>
+
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                Vous venez les mains libres
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Tout le matériel est fourni pour commencer simplement, sans
+                achat préalable ni stress sur ce qu’il faut apporter.
+              </p>
+            </article>
+
+            <div className="mt-6">
+              <a
+                href="#reservation"
+                className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+              >
+                Je veux commencer la peinture
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#efefef] text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+            <div className="relative aspect-[5/4] w-full overflow-hidden bg-neutral-200">
+              <Image
+                src="/cours-peinture.png"
+                alt="Cours de peinture et dessin en atelier"
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+
+            <div className="max-w-[760px]">
+              <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
+                Présentation des cours de peinture et dessin
+              </h2>
+
+              <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
+                Explorez nos cours pensés pour développer vos compétences
+                artistiques à votre rythme.
+              </p>
+
+              <div className="mt-8 space-y-7">
+                <article>
+                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                    Cours intuitif de peinture
+                  </h3>
+                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                    Peignez librement pour stimuler votre créativité sans
+                    contraintes techniques, en privilégiant le plaisir et la
+                    détente.
+                  </p>
+                </article>
+
+                <article>
+                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                    Peinture à l&apos;huile
+                  </h3>
+                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                    Apprenez à maîtriser le portrait, la perspective, le mélange
+                    des couleurs pour développer votre style personnel avec des
+                    techniques approfondies.
+                  </p>
+                </article>
+
+                <article>
+                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                    Aquarelle
+                  </h3>
+                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                    Travaillez la transparence, les lavis et réalisez des
+                    paysages ou natures mortes en utilisant les bases solides de
+                    l’aquarelle.
+                  </p>
+                </article>
+
+                <article>
+                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                    Dessin
+                  </h3>
+                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                    Étudiez la composition, les formes, la perspective et le
+                    volume pour affiner votre capacité à représenter l’ombre, la
+                    lumière et le portrait.
+                  </p>
+                </article>
+
+                <div className="mt-6">
+                  <a
+                    href="#reservation"
+                    className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                  >
+                    Je veux commencer la peinture
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+          <div className="max-w-[980px]">
+            <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
+              Comment commencer ?
+            </h2>
+          </div>
+
+          <div className="mt-12 flex max-w-[760px] flex-col gap-12">
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                1. Réservation du cours
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Réservez votre cours à seulement 40 CHF à l’aide du{" "}
+                <a href="#cal" className="underline text-blue-700">
+                  calendrier ci-dessous
+                </a>{" "}
+                pour enfin commencer la peinture.
+              </p>
+            </article>
+
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                2. Venue à l’atelier
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Venez sans stress à l’atelier le jour de votre cours, car tout
+                le matériel est fourni pour que vous profitiez de votre
+                initiation.
+              </p>
+            </article>
+
+            <article>
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                3. Expérience artistique
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                Vivez 3h d'expérience artistique dans une ambiance conviviale,
+                rencontrez d'autre artistes et repartez avec première votre
+                oeuvre.
+              </p>
+            </article>
+
+            <div className="pt-2">
+              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+                Informations pratiques
+              </h3>
+              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
+              <div className="mt-4 space-y-3 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
+                <p>Cours le mardi : 10:00 – 13:00 & 18:00 – 21:00</p>
+                <p>Cours le mercredi : 10:00 – 13:00 & 18:00 – 21:00</p>
+                <p>Adresse : Rue de Bourgogne 25, 1203 Genève</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cal" className="h-screen bg-[#efefef]">
+        <CalCalendar />
+      </section>
+    </main>
+  );
+}
