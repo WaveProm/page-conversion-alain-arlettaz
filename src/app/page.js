@@ -64,7 +64,7 @@ export default function Page() {
 
                 <div className="mt-6">
                   <a
-                    href="#cal"
+                    href="#reserver"
                     className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
                   >
                     Je veux commencer la peinture
@@ -90,7 +90,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-[#efefef] text-[#0f2d4a]">
+      <section id="professeur" className="bg-[#efefef] text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
             <div className="relative aspect-5/4 w-full overflow-hidden bg-neutral-200">
@@ -137,7 +137,7 @@ export default function Page() {
 
               <div className="mt-6">
                 <a
-                  href="#reservation"
+                  href="#reserver"
                   className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
                 >
                   Je veux commencer la peinture
@@ -148,7 +148,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-white text-[#0f2d4a]">
+      <section id="deroulement" className="bg-white text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="max-w-225">
             <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl mb-12">
@@ -193,7 +193,7 @@ export default function Page() {
 
             <div className="mt-6">
               <a
-                href="#reservation"
+                href="#reserver"
                 className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
               >
                 Je veux commencer la peinture
@@ -203,7 +203,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-[#efefef] text-[#0f2d4a]">
+      <section id="cours" className="bg-[#efefef] text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
             <div className="relative aspect-[5/4] w-full overflow-hidden bg-neutral-200">
@@ -276,7 +276,7 @@ export default function Page() {
 
                 <div className="mt-6">
                   <a
-                    href="#reservation"
+                    href="#reserver"
                     className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
                   >
                     Je veux commencer la peinture
@@ -288,7 +288,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-white text-[#0f2d4a]">
+      <section id="commencer" className="bg-white text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="max-w-[980px]">
             <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
@@ -304,7 +304,7 @@ export default function Page() {
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
               <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
                 Réservez votre cours à seulement 40 CHF à l’aide du{" "}
-                <a href="#cal" className="underline text-blue-700">
+                <a href="#reserver" className="underline text-blue-700">
                   calendrier ci-dessous
                 </a>{" "}
                 pour enfin commencer la peinture.
@@ -350,7 +350,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="cal" className="h-screen bg-[#efefef]">
+      <section id="reserver" className="h-screen bg-[#efefef]">
         <CalCalendar />
       </section>
     </main>
