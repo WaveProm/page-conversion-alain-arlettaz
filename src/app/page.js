@@ -16,11 +16,16 @@ export default function Page() {
           <div className="absolute inset-0 bg-black/60" />
         </div>
 
-        <div className="relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10 xl:px-24">
+        <div className="relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10">
           <img
             src="/logo.svg"
             alt="Logo de l'école"
             className="absolute right-0 top-0 h-12 w-auto brightness-0 invert lg:h-22 m-8"
+          />
+          <img
+            src="/ge.svg"
+            alt="Drapeau genève"
+            className="absolute left-0 top-0 h-14 w-auto lg:h-30 lg:ml-16"
           />
 
           <div className="mt-auto w-full pb-6 sm:pb-8 lg:pb-10">
@@ -51,11 +56,12 @@ export default function Page() {
                 </li>
               </ul>
 
-              <p className="mt-8 max-w-[92ch] border-t border-white/20 pt-5 text-[11px] font-light uppercase tracking-[0.09em] text-white/72 sm:text-xs">
-                Professeur diplômé des Beaux-Arts de Milan en 1983 | École
-                ouverte depuis 1992
-              </p>
-
+              <div className="flex flex-row items-center gap-8 mt-12">
+                <img src="/google.svg" className="h-14" />
+                <p className="text-2xl text-[#b99759] translate-y-0.5">
+                  École ouverte <br /> Depuis 1992
+                </p>
+              </div>
               <div className="mt-9 max-w-[78ch]">
                 <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem]">
                   Choisissez votre créneau en 1 minute pour enfin commencer la
