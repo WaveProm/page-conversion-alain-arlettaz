@@ -1,5 +1,6 @@
 import Image from "next/image";
 import CalCalendar from "@/components/cal";
+import ReviewsSection from "@/components/reviewCard";
 
 export default function Page() {
   return (
@@ -14,6 +15,11 @@ export default function Page() {
             className="object-cover object-center"
           />
           <div className="absolute inset-0 bg-black/60" />
+          <img
+            src="/logo.svg"
+            alt="Logo de l'école"
+            className="absolute inset-0 w-full h-full object-contain pointer-events-none brightness-0 invert mix-blend-overlay opacity-80"
+          />
         </div>
 
         <div className="relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10">
@@ -47,12 +53,13 @@ export default function Page() {
               </p>
 
               <ul className="mt-7 max-w-[72ch] space-y-2 text-sm font-light leading-relaxed text-white/88 sm:text-base">
-                <li>– Tout matériel inclu</li>
-                <li>– Sans engagement</li>
+                <li>❈ Tout matériel inclu</li>
+                <li>❈ Sans engagement</li>
                 <li>
-                  – En ce moment, pour seulement{" "}
-                  <span className="text-green-500">40 CHF</span>{" "}
-                  <span className="line-through text-red-400">60 CHF</span>.
+                  ❈ En ce moment,{" "}
+                  <span className="text-green-500">
+                    pour seulement 40 CHF
+                  </span>{" "}
                 </li>
               </ul>
 
@@ -78,7 +85,7 @@ export default function Page() {
                 </div>
 
                 <p className="mt-5 text-sm font-light leading-relaxed text-white/82">
-                  Sans engagement • Places limitées à 8 personnes par cours
+                  Sans engagement ❈ Places limitées à 8 personnes par cours
                 </p>
 
                 <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
@@ -98,19 +105,26 @@ export default function Page() {
 
       <section id="professeur" className="bg-[#efefef] text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
-            <div className="relative aspect-5/4 w-full overflow-hidden bg-neutral-200">
-              <Image
-                src="/alain.jpg"
-                alt="Alain Arlettaz dans son atelier"
-                fill
-                className="object-cover object-center"
-              />
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
+            <div className="relative w-full lg:ml-32 lg:w-1/2 lg:self-start">
+              <div className="relative aspect-9/16 w-full">
+                <Image
+                  src="/alain.png"
+                  alt="Alain Arlettaz dans son atelier"
+                  fill
+                  className="object-contain object-top lg:translate-y-2"
+                  style={{
+                    filter:
+                      "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
+                  }}
+                />
+              </div>
             </div>
 
-            <div className="max-w-180">
+            <div className="max-w-180 lg:self-start">
               <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
-                Votre professeur, Alain Arlettaz
+                Votre professeur,{" "}
+                <span className="text-[#b99759] italic">Alain Arlettaz</span>
               </h2>
 
               <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
@@ -133,21 +147,25 @@ export default function Page() {
                 tout est pensé pour vous offrir l’endroit parfait où créer.
               </p>
 
-              <div className="mt-8 flex justify-end">
+              <div className="mt-7 flex justify-start">
                 <img
                   src="/logo.svg"
                   alt="Signature Alain Arlettaz"
-                  className="h-10 w-auto sm:h-16 lg:h-22"
+                  className="h-10 w-auto opacity-95 sm:h-14 lg:h-16"
                 />
               </div>
 
-              <div className="mt-6">
+              <div className="mt-7">
                 <a
                   href="#reserver"
-                  className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
                 >
                   Je veux commencer la peinture
                 </a>
+
+                <p className="mt-5 text-sm font-light leading-relaxed text-[#0f2d4a]">
+                  Sans engagement ❈ Places limitées à 8/cours
+                </p>
               </div>
             </div>
           </div>
@@ -358,6 +376,9 @@ export default function Page() {
 
       <section id="reserver" className="h-screen bg-[#efefef]">
         <CalCalendar />
+      </section>
+      <section id="avis" className="px-4">
+        <ReviewsSection />
       </section>
     </main>
   );
