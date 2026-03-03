@@ -12,13 +12,13 @@ export default function Page() {
             alt=""
             fill
             priority
-            className="object-cover object-center"
+            className="object-cover object-center scale-[1.2]"
           />
           <div className="absolute inset-0 bg-black/60" />
           <img
             src="/logo.svg"
             alt="Logo de l'école"
-            className="absolute inset-0 w-full h-full object-contain pointer-events-none brightness-0 invert mix-blend-overlay opacity-80"
+            className="absolute inset-0 w-full h-full object-contain pointer-events-none brightness-0 invert mix-blend-overlay opacity-50"
           />
         </div>
 
@@ -36,59 +36,51 @@ export default function Page() {
 
           <div className="mt-auto w-full pb-6 sm:pb-8 lg:pb-10">
             <div className="w-full">
-              <p className="mb-5 uppercase text-white/80">
-                Vous êtes de Genève et vous avez toujours rêvé d’apprendre à
-                peindre ?
+              <p className="mb-5 uppercase font-medium text-white/80">
+                Vous avez toujours rêvé de peindre, sans jamais oser franchir le
+                pas ?
               </p>
 
-              <h1 className="lg:max-w-1/2 text-2xl font-extralight leading-[1.05] tracking-tight text-white sm:text-3xl lg:text-4xl">
-                Libérez votre potentiel artistique dès votre première séance de
-                3 heures complètes
+              <h1 className="lg:max-w-1/2 text-2xl font-extralight tracking-tight text-white sm:text-3xl lg:text-4xl">
+                C’est le moment : vivez votre premier vrai déclic en peinture,
+                progressez en 3h et lancez-vous pour seulement 40 CHF.
               </h1>
 
-              <p className="mt-7 max-w-[78ch] text-sm font-light leading-relaxed text-white/88 sm:text-base lg:text-[1.05rem]">
-                Même si vous débutez, profitez d’un accompagnement adapté à
-                votre niveau, grâce à un cours d’initiation dans un atelier
-                d’artiste.
-              </p>
+              <h2 className="mt-7 max-w-[78ch] text-sm leading-relaxed text-white sm:text-base lg:text-xl">
+                Débutant ou non, vous serez guidé pas à pas dans une initiation
+                adaptée à votre niveau.
+              </h2>
 
-              <ul className="mt-7 max-w-[72ch] space-y-2 text-sm font-light leading-relaxed text-white/88 sm:text-base">
-                <li>❈ Tout matériel inclu</li>
-                <li>❈ Sans engagement</li>
-                <li>
-                  ❈ En ce moment,{" "}
-                  <span className="text-green-500">
-                    pour seulement 40 CHF
-                  </span>{" "}
-                </li>
+              <ul className="mt-7 max-w-[72ch] space-y-2 text-md font-light leading-relaxed text-white/80">
+                <li>❈ Sans engagement sur un cycle</li>
+                <li>❈ Matériel entièrement fourni</li>
+                <li>❈ 3H à seulement 40 CHF</li>
+                <li>❈ 8 personnes par cours</li>
               </ul>
 
               <div className="flex flex-row items-center gap-8 mt-12">
                 <img src="/google.svg" className="h-14" />
                 <p className="text-2xl text-[#b99759] translate-y-0.5">
-                  École ouverte <br /> Depuis 1992
+                  École ouverte <br />{" "}
+                  <span className="text-[26px]">Depuis 1992</span>
                 </p>
               </div>
               <div className="mt-9 max-w-[78ch]">
-                <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem]">
-                  Choisissez votre créneau en 1 minute pour enfin commencer la
-                  peinture
+                <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem] italic translate-y-2">
+                  <span className="not-italic">❈</span> Réservez votre
+                  initiation en 30 secondes pour vivre cette expérience
                 </p>
 
                 <div className="mt-6">
                   <a
                     href="#reserver"
-                    className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                    className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                   >
-                    Je veux commencer la peinture
+                    Je résèrve mon initiation
                   </a>
                 </div>
 
-                <p className="mt-5 text-sm font-light leading-relaxed text-white/82">
-                  Sans engagement ❈ Places limitées à 8 personnes par cours
-                </p>
-
-                <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
+                <p className="mt-8 text-sm font-light leading-relaxed text-white/82">
                   Vous avez des questions ? Appelez l’école au{" "}
                   <a
                     href="tel:076666666"
@@ -124,7 +116,7 @@ export default function Page() {
             <div className="max-w-180 lg:self-start">
               <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
                 Votre professeur,{" "}
-                <span className="text-[#b99759] italic">Alain Arlettaz</span>
+                <span className="text-[#b99759]">Alain Arlettaz</span>
               </h2>
 
               <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
@@ -158,7 +150,7 @@ export default function Page() {
               <div className="mt-7">
                 <a
                   href="#reserver"
-                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
+                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                 >
                   Je veux commencer la peinture
                 </a>
@@ -377,7 +369,7 @@ export default function Page() {
       <section id="reserver" className="h-screen bg-[#efefef]">
         <CalCalendar />
       </section>
-      <section id="avis" className="px-4">
+      <section id="avis" className="px-4 bg-[#00100a]">
         <ReviewsSection />
       </section>
     </main>

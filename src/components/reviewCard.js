@@ -113,14 +113,14 @@ function ReviewCardMd({ name, photo, review, rating = "5.0", className = "" }) {
           className="rounded-full w-10 h-10 object-cover"
         />
         <div>
-          <p className="font-medium text-gray-600">{name}</p>
+          <p className="font-medium text-white">{name}</p>
           <div className="flex flex-row items-center">
-            <p className="mr-1 mt-px text-gray-600 font-medium">{rating}</p>
+            <p className="mr-1 mt-px text-white font-medium">{rating}</p>
             {stars}
           </div>
         </div>
       </div>
-      <p className="text-sm mr-1 mt-1 text-gray-600 leading-tight whitespace-pre-line">
+      <p className="text-sm mr-1 mt-1 text-white leading-tight whitespace-pre-line">
         {review}
       </p>
     </div>
@@ -129,7 +129,7 @@ function ReviewCardMd({ name, photo, review, rating = "5.0", className = "" }) {
 
 export default function ReviewSection() {
   return (
-    <section className="flex flex-col items-center gap-6 max-w-3xl mx-auto my-22">
+    <section className="bg-[#00100a] flex flex-col items-center gap-6 max-w-3xl mx-auto">
       {REVIEWS.map((r) => (
         <ReviewCardMd
           key={r.name}
