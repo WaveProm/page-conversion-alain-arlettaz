@@ -14,7 +14,7 @@ export default function Page() {
             priority
             className="object-cover object-center scale-[1.2]"
           />
-          <div className="absolute inset-0 bg-black/60" />
+          <div className="absolute inset-0 bg-black/70" />
           <img
             src="/logo.svg"
             alt="Logo de l'école"
@@ -54,7 +54,7 @@ export default function Page() {
               <ul className="mt-7 max-w-[72ch] space-y-2 text-md font-light leading-relaxed text-white/80">
                 <li>❈ Sans engagement sur un cycle</li>
                 <li>❈ Matériel entièrement fourni</li>
-                <li>❈ 3H à seulement 40 CHF</li>
+                <li>❈ 3h à seulement 40 CHF</li>
                 <li>❈ 8 personnes par cours</li>
               </ul>
 
@@ -122,19 +122,15 @@ export default function Page() {
               <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
                 Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école à
                 Genève en 1992.
-              </p>
-
-              <p className="mt-5 text-base font-light leading-relaxed sm:text-lg">
-                Depuis presque 40 ans,
                 <br />
                 <br />
-                il accompagne ses élèves de tous niveaux dans son atelier
-                d’artiste.
-              </p>
-
-              <p className="mt-5 text-base font-light leading-relaxed sm:text-lg">
+                Depuis presque 40 ans, il accompagne ses élèves de tous niveaux
+                dans son atelier d’artiste.
+                <br />
+                <br />
                 Techniques, outils, créativité et ambiance de groupe conviviale
-                : <br />
+                :
+                <br />
                 <br />
                 tout est pensé pour vous offrir l’endroit parfait où créer.
               </p>
@@ -152,11 +148,10 @@ export default function Page() {
                   href="#reserver"
                   className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                 >
-                  Je veux commencer la peinture
+                  Je résèrve mon initiation
                 </a>
-
-                <p className="mt-5 text-sm font-light leading-relaxed text-[#0f2d4a]">
-                  Sans engagement ❈ Places limitées à 8/cours
+                <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
+                  • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
               </div>
             </div>
