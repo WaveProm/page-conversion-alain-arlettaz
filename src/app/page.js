@@ -173,67 +173,83 @@ export default function Page() {
       </section>
 
       <section id="deroulement" className="bg-white text-[#0f2d4a]">
-        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 lg:px-16 lg:py-20">
-          <h2 className="text-2xl lg:text-4xl mb-12">
-            Comment se déroule votre initiation ?
-          </h2>
+        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
+            <div className="relative w-full lg:ml-32 lg:w-114 lg:self-start">
+              <img
+                src="/3.jpg"
+                alt="Alain Arlettaz dans son atelier"
+                className="h-auto w-full object-contain lg:translate-y-2"
+                style={{
+                  filter:
+                    "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
+                }}
+              />
+            </div>
 
-          <div className="flex flex-col max-w-170 gap-2">
-            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-              Venez les mains <span className="text-[#aa8a4f]">libres</span>
-            </h3>
+            <div>
+              <h2 className="text-2xl lg:text-4xl mb-12">
+                Comment se déroule votre initiation ?
+              </h2>
 
-            <div className="h-px w-full bg-[#0f2d4a]/15" />
+              <div className="flex flex-col max-w-170 gap-2">
+                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                  Venez les mains <span className="text-[#aa8a4f]">libres</span>
+                </h3>
 
-            <p className="leading-relaxed text-gray-700 mb-6">
-              Tout le matériel est fourni pour commencer simplement, sans stress
-              ni préparation.
-            </p>
+                <div className="h-px w-full bg-[#0f2d4a]/15" />
 
-            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-              Même si vous <span className="text-[#aa8a4f]">débutez</span>
-            </h3>
+                <p className="leading-relaxed text-gray-700 mb-6">
+                  Tout le matériel est fourni pour commencer simplement, sans
+                  stress ni préparation.
+                </p>
 
-            <div className="h-px w-full bg-[#0f2d4a]/15" />
+                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                  Même si vous <span className="text-[#aa8a4f]">débutez</span>
+                </h3>
 
-            <p className="leading-relaxed text-gray-700 mb-6">
-              Vous serez accompagné pour dépasser la toile blanche et oser le
-              premier geste.
-            </p>
+                <div className="h-px w-full bg-[#0f2d4a]/15" />
 
-            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-              Peignez et progressez en{" "}
-              <span className="text-[#aa8a4f]">3h</span>
-            </h3>
+                <p className="leading-relaxed text-gray-700 mb-6">
+                  Vous serez accompagné pour dépasser la toile blanche et oser
+                  le premier coup de pinceau.
+                </p>
 
-            <div className="h-px w-full bg-[#0f2d4a]/15" />
+                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                  Peignez et progressez en{" "}
+                  <span className="text-[#aa8a4f]">3h</span>
+                </h3>
 
-            <p className="leading-relaxed text-gray-700 mb-6">
-              Vous vivrez une vraie initiation avec suffisamment de temps pour
-              sentir vos premiers progrès.
-            </p>
+                <div className="h-px w-full bg-[#0f2d4a]/15" />
 
-            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-              Repartez avec votre première{" "}
-              <span className="text-[#aa8a4f]">œuvre</span>
-            </h3>
+                <p className="leading-relaxed text-gray-700 mb-6">
+                  Vous vivrez une vraie initiation avec suffisamment de temps
+                  pour sentir vos premiers progrès.
+                </p>
 
-            <div className="h-px w-full bg-[#0f2d4a]/15" />
+                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                  Repartez avec votre première{" "}
+                  <span className="text-[#aa8a4f]">œuvre</span>
+                </h3>
 
-            <p className="leading-relaxed text-gray-700 mb-6">
-              Vous repartirez fier de votre réalisation en une séance, avec le
-              plaisir d’avoir enfin commencé.
-            </p>
+                <div className="h-px w-full bg-[#0f2d4a]/15" />
 
-            <a
-              href="#reserver"
-              className="w-fit  inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110 "
-            >
-              Je résèrve mon initiation
-            </a>
-            <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
-              • 8 personnes maximum par cours <br /> • Sans engagement
-            </p>
+                <p className="leading-relaxed text-gray-700 mb-6">
+                  Vous repartirez fier de votre réalisation en une séance, avec
+                  le plaisir d’avoir enfin commencé.
+                </p>
+
+                <a
+                  href="#reserver"
+                  className="w-fit inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
+                >
+                  Je résèrve mon initiation
+                </a>
+                <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
+                  • 8 personnes maximum par cours <br /> • Sans engagement
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -241,12 +257,16 @@ export default function Page() {
       <section id="cours" className="bg-[#efefef] text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
-            <div className="relative aspect-[5/4] w-full overflow-hidden bg-neutral-200">
+            <div className="relative aspect-4/5 lg:w-2/3 lg:ml-32">
               <Image
-                src="/cours.png"
+                src="/9.jpg"
                 alt="Cours de peinture et dessin en atelier"
                 fill
-                className="object-cover object-left"
+                className="object-contain"
+                style={{
+                  filter:
+                    "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
+                }}
               />
             </div>
 
@@ -265,11 +285,11 @@ export default function Page() {
               </p>
 
               <ul className="mt-6 max-w-[72ch] space-y-2 text-base font-light leading-relaxed text-gray-700">
-                <li>❈ La peinture intuitive pour exprimer votre créativité</li>
-                <li>❈ L'aquarelle pour une approche fluide et subtile</li>
                 <li>
                   ❈ La peinture à l’huile pour explorer une technique riche
                 </li>
+                <li>❈ La peinture intuitive pour exprimer votre créativité</li>
+                <li>❈ L'aquarelle pour une approche fluide et subtile</li>
               </ul>
 
               <div className="mt-6">
@@ -288,7 +308,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="commencer" className="bg-white text-[#0f2d4a]">
+      <section id="commencer" className="bg-white text-[#0f2d4a] lg:ml-32">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="max-w-[980px]">
             <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
@@ -379,8 +399,103 @@ export default function Page() {
       <section id="reserver" className="h-screen bg-[#efefef]">
         <CalCalendar />
       </section>
-      <section id="avis" className="px-4 bg-[#00100a]">
+      <section id="avis" className="px-6 bg-[#00100a]">
+        <h2 className="pt-12 text-left md:text-center text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl text-white">
+          Ce qu'en disent nos élèves
+        </h2>
+        <div className="h-px bg-white/20 lg:mx-94 my-4 " />
         <ReviewsSection />
+      </section>
+
+      <section id="tableaux" className="bg-[#00100a] px-6 pt-12">
+        <h2 className="pt-12 text-left md:text-center text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl text-white">
+          Quelque tableaux d'Alain Arlettaz
+        </h2>
+        <div className="h-px bg-white/20 lg:mx-94 mt-4 " />
+
+        <div className="mx-auto w-full max-w-400 py-14 lg:px-16 lg:py-20">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[400px_400px] lg:justify-center lg:gap-4">
+            <div className="space-y-6 lg:space-y-10">
+              <img
+                src="/3.jpg"
+                alt="Tableau 3"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+
+              <img
+                src="/1.jpg"
+                alt="Tableau 1"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+
+              <img
+                src="/5.jpg"
+                alt="Tableau 5"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+
+              <img
+                src="/7.jpg"
+                alt="Tableau 7"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+
+              <img
+                src="/9.jpg"
+                alt="Tableau 9"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+            </div>
+
+            <div className="space-y-6 lg:space-y-10 lg:pt-16">
+              <img
+                src="/2.jpg"
+                alt="Tableau 2"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+              <img
+                src="/4.jpg"
+                alt="Tableau 4"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+              <img
+                src="/6.jpg"
+                alt="Tableau 6"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+              <img
+                src="/8.jpg"
+                alt="Tableau 8"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+              <img
+                src="/10.jpg"
+                alt="Tableau 10"
+                loading="lazy"
+                className="block w-full md:max-w-[400px] h-auto"
+                style={{ filter: "saturate(1.2) brightness(1.1)" }}
+              />
+            </div>
+          </div>
+        </div>
       </section>
     </main>
   );
