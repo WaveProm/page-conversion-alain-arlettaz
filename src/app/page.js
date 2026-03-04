@@ -106,6 +106,8 @@ export default function Page() {
                   fill
                   className="object-contain object-top lg:translate-y-2"
                   style={{
+                    WebkitFilter:
+                      "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                     filter:
                       "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                   }}
@@ -181,6 +183,8 @@ export default function Page() {
                 alt="Alain Arlettaz dans son atelier"
                 className="h-auto w-full object-contain lg:translate-y-2"
                 style={{
+                  WebkitFilter:
+                    "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                   filter:
                     "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                 }}
@@ -258,12 +262,13 @@ export default function Page() {
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
             <div className="relative aspect-4/5 lg:w-2/3 lg:ml-32">
-              <Image
+              <img
                 src="/9.jpg"
                 alt="Cours de peinture et dessin en atelier"
-                fill
                 className="object-contain"
                 style={{
+                  WebkitFilter:
+                    "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                   filter:
                     "saturate(1.25) drop-shadow(6px 10px 10px rgba(0, 0, 0, 0.25)) drop-shadow(6px 10px 10px rgba(50, 50, 93, 0.35))",
                 }}
