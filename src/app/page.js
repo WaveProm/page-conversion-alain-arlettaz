@@ -95,8 +95,8 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="professeur" className="bg-[#efefef] text-[#0f2d4a]">
-        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+      <section id="cours" className="bg-[#efefef] text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
             <div className="relative w-full lg:ml-32 lg:w-1/2 lg:self-start">
               <div className="relative aspect-9/16 w-full">
@@ -172,8 +172,8 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="deroulement" className="bg-white text-[#0f2d4a]">
-        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
+      <section id="cours" className="bg-white text-[#0f2d4a]">
+        <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
             <div className="relative w-full lg:ml-32 lg:w-114 lg:self-start">
               <img
