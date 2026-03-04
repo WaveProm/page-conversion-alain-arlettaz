@@ -67,8 +67,8 @@ export default function Page() {
               </div>
               <div className="mt-9 max-w-[78ch]">
                 <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem] italic translate-y-2">
-                  <span className="not-italic">❈</span> Réservez votre
-                  initiation en 30 secondes pour vivre cette expérience
+                  <span className="not-italic">❈</span> Réservez en 30 secondes
+                  pour vivre cette expérience
                 </p>
 
                 <div className="mt-6">
@@ -76,7 +76,7 @@ export default function Page() {
                     href="#reserver"
                     className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                   >
-                    Je résèrve mon initiation
+                    Je réserve mon initiation
                   </a>
                 </div>
 
@@ -86,7 +86,7 @@ export default function Page() {
                     href="tel:076666666"
                     className="text-white underline underline-offset-4"
                   >
-                    076666666
+                    076 666 66 66
                   </a>
                 </p>
               </div>
@@ -120,26 +120,39 @@ export default function Page() {
               </h2>
 
               <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
-                Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école à
-                Genève en 1992.
+                <span className="italic text-gray-500">
+                  Diplômé des Beaux-Arts de Milan en 1983, il ouvre son
+                  atelier-école à Genève en 1992.
+                </span>
                 <br />
                 <br />
-                Depuis presque 40 ans, il accompagne ses élèves de tous niveaux
-                dans son atelier d’artiste.
+                Depuis presque 40 ans, il accompagne des élèves de tous niveaux
+                dans l’apprentissage de la peinture.
+                <br />
+                <br />
+                <span className="italic text-gray-500">
+                  « Quand on commence la peinture, le plus difficile est souvent
+                  la toile blanche et le premier geste »
+                </span>
+                <br />
+                <br />
+                Avec Alain, vous êtes guidé de façon rassurante, avec des
+                repères concrets dès les premières minutes.
                 <br />
                 <br />
                 Techniques, outils, créativité et ambiance de groupe conviviale
                 :
                 <br />
                 <br />
-                tout est pensé pour vous offrir l’endroit parfait où créer.
+                tout est réuni pour vous aider à progresser avec plaisir dans
+                une atmosphère d’échange et de bonne humeur.
               </p>
 
               <div className="mt-7 flex justify-start">
                 <img
                   src="/logo.svg"
                   alt="Signature Alain Arlettaz"
-                  className="h-10 w-auto opacity-95 sm:h-14 lg:h-16"
+                  className="w-auto h-12 lg:h-18"
                 />
               </div>
 
@@ -160,56 +173,67 @@ export default function Page() {
       </section>
 
       <section id="deroulement" className="bg-white text-[#0f2d4a]">
-        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
-          <div className="max-w-225">
-            <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl mb-12">
-              Comment se déroule votre cours ?
-            </h2>
-          </div>
+        <div className="mx-auto w-full max-w-400 px-6 py-14 sm:px-10 lg:px-16 lg:py-20">
+          <h2 className="text-2xl lg:text-4xl mb-12">
+            Comment se déroule votre initiation ?
+          </h2>
 
-          <div className="flex flex-col max-w-170 gap-12">
-            <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                Vous commencez sans aucun blocage
-              </h3>
-              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Même si vous débutez, vous serez guidé dans un cadre pédagogique
-                pour enfin oser commencer la peinture.
-              </p>
-            </article>
+          <div className="flex flex-col max-w-170 gap-2">
+            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+              Venez les mains <span className="text-[#aa8a4f]">libres</span>
+            </h3>
 
-            <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                Vous testez sérieusement et progressez en 3h
-              </h3>
-              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Vous pratiquez suffisamment longtemps pour comprendre, tester et
-                appliquer concrètement, tout en découvrant la méthode,
-                l’ambiance et l’accompagnement de l’école.
-              </p>
-            </article>
+            <div className="h-px w-full bg-[#0f2d4a]/15" />
 
-            <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                Vous venez les mains libres
-              </h3>
-              <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-              <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Tout le matériel est fourni pour commencer simplement, sans
-                achat préalable ni stress sur ce qu’il faut apporter.
-              </p>
-            </article>
+            <p className="leading-relaxed text-gray-700 mb-6">
+              Tout le matériel est fourni pour commencer simplement, sans stress
+              ni préparation.
+            </p>
 
-            <div className="mt-6">
-              <a
-                href="#reserver"
-                className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
-              >
-                Je veux commencer la peinture
-              </a>
-            </div>
+            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+              Même si vous <span className="text-[#aa8a4f]">débutez</span>
+            </h3>
+
+            <div className="h-px w-full bg-[#0f2d4a]/15" />
+
+            <p className="leading-relaxed text-gray-700 mb-6">
+              Vous serez accompagné pour dépasser la toile blanche et oser le
+              premier geste.
+            </p>
+
+            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+              Peignez et progressez en{" "}
+              <span className="text-[#aa8a4f]">3h</span>
+            </h3>
+
+            <div className="h-px w-full bg-[#0f2d4a]/15" />
+
+            <p className="leading-relaxed text-gray-700 mb-6">
+              Vous vivrez une vraie initiation avec suffisamment de temps pour
+              sentir vos premiers progrès.
+            </p>
+
+            <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+              Repartez avec votre première{" "}
+              <span className="text-[#aa8a4f]">œuvre</span>
+            </h3>
+
+            <div className="h-px w-full bg-[#0f2d4a]/15" />
+
+            <p className="leading-relaxed text-gray-700 mb-6">
+              Vous repartirez fier de votre réalisation en une séance, avec le
+              plaisir d’avoir enfin commencé.
+            </p>
+
+            <a
+              href="#reserver"
+              className="w-fit  inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110 "
+            >
+              Je résèrve mon initiation
+            </a>
+            <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
+              • 8 personnes maximum par cours <br /> • Sans engagement
+            </p>
           </div>
         </div>
       </section>
