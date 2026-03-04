@@ -240,83 +240,48 @@ export default function Page() {
 
       <section id="cours" className="bg-[#efefef] text-[#0f2d4a]">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
             <div className="relative aspect-[5/4] w-full overflow-hidden bg-neutral-200">
               <Image
-                src="/cours-peinture.png"
+                src="/cours.png"
                 alt="Cours de peinture et dessin en atelier"
                 fill
-                className="object-cover object-center"
+                className="object-cover object-left"
               />
             </div>
 
             <div className="max-w-[760px]">
               <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
-                Présentation des cours de peinture et dessin
+                Qu'allez-vous explorer ?
               </h2>
 
-              <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
-                Explorez nos cours pensés pour développer vos compétences
-                artistiques à votre rythme.
+              <p className="mt-6 text-base font-light leading-relaxed">
+                Vous n’avez pas besoin de savoir dès maintenant quelle technique
+                vous convient le mieux.
+              </p>
+              <p className="mt-6 text-base font-light leading-relaxed">
+                L’initiation existe justement pour vous orienter vers la
+                peinture qui vous correspond :
               </p>
 
-              <div className="mt-8 space-y-7">
-                <article>
-                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                    Cours intuitif de peinture
-                  </h3>
-                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                    Peignez librement pour stimuler votre créativité sans
-                    contraintes techniques, en privilégiant le plaisir et la
-                    détente.
-                  </p>
-                </article>
+              <ul className="mt-6 max-w-[72ch] space-y-2 text-base font-light leading-relaxed text-gray-700">
+                <li>❈ La peinture intuitive pour exprimer votre créativité</li>
+                <li>❈ L'aquarelle pour une approche fluide et subtile</li>
+                <li>
+                  ❈ La peinture à l’huile pour explorer une technique riche
+                </li>
+              </ul>
 
-                <article>
-                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                    Peinture à l&apos;huile
-                  </h3>
-                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                    Apprenez à maîtriser le portrait, la perspective, le mélange
-                    des couleurs pour développer votre style personnel avec des
-                    techniques approfondies.
-                  </p>
-                </article>
-
-                <article>
-                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                    Aquarelle
-                  </h3>
-                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                    Travaillez la transparence, les lavis et réalisez des
-                    paysages ou natures mortes en utilisant les bases solides de
-                    l’aquarelle.
-                  </p>
-                </article>
-
-                <article>
-                  <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                    Dessin
-                  </h3>
-                  <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
-                  <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                    Étudiez la composition, les formes, la perspective et le
-                    volume pour affiner votre capacité à représenter l’ombre, la
-                    lumière et le portrait.
-                  </p>
-                </article>
-
-                <div className="mt-6">
-                  <a
-                    href="#reserver"
-                    className="inline-flex items-center justify-center bg-[#b99759] px-6 py-3 text-[11px] font-normal uppercase tracking-[0.12em] text-white transition hover:brightness-105 focus:outline-none focus:ring-2 focus:ring-white/70 focus:ring-offset-2 focus:ring-offset-black/40 sm:px-7"
-                  >
-                    Je veux commencer la peinture
-                  </a>
-                </div>
+              <div className="mt-6">
+                <a
+                  href="#reserver"
+                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                >
+                  Je résèrve mon initiation
+                </a>
+                <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
+                  • 8 personnes maximum par cours <br /> • Sans engagement
+                </p>
               </div>
             </div>
           </div>
@@ -334,41 +299,51 @@ export default function Page() {
           <div className="mt-12 flex max-w-[760px] flex-col gap-12">
             <article>
               <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                1. Réservation du cours
+                1. Réservez votre créneau
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
               <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Réservez votre cours à seulement 40 CHF à l’aide du{" "}
+                Choisissez simplement votre horaire à l’aide du{" "}
                 <a href="#reserver" className="underline text-blue-700">
                   calendrier ci-dessous
-                </a>{" "}
-                pour enfin commencer la peinture.
+                </a>
+                .
               </p>
             </article>
 
             <article>
               <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                2. Venue à l’atelier
+                2. Venez sereinement à l’atelier
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
               <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Venez sans stress à l’atelier le jour de votre cours, car tout
-                le matériel est fourni pour que vous profitiez de votre
-                initiation.
+                Tout le matériel est fourni et vous êtes accueilli pour
+                commencer dans les meilleures conditions.
               </p>
             </article>
 
             <article>
               <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
-                3. Expérience artistique
+                3. Vivez votre initiation
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
               <p className="mt-4 text-sm font-light leading-relaxed text-[#0f2d4a]/90 sm:text-base">
-                Vivez 3h d'expérience artistique dans une ambiance conviviale,
-                rencontrez d'autre artistes et repartez avec première votre
-                oeuvre.
+                Pendant 3h, pratiquez dans une ambiance chaleureuse, ressentez
+                vos premiers progrès et repartez avec votre œuvre.
               </p>
             </article>
+
+            <div className="mt-6">
+              <a
+                href="#reserver"
+                className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+              >
+                Je résèrve mon initiation
+              </a>
+              <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
+                • 8 personnes maximum par cours <br /> • Sans engagement
+              </p>
+            </div>
 
             <div className="pt-2">
               <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
@@ -379,6 +354,22 @@ export default function Page() {
                 <p>Cours le mardi : 10:00 – 13:00 & 18:00 – 21:00</p>
                 <p>Cours le mercredi : 10:00 – 13:00 & 18:00 – 21:00</p>
                 <p>Adresse : Rue de Bourgogne 25, 1203 Genève</p>
+                <p>
+                  Accès : <br></br>Bus{" "}
+                  <span className="bg-blue-400 text-white p-px pr-1.5 pl-1.5 font-bold">
+                    6
+                  </span>{" "}
+                  et{" "}
+                  <span className="bg-yellow-600 text-white p-px pr-0.5 font-bold">
+                    19
+                  </span>{" "}
+                  : Arrêt "Guye" ou "Les Ouches"
+                  <br></br> Bus{" "}
+                  <span className="bg-green-950 text-white p-px pr-0.5 font-bold">
+                    10
+                  </span>{" "}
+                  : Arrêt "Guye"
+                </p>
               </div>
             </div>
           </div>
