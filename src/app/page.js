@@ -277,7 +277,7 @@ export default function Page() {
 
             <div className="max-w-[760px]">
               <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
-                Qu'allez-vous explorer ?
+                Qu'allez-vous découvrir ?
               </h2>
 
               <p className="mt-6 text-base font-light leading-relaxed">
