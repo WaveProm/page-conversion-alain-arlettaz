@@ -13,34 +13,33 @@ const informationsARemplirMlpc = {
   },
 
   client: {
-    nomEntrepriseCliente: "À compléter",
-    formeJuridiqueEntrepriseCliente: "À compléter",
-    adresseSiegeEntrepriseCliente: "À compléter",
-    emailContactEntrepriseCliente: "À compléter",
-    telephoneEntrepriseCliente: "À compléter",
-    numerosLegauxEntrepriseCliente:
-      "À compléter (IDE / RC / TVA si applicable)",
-    nomResponsablePublication: "À compléter",
-    urlPageConversion: "https://www.exemple.com",
+    nomEntrepriseCliente: "Alain Arlettaz",
+    formeJuridiqueEntrepriseCliente: "Entreprise individuelle",
+    adresseSiegeEntrepriseCliente: "Rue de Bourgogne 25, 1203 Genève",
+    emailContactEntrepriseCliente: "info@alain-arlettaz.com",
+    telephoneEntrepriseCliente: "079 741 02 06",
+    numerosLegauxEntrepriseCliente: "",
+    nomResponsablePublication: "WaveProm",
+    urlPageConversion: "https://www.cours-de-peinture.ch",
   },
 
   hebergeur: {
-    nomHebergeur: "À compléter",
-    adresseHebergeur: "À compléter",
-    contactHebergeur: "À compléter",
-    paysOuZonesHebergement: "À compléter",
+    nomHebergeur: "Vercel",
+    adresseHebergeur:
+      "Vercel Inc. 440 N Barranca Avenue #4133 Covina, CA 91723 United States",
+    contactHebergeur: "privacy@vercel.com",
+    paysOuZonesHebergement: "",
   },
 
   confidentialite: {
-    lienGestionCookiesEtConsentement: "#",
-    contactPrincipalDemandesConfidentialite:
-      "À compléter (ex: privacy@client.com)",
+    lienGestionCookiesEtConsentement: "https://www.cours-de-peinture.ch/mlpc",
+    contactPrincipalDemandesConfidentialite: "info@waveprom.com",
     contactCopieAgencePourSuiviInterne: "info@waveprom.com",
   },
 
   juridique: {
-    dateMiseAJourDocument: "05/03/2026",
-    versionDocument: "1.0",
+    dateMiseAJourDocument: "12/03/2026",
+    versionDocument: "1.1",
     droitApplicableEtForSiHorsSuisse: "À compléter si non CH",
     utiliserOptionDroitSuisseParDefaut: true,
     pageCibleAussiUnionEuropeenneOuRoyaumeUni: true,
@@ -65,8 +64,7 @@ const informationsARemplirMlpc = {
     utiliseCalCom: true,
     utiliseConsentModeGoogleV2: true,
     utiliseBanniereConsentementCmp: true,
-    nomSolutionConsentementCmp:
-      "À compléter (ex: Axeptio / Cookiebot / Complianz / etc.)",
+    nomSolutionConsentementCmp: "CookieScript",
   },
 };
 
@@ -142,10 +140,7 @@ export default function PageMentionsLegalesEtConfidentialite() {
               label="Nom de l’entreprise cliente (éditeur de l’offre)"
               value={data.client.nomEntrepriseCliente}
             />
-            <LigneInfo
-              label="Forme juridique"
-              value={data.client.formeJuridiqueEntrepriseCliente}
-            />
+
             <LigneInfo
               label="Adresse du siège"
               value={data.client.adresseSiegeEntrepriseCliente}
@@ -158,10 +153,7 @@ export default function PageMentionsLegalesEtConfidentialite() {
               label="Téléphone"
               value={data.client.telephoneEntrepriseCliente}
             />
-            <LigneInfo
-              label="N° IDE / RC / TVA"
-              value={data.client.numerosLegauxEntrepriseCliente}
-            />
+
             <LigneInfo
               label="Responsable de publication"
               value={data.client.nomResponsablePublication}
@@ -182,10 +174,6 @@ export default function PageMentionsLegalesEtConfidentialite() {
             <LigneInfo
               label="Contact hébergeur"
               value={data.hebergeur.contactHebergeur}
-            />
-            <LigneInfo
-              label="Pays / zones d’hébergement"
-              value={data.hebergeur.paysOuZonesHebergement}
             />
 
             <div className="mt-3" />
