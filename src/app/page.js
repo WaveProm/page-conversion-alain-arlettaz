@@ -5,7 +5,7 @@ import ReviewsSection from "@/components/reviewCard";
 export default function Page() {
   return (
     <main>
-      <section className="relative min-h-screen overflow-hidden bg-neutral-950 text-white">
+      <section className="relative min-h-screen h-[120vh] overflow-hidden bg-neutral-950 text-white">
         <div className="absolute inset-0">
           <Image
             src="/hero.png"
@@ -22,16 +22,16 @@ export default function Page() {
           />
         </div>
 
-        <div className="relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10">
+        <div className="translate-y-24 relative mx-auto flex min-h-screen w-full flex-col px-6 py-6 sm:px-10 sm:py-8 lg:px-16 lg:py-10">
           <img
             src="/logo.svg"
             alt="Logo de l'école"
-            className="absolute right-0 top-0 h-12 w-auto brightness-0 invert lg:h-22 m-8"
+            className="absolute right-0 top-0 h-12 w-auto brightness-0 invert lg:h-22 m-8 -translate-y-24"
           />
           <img
             src="/ge.svg"
             alt="Drapeau genève"
-            className="absolute left-0 top-0 h-14 w-auto lg:h-30 lg:ml-16"
+            className="absolute left-0 top-0 h-14 w-auto lg:h-22 lg:ml-16 -translate-y-24"
           />
 
           <div className="mt-auto w-full pb-6 sm:pb-8 lg:pb-10">
@@ -42,30 +42,30 @@ export default function Page() {
               </p>
 
               <h1 className="lg:max-w-1/2 text-2xl font-extralight tracking-tight text-white sm:text-3xl lg:text-4xl">
-                C’est le moment : vivez votre premier vrai déclic en peinture,
-                progressez en 3h et lancez-vous pour seulement 40 CHF.
+                Vivez votre premier vrai déclic en peinture, progressez en 3h et
+                lancez-vous pour seulement 40 CHF.
               </h1>
 
-              <h2 className="mt-7 max-w-[78ch] text-sm leading-relaxed text-white sm:text-base lg:text-xl">
+              <h2 className="mt-4 max-w-[78ch] text-sm leading-relaxed text-white sm:text-base lg:text-xl">
                 Débutant ou non, vous serez guidé pas à pas dans une initiation
                 adaptée à votre niveau.
               </h2>
 
               <ul className="mt-7 max-w-[72ch] space-y-2 text-md font-light leading-relaxed text-white/80">
-                <li>❈ Sans engagement sur un cycle</li>
                 <li>❈ Matériel entièrement fourni</li>
                 <li>❈ 3h à seulement 40 CHF</li>
                 <li>❈ 8 personnes par cours</li>
+                <li>❈ Sans engagement</li>
               </ul>
 
-              <div className="flex flex-row items-center gap-8 mt-12">
+              <div className="flex flex-row items-center gap-6 mt-8">
                 <img src="/google.svg" className="h-14" />
                 <p className="text-2xl text-[#b99759] translate-y-0.5">
                   École ouverte <br />{" "}
                   <span className="text-[26px]">Depuis 1992</span>
                 </p>
               </div>
-              <div className="mt-9 max-w-[78ch]">
+              <div className="mt-8 max-w-[78ch]">
                 <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem] italic translate-y-2">
                   <span className="not-italic">❈</span> Réservez en 30 secondes
                   pour vivre cette expérience
@@ -80,13 +80,13 @@ export default function Page() {
                   </a>
                 </div>
 
-                <p className="mt-8 text-sm font-light leading-relaxed text-white/82">
+                <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
                   Vous avez des questions ? Appelez l’école au{" "}
                   <a
-                    href="tel:076666666"
+                    href="tel:41797410206"
                     className="text-white underline underline-offset-4"
                   >
-                    076 666 66 66
+                    079 741 02 06
                   </a>
                 </p>
               </div>

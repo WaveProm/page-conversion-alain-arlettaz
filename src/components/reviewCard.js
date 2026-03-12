@@ -34,7 +34,7 @@ Je le recommande vivement aux débutants comme aux amateurs. Le prix est raisonn
   },
   {
     name: "Bob",
-    photo: "/avis/bob.png",
+    photo: "/avis/bobthebob.png",
     rating: "5.0",
     review: `D'excellents cours libres dans un bel atelier. Un endroit idéal pour se ressourcer et déconnecter du quotidien.`,
   },
@@ -59,7 +59,7 @@ Grâce à son expertise j’ai pus développer ma technique mais aussi et surtou
   },
   {
     name: "Jayprakash",
-    photo: "/avis/jayprakash.png",
+    photo: "/avis/jonathan.png",
     rating: "5.0",
     review: `Excellent pédagogie dans une ambiance
 De bonnes et de bonnes humeur.`,
