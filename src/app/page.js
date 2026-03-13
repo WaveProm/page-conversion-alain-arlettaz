@@ -83,7 +83,7 @@ export default function Page() {
                 <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
                   Vous avez des questions ? Appelez l’école au{" "}
                   <a
-                    href="tel:41797410206"
+                    href="tel:0797410206"
                     className="text-white underline underline-offset-4"
                   >
                     079 741 02 06
