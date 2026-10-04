@@ -28,7 +28,10 @@ const Confirmation = () => (
         ton cours :
       </h1>
       <p className="mt-4">
-        1. Enregistre le numéro{" "}
+        1. Accepte la confirmation reçue par mail (regarde dans tes SPAMS)
+      </p>
+      <p className="mt-4">
+        2. Enregistre le numéro{" "}
         <a
           href="/alain-arlettaz.vcf"
           className="whitespace-nowrap text-follow underline decoration-1 underline-offset-[0.15em]"
@@ -38,7 +41,7 @@ const Confirmation = () => (
         (clique pour ajouter)
       </p>
       <p className="mt-4">
-        2. Enregistre l'adresse{" "}
+        3. Enregistre l'adresse{" "}
         <a
           href="https://www.google.com/maps/search/?api=1&query=Rue%20de%20Bourgogne%2025%2C%201203%20Gen%C3%A8ve"
           target="_blank"
@@ -48,7 +51,7 @@ const Confirmation = () => (
           Rue de Bourgogne 25, 1203 Genève
         </a>
       </p>
-      <p className="mt-4">3. Suis-nous sur Instagram</p>
+      <p className="mt-4">4. Suis-nous sur Instagram</p>
       <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
         <span className="text-xl/[1.2] font-bold">@alain_arlettaz</span>
         <a
