@@ -18,7 +18,11 @@ const ShareButton = () => {
   }, [copiedAt]);
 
   const share = async () => {
-    const outcome = await shareLink(`${location.origin}${location.pathname}`);
+    const outcome = await shareLink({
+      title: "On va peindre ensemble ?",
+      text: "Tu viens avec moi ?",
+      url: `${location.origin}${location.pathname}`,
+    });
     setCopiedAt(outcome === "copied" ? Date.now() : null);
   };
 

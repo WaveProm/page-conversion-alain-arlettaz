@@ -1,6 +1,6 @@
-const opensNativeSheet = (url) =>
+const opensNativeSheet = (invitation) =>
   typeof navigator.share === "function" &&
-  navigator.canShare?.({ url }) !== false;
+  navigator.canShare?.(invitation) !== false;
 
 const copyBySelection = (text) => {
   const field = document.createElement("textarea");
@@ -23,14 +23,14 @@ const copy = async (text) => {
   }
 };
 
-export const shareLink = async (url) => {
-  if (opensNativeSheet(url)) {
+export const shareLink = async (invitation) => {
+  if (opensNativeSheet(invitation)) {
     try {
-      await navigator.share({ url });
+      await navigator.share(invitation);
       return "shared";
     } catch (error) {
       if (error.name === "AbortError") return "shared";
     }
   }
-  return (await copy(url)) ? "copied" : "unavailable";
+  return (await copy(invitation.url)) ? "copied" : "unavailable";
 };

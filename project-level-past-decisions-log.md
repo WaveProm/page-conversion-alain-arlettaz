@@ -15,5 +15,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-04 | SF Pro Rounded on `body` would also restyle the old pages, kept as they were | The font is applied on the root element of the two new pages | |
 | 2026-10-04 | The artifact frames the hero visual with a script that measures the image | Three `object-position` steps keep the right part in view, with no script | |
 | 2026-10-04 | iOS share targets keep the text or the link unpredictably when both are shared | The share button hands over the page link alone, then falls back to copying it | research-share-button.md |
+| 2026-10-04 | Gray dictated the words a share carries, and the link alone dropped them | The share button sends the title « On va peindre ensemble ? », the text « Tu viens avec moi ? » and the page address without its query string; the copy fallback still copies the address | inbox 004 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
