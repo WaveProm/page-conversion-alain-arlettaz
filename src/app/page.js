@@ -471,7 +471,7 @@ const Page = () => (
           <div className="md:max-w-[600px] lg:max-w-[1100px]">
             <div className="flex flex-col items-start gap-2">
               <h2 className="text-heading font-medium text-balance">
-                Mur des coups de cœur
+                Mur des coups de ❤️
               </h2>
               <Image
                 src={googleRating}
