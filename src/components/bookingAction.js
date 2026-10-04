@@ -13,10 +13,6 @@ const BookingAction = () => (
       Tout le matériel est fourni
       <Image src={checkmark} alt="" className="h-[1.1em] w-auto" />
     </p>
-    <p className="mt-2 flex items-center gap-1 text-sm/[1.45]">
-      Payement sur place en liquide
-      <Image src={checkmark} alt="" className="h-[1.1em] w-auto" />
-    </p>
   </div>
 );
 
