@@ -30,10 +30,12 @@ const Confirmation = () => (
       </h1>
       <p className="mt-4">
         1. Réponds{" "}
-        <span className="inline-flex h-[1.45em] items-center gap-[0.3em] rounded-full bg-accept px-[0.6em] align-[-0.4em] leading-none font-medium text-white">
-          <Image src={checkmark} alt="" className="h-[1em] w-auto brightness-0 invert" />
-          Oui
-        </span>{" "}
+        <span className="text-now">oui</span>{" "}
+        <Image
+          src={checkmark}
+          alt=""
+          className="inline h-[1.1em] w-auto align-[-0.2em]"
+        />{" "}
         au mail que tu as reçu (regarde aussi dans tes SPAMS)
       </p>
       <p className="mt-4">

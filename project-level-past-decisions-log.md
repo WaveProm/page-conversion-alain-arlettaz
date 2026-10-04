@@ -21,5 +21,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-04 | The mobile hero must show the left polaroid whole, which no `object-cover` crop of a portrait screen can | On mobile the hero image box is twice the screen width, starts at its left edge and is centred vertically, so the left half of the image fills the width | inbox 004 |
 | 2026-10-04 | With a 1rem gutter, the tilted course card passes the screen edge by under a pixel from 414px | The section column clips horizontal overflow with `overflow-x: clip`, which keeps vertical overflow and the sticky watermark | inbox 004 |
 | 2026-10-04 | The « Oui » pill needs a white checkmark and the project's file is green | The green file is turned white with `brightness-0 invert`; its tick is cut out of the circle, so the pill's green shows through | inbox 005 |
+| 2026-10-04 | Gray found the « Oui » pill too loud on the confirmation page | « oui » is written in the page green with the green checkmark after it, as beside « Tout le matériel est fourni », and the `accept` colour leaves the theme | inbox 007 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
