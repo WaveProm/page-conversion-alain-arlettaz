@@ -1,5 +1,17 @@
 @import "tailwindcss";
 
+@theme {
+  --color-ink: #3b3934;
+  --color-ink-soft: #756f63;
+  --color-rule: #eeebe4;
+  --color-rule-strong: #d9d4c9;
+  --color-booking: #006fff;
+  --color-follow: #4f5ef0;
+  --color-was: #ff3b30;
+  --color-now: #34c759;
+  --color-gold: #aa8a4f;
+}
+
 html {
   scroll-behavior: smooth;
 }

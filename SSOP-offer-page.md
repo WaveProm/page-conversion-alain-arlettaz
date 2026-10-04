@@ -59,3 +59,6 @@ Sort:
 | Where the badge aims | `src/action-badge` | its style module | `src/action-badge` |
 
 ## Amendments
+
+- 2026-10-04: `ActionBadge` is copied from action-badge v1.4.0 instead of v1.3.0, with its two flags `upright` and `gildedIcon`, Gray's decision.
+- 2026-10-04: the anchor of the booking section is `booking`, an English id, where the artifact wrote a French one.
