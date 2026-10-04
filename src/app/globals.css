@@ -10,6 +10,18 @@
   --color-was: #ff3b30;
   --color-now: #34c759;
   --color-gold: #aa8a4f;
+  --text-heading: 2.25rem;
+  --text-heading--line-height: 1.2;
+  --text-subheading: calc(var(--text-heading) * 7 / 9);
+  --text-subheading--line-height: 1.2;
+  --text-table-heading: calc(var(--text-heading) * 5 / 9);
+  --text-table-heading--line-height: 1.4;
+}
+
+@media (width < 48rem) {
+  :root {
+    --text-heading: min(2.25rem, calc((100vw - 2rem) * 0.092));
+  }
 }
 
 html {

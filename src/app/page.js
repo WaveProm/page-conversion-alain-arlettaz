@@ -45,21 +45,23 @@ const Page = () => (
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
     >
-      <Image
-        src={heroVisual}
-        alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-[84%_center] md:object-[93%_center] lg:object-right"
-      />
+      <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-[3000/1687] max-md:w-[200%] max-md:-translate-y-1/2">
+        <Image
+          src={heroVisual}
+          alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
+          fill
+          priority
+          sizes="(min-width: 768px) 100vw, 200vw"
+          className="object-cover md:object-[93%_center] lg:object-right"
+        />
+      </div>
       <div aria-hidden="true" className="absolute inset-0 bg-black/70" />
       <div className="relative flex min-h-svh flex-col justify-end gap-12 pb-12 lg:gap-16 lg:pb-[min(6vw,86px)]">
         <div className="mb-auto grid">
           <Image
             src={genevaFlag}
             alt="Drapeau de Genève"
-            className="col-start-1 row-start-1 ml-[35px] h-24 w-auto self-start justify-self-start md:ml-[min(6vw,86px)]"
+            className="col-start-1 row-start-1 ml-[35px] h-12 w-auto md:h-24 self-start justify-self-start md:ml-[min(6vw,86px)]"
           />
           <div className="col-start-1 row-start-2 mt-4 flex max-w-full flex-col items-center gap-4 self-start justify-self-center sm:row-start-1">
             <Image
@@ -76,14 +78,14 @@ const Page = () => (
         </div>
         <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
           <p className="text-xl/[1.2] font-medium">École de peinture</p>
-          <h1 className="mt-2 text-5xl/[1.1] font-medium text-balance lg:text-[64px]/[1.1]">
+          <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
             Viens faire de{" "}
             <span className="bg-linear-to-r from-[#ff00aa] to-[#ffd400] bg-clip-text text-transparent">
               superbes rencontres
             </span>{" "}
             !
           </h1>
-          <p className="mt-2 text-3xl/[1.2]">
+          <p className="mt-2 text-[min(1.875rem,calc((100vw-70px)*0.08))]/[1.2] md:text-3xl/[1.2]">
             Cours de 3H à seulement{" "}
             <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
             <span className="text-now">30&nbsp;CHF</span> (10&nbsp;CHF/H).
@@ -92,7 +94,7 @@ const Page = () => (
           <Image
             src={googleRating}
             alt="5 étoiles sur Google"
-            className="mt-4 h-[1.2em] w-auto text-4xl"
+            className="mt-4 h-[1.2em] w-auto text-lg md:text-4xl"
           />
           <BookingAction />
         </div>
@@ -126,10 +128,10 @@ const Page = () => (
         </div>
       </div>
 
-      <div className="flex flex-col gap-12 px-(--gutter) pt-12 pb-20 [--gutter:max(1rem,5vw)] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--gutter:5vw]">
-        <section className="grid min-h-screen place-items-center px-[35px] md:justify-items-start md:px-0">
+      <div className="flex flex-col gap-24 overflow-x-clip px-(--gutter) pt-24 pb-20 [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--gutter:5vw]">
+        <section className="grid place-items-center md:justify-items-start">
           <div>
-            <h2 className="text-4xl/[1.2] font-medium text-balance">
+            <h2 className="text-heading font-medium text-balance">
               Tu cherches…
             </h2>
             <ul className="mt-8 grid gap-5">
@@ -158,16 +160,16 @@ const Page = () => (
                 <span>Un professeur renommé et pédagogue ?</span>
               </li>
             </ul>
-            <p className="mt-8 text-[28px]/[1.2]">T'es au bon endroit !</p>
+            <p className="mt-8 text-subheading">T'es au bon endroit !</p>
           </div>
         </section>
 
-        <section className="flex min-h-svh flex-col justify-center gap-12 lg:gap-16">
-          <div className="pr-[35px] lg:pr-[min(6%,86px)]">
-            <h2 className="text-4xl/[1.2] font-medium text-balance">
+        <section className="flex flex-col gap-12 lg:gap-16">
+          <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <h2 className="text-heading font-medium text-balance">
               Ton professeur, Alain Arlettaz
             </h2>
-            <p className="mt-2 text-[28px]/[1.2]">
+            <p className="mt-2 text-subheading">
               Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école en
               1992.
             </p>
@@ -179,7 +181,7 @@ const Page = () => (
               Avec Alain, tu es guidé de façon rassurante, avec des repères
               concrets dès les premières minutes.
             </p>
-            <p className="mt-4 text-[28px]/[1.2]">
+            <p className="mt-4 text-subheading">
               Créativité et ambiance de groupe conviviale :
             </p>
             <p className="mt-4">
@@ -211,10 +213,10 @@ const Page = () => (
 
         <section
           aria-label="Cours unitaire"
-          className="flex min-h-svh flex-col justify-center gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
+          className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
         >
-          <div className="pr-[35px] lg:pr-0">
-            <h2 className="flex items-center gap-[0.35em] text-4xl/[1.2] font-medium text-gold">
+          <div className="md:pr-[35px] lg:pr-0">
+            <h2 className="flex items-center gap-[0.35em] text-heading font-medium text-gold">
               <Image src={sparklesGold} alt="" className="h-[0.9em] w-auto" />
               <span>NOUVEAU</span>
             </h2>
@@ -243,13 +245,13 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="flex min-h-svh flex-col justify-center gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
-          <div className="pr-[35px] lg:pr-0">
-            <h2 className="text-4xl/[1.2] font-medium text-balance">
+        <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
+          <div className="md:pr-[35px] lg:pr-0">
+            <h2 className="text-heading font-medium text-balance">
               Tout est prévu pour toi, dont le matériel :
             </h2>
             <div className="mt-4 overflow-x-auto">
-              <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-xl [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
+              <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
                 <thead>
                   <tr>
                     <th>Matériel</th>
@@ -316,7 +318,7 @@ const Page = () => (
                 </tbody>
               </table>
             </div>
-            <h2 className="mt-8 text-4xl/[1.2] font-medium text-balance">
+            <h2 className="mt-8 text-heading font-medium text-balance">
               En plus, tu repars avec ta première œuvre d'art !
             </h2>
             <BookingAction />
@@ -333,10 +335,10 @@ const Page = () => (
 
         <section
           aria-label="Processus"
-          className="flex min-h-svh flex-col justify-center gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
+          className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
         >
-          <div className="pr-[35px] lg:pr-0">
-            <h2 className="text-4xl/[1.2] font-medium text-balance">
+          <div className="md:pr-[35px] lg:pr-0">
+            <h2 className="text-heading font-medium text-balance">
               Il ne manque plus que toi, ta place t'attend !
             </h2>
             <ol className="mt-8 grid gap-5 lg:mt-12">
@@ -391,13 +393,13 @@ const Page = () => (
 
         <section
           aria-label="Informations pratiques"
-          className="flex min-h-svh flex-col justify-center pr-[35px] lg:pr-[min(6%,86px)]"
+          className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]"
         >
-          <h2 className="text-4xl/[1.2] font-medium text-balance">
+          <h2 className="text-heading font-medium text-balance">
             Des cours pour chacun
           </h2>
           <div className="mt-6 overflow-x-auto">
-            <table className="w-full border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 min-[372px]:[&_td+td]:whitespace-nowrap [&_th]:py-[0.55rem] [&_th]:text-xl [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_tbody+tbody_th]:pt-6">
+            <table className="w-full border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 min-[372px]:[&_td+td]:whitespace-nowrap [&_th]:py-[0.55rem] [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_tbody+tbody_th]:pt-6">
               <tbody>
                 <tr>
                   <th colSpan={3} scope="colgroup">
@@ -429,7 +431,7 @@ const Page = () => (
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-[28px]/[1.2]">Rejoins-nous à la…</p>
+          <p className="mt-4 text-subheading">Rejoins-nous à la…</p>
           <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
             Rue de Bourgogne 25, 1203 Genève
             <br />
@@ -454,7 +456,6 @@ const Page = () => (
 
         <section
           aria-label="Tableau d'Alain Arlettaz"
-          className="flex min-h-svh flex-col justify-center"
         >
           <div className="max-md:-mx-(--gutter)">
             <Image
@@ -466,10 +467,10 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="flex min-h-svh flex-col justify-center px-[35px] md:pl-0 lg:pr-[min(6%,86px)]">
+        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
           <div className="md:max-w-[600px] lg:max-w-[1100px]">
             <div className="flex flex-col items-start gap-2">
-              <h2 className="text-4xl/[1.2] font-medium text-balance">
+              <h2 className="text-heading font-medium text-balance">
                 Mur des coups de cœur
               </h2>
               <Image
@@ -478,7 +479,7 @@ const Page = () => (
                 className="h-[1.2em] w-auto text-4xl"
               />
             </div>
-            <div className="mt-12 lg:mt-16 lg:columns-2 lg:gap-16 [&>figure]:mb-12 [&>figure]:break-inside-avoid lg:[&>figure]:mb-16 [&>figure:last-child]:mb-0">
+            <div className="mt-8 lg:mt-12 lg:columns-2 lg:gap-16 [&>figure]:mb-12 [&>figure]:break-inside-avoid lg:[&>figure]:mb-16 [&>figure:last-child]:mb-0">
               <Testimonial author="- Maria M.">
                 « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
                 tous les médiums. On apprend très vite toutes les techniques et
@@ -573,13 +574,13 @@ const Page = () => (
         </section>
 
         <section id="booking">
-          <h2 className="text-4xl/[1.2] font-medium text-balance">
+          <h2 className="text-heading font-medium text-balance">
             Calendrier de réservation
           </h2>
-          <p className="mt-2 text-[28px]/[1.2]">
+          <p className="mt-2 text-subheading">
             Tu as pensé à venir avec quelqu'un ?
           </p>
-          <p className="mt-4 text-[28px]/[1.2]">
+          <p className="mt-4 text-subheading">
             Si un nom te vient en tête, partage-lui le lien !
           </p>
           <ShareButton />
@@ -588,18 +589,18 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="flex min-h-svh flex-col justify-center px-[35px] md:pl-0 lg:pr-[min(6%,86px)]">
+        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
           <div className="md:max-w-[600px] lg:max-w-[1100px]">
-            <h2 className="text-4xl/[1.2] font-medium text-balance">
+            <h2 className="text-heading font-medium text-balance">
               Dans la presse
             </h2>
-            <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-2 lg:items-start lg:gap-16">
+            <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
               <div>
                 <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
                   « Des rêves colorés, des émotions fortes, un style très
                   personnel. »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressArbalete}
                     alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
@@ -613,7 +614,7 @@ const Page = () => (
                   « Le trait a du métier, l'académie n'a pas de secrets pour
                   Alain Arlettaz »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressSonges}
                     alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
@@ -627,7 +628,7 @@ const Page = () => (
                   « L'animation de groupe et la pédagogie active de M. Arlettaz
                   poussent chacun à donner le meilleur de lui-même »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressPorteOuverte}
                     alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
@@ -641,7 +642,7 @@ const Page = () => (
                   « Arlettaz propose dans ses œuvres un monde onirique fait de
                   symboles et de couleurs. »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressFemmes}
                     alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
@@ -650,7 +651,7 @@ const Page = () => (
                   />
                 </div>
               </div>
-              <div className="max-md:-mx-[calc(35px+var(--gutter))]">
+              <div className="max-md:-mx-(--gutter)">
                 <Image
                   src={pressDrawing}
                   alt="La liberté de la presse, dessin d'Alain Arlettaz"
@@ -663,7 +664,7 @@ const Page = () => (
                   « Très travailleur, il croit au précepte : “Cent fois sur le
                   métier, remettez votre ouvrage”. »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressSurrealiste}
                     alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
@@ -678,7 +679,7 @@ const Page = () => (
                   d'expression. Libre à eux ensuite de reproduire la réalité ou
                   de révéler leur imaginaire. »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressEnseignant}
                     alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
@@ -692,7 +693,7 @@ const Page = () => (
                   « Selon un programme bien structuré, il fait avancer chacun
                   selon son rythme et le pousse à se dépasser constamment. »
                 </Testimonial>
-                <div className="mt-4 max-md:-mx-[calc(35px+var(--gutter))]">
+                <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
                     src={pressDefi}
                     alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"

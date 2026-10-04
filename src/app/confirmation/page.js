@@ -1,4 +1,5 @@
 import Image from "next/image";
+import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 import painting from "@/assets/images/tableau-alain-arlettaz.jpg";
 import { sfProRounded } from "@/fonts/sfProRounded";
 
@@ -28,7 +29,14 @@ const Confirmation = () => (
         ton cours :
       </h1>
       <p className="mt-4">
-        1. Accepte la confirmation reçue par mail (regarde dans tes SPAMS)
+        1. Réponds{" "}
+        <span className="text-now">oui</span>{" "}
+        <Image
+          src={checkmark}
+          alt=""
+          className="inline h-[1.1em] w-auto align-[-0.2em]"
+        />{" "}
+        au mail que tu as reçu (regarde aussi dans tes SPAMS)
       </p>
       <p className="mt-4">
         2. Enregistre le numéro{" "}
