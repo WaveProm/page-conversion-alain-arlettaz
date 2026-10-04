@@ -344,6 +344,7 @@ const Page = () => (
                 <Image
                   src={calendarPlus}
                   alt=""
+                  loading="eager"
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
                 <span>Inscris-toi facilement en 15 secondes</span>
