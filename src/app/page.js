@@ -649,20 +649,6 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
-                  « Des rêves colorés, des émotions fortes, un style très
-                  personnel. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressArbalete}
-                    alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
-              <div>
                 <Testimonial author="- Alain Arlettaz, Coopération Genève, « Peintre et enseignant »">
                   « Mon rôle se borne à donner aux élèves les moyens
                   d'expression. Libre à eux ensuite de reproduire la réalité ou
@@ -672,6 +658,20 @@ const Page = () => (
                   <Image
                     src={pressEnseignant}
                     alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
+                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    className="h-auto w-full"
+                  />
+                </div>
+              </div>
+              <div>
+                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
+                  « Des rêves colorés, des émotions fortes, un style très
+                  personnel. »
+                </Testimonial>
+                <div className="mt-4 max-md:-mx-(--gutter)">
+                  <Image
+                    src={pressArbalete}
+                    alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
                   />
