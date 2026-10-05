@@ -4,7 +4,6 @@ import filigrane from "@/assets/brand/filigrane-alain-arlettaz.svg";
 import genevaFlag from "@/assets/brand/ge.svg";
 import logo from "@/assets/brand/logo-alain-complet.svg";
 import logoSignature from "@/assets/brand/logo-alain-signature.svg";
-import signature from "@/assets/brand/signature-alain-arlettaz.svg";
 import banknote from "@/assets/icons/banknote.fill.svg";
 import calendarPlus from "@/assets/icons/calendar.badge.plus.svg";
 import figures from "@/assets/icons/figure.2.svg";
@@ -55,15 +54,15 @@ const Page = () => (
           className="object-cover md:object-[93%_center] lg:object-right"
         />
       </div>
-      <div aria-hidden="true" className="absolute inset-0 bg-black/70" />
+      <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
       <div className="relative flex min-h-svh flex-col justify-end gap-12 pb-12 lg:gap-16 lg:pb-[min(6vw,86px)]">
         <div className="mb-auto grid">
           <Image
             src={genevaFlag}
             alt="Drapeau de Genève"
-            className="col-start-1 row-start-1 ml-[35px] h-12 w-auto md:h-24 self-start justify-self-start md:ml-[min(6vw,86px)]"
+            className="col-start-1 row-start-1 h-12 w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-24 md:justify-self-start"
           />
-          <div className="col-start-1 row-start-2 mt-4 flex max-w-full flex-col items-center gap-4 self-start justify-self-center sm:row-start-1">
+          <div className="col-start-1 row-start-2 mt-4 flex max-w-full flex-col items-center gap-4 self-start justify-self-center md:row-start-1">
             <Image
               src={logo}
               alt="Alain Arlettaz, 1992"
@@ -94,7 +93,7 @@ const Page = () => (
           <Image
             src={googleRating}
             alt="5 étoiles sur Google"
-            className="mt-4 h-[1.2em] w-auto text-lg md:text-4xl"
+            className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
           />
           <BookingAction />
         </div>
@@ -160,7 +159,6 @@ const Page = () => (
                 <span>Un professeur renommé et pédagogue ?</span>
               </li>
             </ul>
-            <p className="mt-8 text-subheading">T'es au bon endroit !</p>
           </div>
         </section>
 
@@ -174,25 +172,16 @@ const Page = () => (
               1992.
             </p>
             <p className="mt-4">
-              Depuis presque 40 ans, il accompagne des élèves de tous niveaux
-              dans l’apprentissage de la peinture.
-            </p>
-            <p className="mt-4">
-              Avec Alain, tu es guidé de façon rassurante, avec des repères
-              concrets dès les premières minutes.
+              Reconnu pour sa pédagogie hors-pair, depuis presque 40 ans, il
+              accompagne ses élèves dans l’apprentissage de la peinture.
             </p>
             <p className="mt-4 text-subheading">
-              Créativité et ambiance de groupe conviviale :
+              Créativité et ambiance de groupe conviviale
             </p>
             <p className="mt-4">
-              tout est réuni pour t'aider à progresser avec plaisir dans une
+              Tout est réuni pour t'aider à progresser avec plaisir dans une
               atmosphère d’échange et de bonne humeur.
             </p>
-            <Image
-              src={signature}
-              alt="Signature Alain Arlettaz"
-              className="mt-7 h-12 w-auto lg:h-18"
-            />
             <BookingAction />
           </div>
           <div className="grid gap-4 max-md:-mx-(--gutter) md:grid-cols-2">
@@ -319,7 +308,7 @@ const Page = () => (
               </table>
             </div>
             <h2 className="mt-8 text-heading font-medium text-balance">
-              En plus, tu repars avec ta première œuvre d'art !
+              Prêt(e) à créer ta 1ère œuvre d'art ?
             </h2>
             <BookingAction />
           </div>
@@ -431,7 +420,7 @@ const Page = () => (
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-subheading">Rejoins-nous à la…</p>
+          <p className="mt-4 text-subheading">On t'attend :</p>
           <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
             Rue de Bourgogne 25, 1203 Genève
             <br />
@@ -596,14 +585,14 @@ const Page = () => (
             </h2>
             <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
               <div>
-                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
-                  « Des rêves colorés, des émotions fortes, un style très
-                  personnel. »
+                <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
+                  « Arlettaz propose dans ses œuvres un monde onirique fait de
+                  symboles et de couleurs. »
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressArbalete}
-                    alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
+                    src={pressFemmes}
+                    alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
                   />
@@ -632,20 +621,6 @@ const Page = () => (
                   <Image
                     src={pressPorteOuverte}
                     alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
-              <div>
-                <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
-                  « Arlettaz propose dans ses œuvres un monde onirique fait de
-                  symboles et de couleurs. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressFemmes}
-                    alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
                   />
@@ -683,6 +658,20 @@ const Page = () => (
                   <Image
                     src={pressEnseignant}
                     alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
+                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    className="h-auto w-full"
+                  />
+                </div>
+              </div>
+              <div>
+                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
+                  « Des rêves colorés, des émotions fortes, un style très
+                  personnel. »
+                </Testimonial>
+                <div className="mt-4 max-md:-mx-(--gutter)">
+                  <Image
+                    src={pressArbalete}
+                    alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
                   />
