@@ -75,7 +75,7 @@ const Confirmation = () => (
           Si vous ne pouvez pas venir au cours réservé, merci de nous
           prévenir et de choisir une nouvelle date dans le{" "}
           <a
-            href="/#booking"
+            href="/#reservation"
             target="_blank"
             rel="noopener"
             className="underline decoration-1 underline-offset-[0.15em]"
