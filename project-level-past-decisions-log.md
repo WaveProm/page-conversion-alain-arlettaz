@@ -54,5 +54,7 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The card turns #1b1b1b and needs its lit, shaded and edge tones | They keep the orange's OKLCH lightness offsets around #1b1b1b: #2d2d2d, #0a0a0a, #3c3c3c and #161616 | inbox 003 |
 | 2026-10-26 | Every text of the green 16-course box needs 4.5:1 on #34c759, where white reads 2.22:1 and the red 1.60:1 | All its texts, struck price and strike included, take #1b1b1b at 7.76:1 | inbox 003 |
 | 2026-10-26 | The badge lines take the red and green of the page's prices and must shine like the card | The silvered line gives way to a `shinyLines` prop: each line keeps its colour and clips the card's 320 % gradient, built from that colour and its tints towards white, so no stop reads under the flat colour's contrast | inbox 004, 006 |
+| 2026-10-26 | The hero quote needs a publication logo for social proof, and La Presse Riviera-Chablais has no usable one | The hero line becomes the page's Tribune de Genève quote, signed by the white logo tdg.ch shows in its dark mode, a white block with black letters, saved as `public/press/tribune-de-geneve-white.svg`; the La Presse question is dropped | inbox 007 |
+| 2026-10-26 | The human wants « CHF » in capitals everywhere | Every « Chf » of « / » becomes « CHF »; /confirmation had none | inbox 008 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

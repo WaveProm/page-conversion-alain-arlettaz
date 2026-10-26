@@ -82,8 +82,15 @@ const Page = () => (
             <span className="text-now">40&nbsp;CHF</span>.
           </h1>
           <p className="mt-2 text-[min(1.875rem,calc((100vw-70px)*0.08))]/[1.2] md:text-3xl/[1.2]">
-            «&nbsp;L'académie n'a pas de secrets pour Alain Arlettaz&nbsp;» - La
-            Presse
+            «&nbsp;Des rêves colorés, des émotions fortes, un style très
+            personnel.&nbsp;»&nbsp;-&nbsp;
+            <Image
+              src="/press/tribune-de-geneve-white.svg"
+              alt="Tribune de Genève"
+              width={128}
+              height={50}
+              className="inline h-[1.4em] w-auto align-middle"
+            />
           </p>
           <Image
             src={googleRating}
@@ -446,10 +453,10 @@ const Page = () => (
                         8 cours de 3h, 1 fois par semaine, pendant 2 mois
                       </td>
                       <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        380.- Chf.
+                        380.- CHF.
                       </td>
                       <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (15.80 Chf./ heure)
+                        (15.80 CHF./ heure)
                       </td>
                     </tr>
                   </tbody>
@@ -467,17 +474,17 @@ const Page = () => (
                         16 cours de 3h, 2 fois par semaine, pendant 2 mois
                         <br />
                         <span className="font-bold">
-                          Vous économisez 210.- Chf.
+                          Vous économisez 210.- CHF.
                         </span>
                       </td>
                       <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
                         <s className="text-[0.9375rem] font-normal decoration-1 md:text-base">
-                          760.- Chf.
+                          760.- CHF.
                         </s>{" "}
-                        550.- Chf.
+                        550.- CHF.
                       </td>
                       <td className="align-top font-bold md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (11.45 Chf./ heure)
+                        (11.45 CHF./ heure)
                       </td>
                     </tr>
                   </tbody>
@@ -494,10 +501,10 @@ const Page = () => (
                     <tr>
                       <td className="align-top md:pr-5">8 cours de 2h</td>
                       <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        250.- Chf.
+                        250.- CHF.
                       </td>
                       <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (15.60 Chf./ heure)
+                        (15.60 CHF./ heure)
                       </td>
                     </tr>
                   </tbody>
