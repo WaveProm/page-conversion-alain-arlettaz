@@ -8,7 +8,7 @@ export const metadata = {
 };
 
 const Confirmation = () => (
-  <main className="grid min-h-svh content-center bg-[#f2f2eb] px-2 py-5 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-base/[1.5] text-ink md:py-12">
+  <main className="grid min-h-svh content-center bg-[#f5f5f7] px-2 py-5 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-base/[1.5] text-ink md:py-12">
     <div className="mx-auto w-full max-w-[36rem]">
       <h1 className="px-2 text-[1.375rem]/[1.2] font-medium text-balance md:px-0 md:text-[1.75rem]/[1.2]">
         Votre inscription n'est pas encore validée.

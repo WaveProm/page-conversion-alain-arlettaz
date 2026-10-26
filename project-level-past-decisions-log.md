@@ -76,5 +76,11 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The share button's orange `square` variant lost its only caller when the box left the confirmation's body | The variant becomes `filled`: Apple's system blue #007AFF, white text and icon, rounded like an iOS filled button; the pill of /122023 is unchanged | brief arlettaz-share-popup |
 | 2026-10-26 | The popup's photograph is generated in another session and lands on the base branch | The slot is a 3:2 box in the page's grey until the file is on origin, then the same file is referenced with no second copy | inbox 001 |
 | 2026-10-26 | The confirmation scrolled past one screen, 1380 px tall at 1440x900 and 1378 px at 375x667 | The footer leaves /confirmation, its type and spacing shrink, and its column is centred in one small viewport height; 320x568 still scrolls | inbox 015 |
+| 2026-10-26 | The accent is to come from the Richemont range of brandcolorcode.com, which lists one colour, Blue #004165 (Pantone 7694 C) | The call to action and the former orange band both take #004165, with white text at 10.80:1 | inbox 017 |
+| 2026-10-26 | The warm page grey #f2f2eb read old and heavy | #f5f5f7 replaces it wherever it was: the three home bands, the badge face, the confirmation background and the popup's « Non »; ink-soft on it reads 4.58:1 | inbox 017 |
+| 2026-10-26 | On mobile the teacher's portrait opened the section, above the text | Below lg the text comes first and the portrait follows it, reversing the earlier mobile order | inbox 017 |
+| 2026-10-26 | The material section waits for a product photograph still being generated | Its painting, second heading and call to action leave; the visual slot stays empty on lg and takes no room below lg | inbox 017 |
+| 2026-10-26 | « Je veux essayer la peinture » broke on three lines in the hero at 320 px | The label is balanced and centred, with 1em side padding below md: one line everywhere from 393 px, two lines in the hero at 375 px and in every call to action at 320 px | inbox 017 |
+| 2026-10-26 | The painting in the hero rendered badly on mobile | The hero takes back hero-2-polaroid-alain.jpg with its framing from before PR #6 | inbox 017 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

@@ -11,9 +11,9 @@ export const CallToAction = ({ children }) => (
 export const CallToActionLink = ({ children }) => (
   <a
     href="#booking"
-    className="inline-flex min-h-[3.9em] items-stretch bg-[#ff7605] text-lg/[1.3] text-white max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
+    className="inline-flex min-h-[3.9em] items-stretch bg-[#004165] text-lg/[1.3] text-white max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
   >
-    <span className="flex flex-1 items-center justify-center py-[1.2em] pr-[1.6em] pl-[2.2em]">
+    <span className="flex flex-1 items-center justify-center py-[1.2em] pr-[1.6em] pl-[2.2em] text-center text-balance max-md:px-[1em]">
       {children}
     </span>
     <span
