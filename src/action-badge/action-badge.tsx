@@ -17,6 +17,8 @@ export type ActionBadgeProps = {
   sectionId: string;
   upright?: true;
   gildedIcon?: true;
+  silveredIcon?: true;
+  shinyLines?: true;
 };
 
 const LineText = ({ text }: { text: ActionBadgeLine["text"] }) =>
@@ -41,13 +43,21 @@ export const ActionBadge = ({
   sectionId,
   upright,
   gildedIcon,
+  silveredIcon,
+  shinyLines,
 }: ActionBadgeProps) => {
   const variables: BadgeVariables = {
     "--action-badge-motif": `url("${icon.src}")`,
     "--action-badge-background": background,
   };
-  const lineClassName = upright ? `${styles.line} ${styles.upright}` : styles.line;
-  const motifClassName = gildedIcon ? `${styles.motif} ${styles.gilded}` : styles.motif;
+  const lineClassName = [styles.line, upright && styles.upright, shinyLines && styles.shiny]
+    .filter(Boolean)
+    .join(" ");
+  const motifClassName = gildedIcon
+    ? `${styles.motif} ${styles.gilded}`
+    : silveredIcon
+      ? `${styles.motif} ${styles.silvered}`
+      : styles.motif;
 
   return (
     <BadgeMotion style={variables}>

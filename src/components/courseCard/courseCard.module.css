@@ -194,7 +194,7 @@
   display: flex;
   align-items: center;
   gap: 0.3em;
-  background-image: var(--card-gold);
+  background-image: var(--card-lead, var(--card-gold));
   font-size: 3.92cqi;
   line-height: 1.1;
 }
@@ -259,15 +259,20 @@
 .price {
   grid-area: price;
   align-self: end;
-  color: #34c759;
+  background-image: var(--card-price-metal, none);
+  background-position: var(--card-ink-shift) 50%;
+  background-size: 320% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: var(--card-price, #34c759);
   font-size: 4.4em;
   line-height: 1;
   white-space: nowrap;
 }
 
 .was {
-  color: #ff3b30;
-  text-decoration-color: #ff3b30;
+  color: var(--card-was, #ff3b30);
+  text-decoration-color: var(--card-was-line, var(--card-was, #ff3b30));
   text-decoration-thickness: 0.08em;
 }
 
