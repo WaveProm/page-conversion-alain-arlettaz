@@ -1,4 +1,5 @@
 import Image from "next/image";
+import arrowRight from "@/assets/icons/arrow.right.svg";
 import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 
 export const CallToAction = ({ children }) => (
@@ -7,16 +8,21 @@ export const CallToAction = ({ children }) => (
   </div>
 );
 
-export const CallToActionLink = ({ children, onDark }) => (
+export const CallToActionLink = ({ children }) => (
   <a
     href="#booking"
-    className={`inline-flex min-h-[3.5em] items-center justify-center border pr-[2.8em] pl-[3em] text-lg/[1.3] max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${
-      onDark
-        ? "border-white bg-white text-[#c74300]"
-        : "border-[#c74300] bg-[#c74300] text-white"
-    }`}
+    className="inline-flex min-h-[3.9em] items-stretch bg-[#ff7605] text-lg/[1.3] text-white max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
   >
-    {children}
+    <span className="flex flex-1 items-center justify-center py-[1.2em] pr-[1.6em] pl-[2.2em]">
+      {children}
+    </span>
+    <span
+      aria-hidden="true"
+      className="my-[0.55em] border-l border-dashed border-white"
+    />
+    <span className="flex items-center px-[1.1em]">
+      <Image src={arrowRight} alt="" className="h-[1.15em] w-auto" />
+    </span>
   </a>
 );
 

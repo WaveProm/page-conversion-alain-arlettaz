@@ -15,7 +15,6 @@ import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
-import heroVisual from "@/assets/images/hero-2-polaroid-alain.jpg";
 import drapedFigures from "@/assets/images/painting-3.jpg";
 import polaroid from "@/assets/images/polaroid-alain-arlettaz.jpg";
 import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
@@ -38,24 +37,23 @@ import card from "@/components/courseCard/courseCard.module.css";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
 import { sfPro } from "@/fonts/sfPro";
-import paper from "../../public/textures/paper-faint-fibre.jpg";
 
 const Page = () => (
   <main
-    className={`${sfPro.className} bg-white text-lg/[1.7] text-ink`}
+    className={`${sfPro.className} overflow-x-clip bg-white text-lg/[1.7] text-ink`}
   >
     <section
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
     >
-      <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-[3000/1687] max-md:w-[200%] max-md:-translate-y-1/2">
+      <div className="absolute inset-0">
         <Image
-          src={heroVisual}
-          alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
+          src={bluePortrait}
+          alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
           fill
           priority
-          sizes="(min-width: 768px) 100vw, 200vw"
-          className="object-cover md:object-[93%_center] lg:object-right"
+          sizes="100vw"
+          className="object-cover"
         />
       </div>
       <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
@@ -82,9 +80,7 @@ const Page = () => (
         <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
           <p className="text-xl/[1.2] font-medium">École de peinture</p>
           <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
-            Peignez 3H avec un{" "}
-            <span className="text-[#008aa1]">professeur passionné</span>{" "}
-            pour seulement{" "}
+            Peignez 3H avec un professeur passionné pour seulement{" "}
             <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
             <span className="text-now">40&nbsp;CHF</span>.
           </h1>
@@ -98,7 +94,7 @@ const Page = () => (
             className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
           />
           <CallToAction>
-            <CallToActionLink onDark>Je veux peindre !</CallToActionLink>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
             <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
           </CallToAction>
         </div>
@@ -121,7 +117,7 @@ const Page = () => (
     <div className="relative">
       <div
         aria-hidden="true"
-        className="absolute inset-y-0 left-[1%] hidden w-[calc(100vh*62.55/800)] lg:block"
+        className="absolute inset-y-0 left-[1%] z-10 hidden w-[calc(100vh*62.55/800)] lg:block"
       >
         <div className="sticky top-0 h-screen">
           <Image
@@ -132,8 +128,8 @@ const Page = () => (
         </div>
       </div>
 
-      <div className="flex flex-col gap-24 overflow-x-clip px-(--gutter) pt-24 pb-20 [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--gutter:5vw]">
-        <section className="-mx-(--gutter) grid place-items-center bg-[#c74300] px-(--gutter) py-10 text-white md:justify-items-start">
+      <div className="flex flex-col gap-24 px-(--gutter) pt-24 pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
+        <section className="-mx-(--gutter) grid place-items-center bg-[#ff7605] px-(--gutter) py-10 text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
           <div>
             <h2 className="text-heading font-medium text-balance">
               Vous cherchez…
@@ -214,7 +210,7 @@ const Page = () => (
             <div className="w-[min(440px,100%)]">
               <CardMotion>
                 <div
-                  className={`${card.stage} [--card-surface:#e9e3d5] [--card-surface-deep:#cdc4ae] [--card-surface-pale:#f7f3ea]`}
+                  className={`${card.stage} [--card-core-lit:#ffbe97] [--card-core-shade:#e97222] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-lead:linear-gradient(#182038,#182038)] [--card-metal:linear-gradient(#182038,#182038)] [--card-price:#182038] [--card-surface:#ff7605] [--card-surface-deep:#dc5700] [--card-surface-pale:#ff9e61] [--card-was:#7a1a10]`}
                 >
                   <div className={card.tilt}>
                     <div className={card.card}>
@@ -227,13 +223,6 @@ const Page = () => (
                       <span className={card.edge} />
                       <span className={card.edge} />
                       <div className={card.face}>
-                        <Image
-                          src={paper}
-                          alt=""
-                          fill
-                          sizes="440px"
-                          className="object-cover"
-                        />
                         <div className={card.print}>
                           <span
                             className={card.brush}
@@ -282,7 +271,7 @@ const Page = () => (
           </CallToAction>
         </SideVisualSection>
 
-        <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10">
+        <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
         <SideVisualSection
           visual={
             <div className="max-md:-mx-(--gutter)">
@@ -438,7 +427,7 @@ const Page = () => (
 
         <section
           aria-label="Informations pratiques"
-          className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10"
+          className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
         >
           <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
             <h2 className="text-heading font-medium text-balance">
@@ -453,7 +442,7 @@ const Page = () => (
                   <tbody>
                     <tr>
                       <td className="pr-5 align-top">
-                        8 cours de 3h 1 fois par semaine pendant 2 mois
+                        8 cours de 3h, 1 fois par semaine, pendant 2 mois
                       </td>
                       <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
                         380.- Chf.
@@ -474,7 +463,7 @@ const Page = () => (
                           Plus avantageux pour vous
                         </span>
                         <br />
-                        16 cours de 3h 2 fois par semaine pendant 2 mois
+                        16 cours de 3h, 2 fois par semaine, pendant 2 mois
                         <br />
                         <span className="text-now">
                           Vous économisez 210.- Chf.
@@ -560,7 +549,7 @@ const Page = () => (
           <div className="md:max-w-[600px] lg:max-w-[1100px]">
             <div className="flex flex-col items-start gap-2">
               <h2 className="text-heading font-medium text-balance">
-                Mur des coups de cœur
+                Les coups de cœur des élèves
               </h2>
               <Image
                 src={googleRating}
@@ -667,14 +656,9 @@ const Page = () => (
             Calendrier de réservation
           </h2>
           <ol className="mt-4 grid gap-2">
-            <li>1. Cliquez sur un jour disponible dans le calendrier.</li>
-            <li>2. Cliquez sur l'horaire qui vous convient.</li>
-            <li>3. Inscrivez votre nom et votre adresse e-mail.</li>
-            <li>
-              4. Ajoutez votre numéro de téléphone, l'indicatif suisse +41 est
-              déjà choisi.
-            </li>
-            <li>5. Cliquez sur « Confirmer » pour réserver votre place.</li>
+            <li>1. Choisissez un jour, puis un horaire.</li>
+            <li>2. Remplissez vos coordonnées.</li>
+            <li>3. Cliquez sur « Confirmer ».</li>
           </ol>
           <div className="mt-6 max-md:-mx-(--gutter)">
             <CalCalendar />
@@ -802,14 +786,14 @@ const Page = () => (
 
     <ActionBadge
       lines={[
-        { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
-        { text: "40 CHF", color: "#34c759" },
-        { text: "-32 %", color: "#30d158" },
+        { text: [{ text: "59 CHF", struck: true }], color: "#7a1a10" },
+        { text: "40 CHF", color: "#182038" },
+        { text: "-32 %", color: "#182038" },
       ]}
       icon={paintbrushTile}
-      gildedIcon
+      silveredIcon
       upright
-      background="#b3c7f5"
+      background="#ff7605"
       sectionId="booking"
     />
   </main>
