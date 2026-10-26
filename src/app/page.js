@@ -16,7 +16,6 @@ import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
 import drapedFigures from "@/assets/images/painting-3.jpg";
-import polaroid from "@/assets/images/polaroid-alain-arlettaz.jpg";
 import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
 import pressArbalete from "@/assets/press/arbalete.jpg";
 import pressDefi from "@/assets/press/defi.jpg";
@@ -26,6 +25,7 @@ import pressDrawing from "@/assets/press/la-liberte-de-la-presse.png";
 import pressPorteOuverte from "@/assets/press/porte_ouverte.jpg";
 import pressSonges from "@/assets/press/songes.jpg";
 import pressSurrealiste from "@/assets/press/surrealiste.jpg";
+import tribuneDeGeneve from "@/assets/press/tribune-de-geneve.svg";
 import CalCalendar from "@/components/cal";
 import {
   CallToAction,
@@ -54,48 +54,48 @@ const Page = () => (
         />
       </div>
       <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
-      <div className="relative flex min-h-svh flex-col justify-end gap-12 pb-12 lg:gap-16 lg:pb-[min(6vw,86px)]">
+      <div className="relative flex min-h-svh flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((100svh-137px)/708)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/723)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/828)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/738)))]">
         <div className="mb-auto grid">
           <Image
             src={genevaFlag}
             alt="Drapeau de Genève"
-            className="col-start-1 row-start-1 h-12 w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-24 md:justify-self-start"
+            className="col-start-1 row-start-1 h-[calc(40*var(--hero-px))] w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-[calc(96*var(--hero-px))] md:justify-self-start"
           />
-          <div className="col-start-1 row-start-2 mt-4 flex max-w-full flex-col items-center gap-4 self-start justify-self-center md:row-start-1">
+          <div className="col-start-1 row-start-2 mt-[calc(12*var(--hero-px))] flex max-w-full flex-col items-center gap-[calc(10*var(--hero-px))] self-start justify-self-center md:row-start-1 md:mt-[calc(16*var(--hero-px))] md:gap-[calc(16*var(--hero-px))]">
             <Image
               src={logo}
               alt="Alain Arlettaz, 1992"
-              className="h-auto w-[286px] max-w-full invert"
+              className="h-[calc(32*var(--hero-px))] w-auto invert md:h-[calc(39*var(--hero-px))]"
             />
             <Image
               src={logoSignature}
               alt="Signature Alain Arlettaz"
-              className="h-12 w-auto invert"
+              className="h-[calc(36*var(--hero-px))] w-auto invert md:h-[calc(48*var(--hero-px))]"
             />
           </div>
         </div>
         <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <p className="text-xl/[1.2] font-medium">École de peinture</p>
-          <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
+          <p className="text-[calc(18*var(--hero-px))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
+            École de peinture
+          </p>
+          <h1 className="mt-[calc(8*var(--hero-px))] text-[min(calc(36*var(--hero-px)),calc((100vw-70px)*0.1125))]/none font-medium text-balance md:text-[calc(48*var(--hero-px))]/[1.1] lg:text-[calc(64*var(--hero-px))]">
             Peignez 3H avec un professeur passionné pour seulement{" "}
             <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
             <span className="text-now">40&nbsp;CHF</span>.
           </h1>
-          <p className="mt-2 text-[min(1.875rem,calc((100vw-70px)*0.08))]/[1.2] md:text-3xl/[1.2]">
+          <p className="mt-[calc(8*var(--hero-px))] text-[min(calc(30*var(--hero-px)),calc((100vw-70px)*0.08))]/[1.2] md:text-[calc(30*var(--hero-px))]">
             «&nbsp;Des rêves colorés, des émotions fortes, un style très
             personnel.&nbsp;»&nbsp;-&nbsp;
             <Image
-              src="/press/tribune-de-geneve-white.svg"
+              src={tribuneDeGeneve}
               alt="Tribune de Genève"
-              width={128}
-              height={50}
               className="inline h-[1.4em] w-auto align-middle"
             />
           </p>
           <Image
             src={googleRating}
             alt="5 étoiles sur Google"
-            className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
+            className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
           />
           <CallToAction>
             <CallToActionLink>Je veux peindre !</CallToActionLink>
@@ -103,14 +103,14 @@ const Page = () => (
           </CallToAction>
         </div>
         <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <figure className="max-w-[38rem] border border-white/60 px-5 py-4 md:px-6 md:py-5">
+          <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[calc(16*var(--hero-px))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
             <blockquote>
-              <p className="text-base/[1.45]">
+              <p>
                 «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
                 vite et on est très vite satisfait des résultats.&nbsp;»
               </p>
             </blockquote>
-            <figcaption className="mt-2 text-base/[1.45] font-medium">
+            <figcaption className="mt-[calc(8*var(--hero-px))] font-medium">
               - Maria M.
             </figcaption>
           </figure>
@@ -167,8 +167,16 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="flex flex-col gap-12 lg:gap-16">
-          <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+        <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
+          <div className="max-md:-mx-(--gutter)">
+            <Image
+              src={portrait}
+              alt="Alain Arlettaz dans son atelier"
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="h-auto w-full"
+            />
+          </div>
+          <div className="md:pr-[35px] lg:pr-0">
             <h2 className="text-heading font-medium text-balance">
               Votre professeur, Alain Arlettaz
             </h2>
@@ -191,24 +199,6 @@ const Page = () => (
               <CallToActionLink>Je veux peindre !</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
-          </div>
-          <div className="contents md:grid md:grid-cols-2 md:gap-4">
-            <div className="max-md:order-first max-md:-mx-(--gutter)">
-              <Image
-                src={polaroid}
-                alt="Polaroid d'un cours à l'atelier, des élèves peignent à leur chevalet"
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="h-auto w-full"
-              />
-            </div>
-            <div className="max-md:-mx-(--gutter)">
-              <Image
-                src={portrait}
-                alt="Alain Arlettaz dans son atelier"
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="h-auto w-full"
-              />
-            </div>
           </div>
         </section>
 
@@ -511,11 +501,11 @@ const Page = () => (
                 </table>
               </div>
             </div>
-            <div className="mt-8 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-              <p className="text-table-heading font-medium tracking-[0.04em] text-ink-soft">
-                Accès :
-              </p>
-              <p className="mt-3 text-[0.9375rem]/[2] text-ink-soft">
+            <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+              Accès
+            </h3>
+            <div className="mt-3 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+              <p className="text-[0.9375rem]/[2] text-ink-soft">
                 Rue de Bourgogne 25, 1203 Genève
                 <br />
                 Bus{" "}
@@ -806,7 +796,7 @@ const Page = () => (
       silveredIcon
       shinyLines
       upright
-      background="#1b1b1b"
+      background="#f2f2eb"
       sectionId="booking"
     />
   </main>
