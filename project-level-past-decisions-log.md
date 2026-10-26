@@ -82,5 +82,7 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The material section waits for a product photograph still being generated | Its painting, second heading and call to action leave; the visual slot stays empty on lg and takes no room below lg | inbox 017 |
 | 2026-10-26 | « Je veux essayer la peinture » broke on three lines in the hero at 320 px | The label is balanced and centred, with 1em side padding below md: one line everywhere from 393 px, two lines in the hero at 375 px and in every call to action at 320 px | inbox 017 |
 | 2026-10-26 | The painting in the hero rendered badly on mobile | The hero takes back hero-2-polaroid-alain.jpg with its framing from before PR #6 | inbox 017 |
+| 2026-10-26 | « L'ancienne image du hero » meant the very first home page, not the polaroids of the « superbes rencontres » page | The hero references public/hero.png, the photo of 9148b07, by path since /769266 already uses it, and hero-2-polaroid-alain.jpg leaves the home page | inbox 019 |
+| 2026-10-26 | The material photograph arrived, validated, to sit under the price table | The material section stacks heading, table and photo in one column on every width, the photo at the white box's width; the file is added once as src/assets/images/painting-material.png | inbox 019 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

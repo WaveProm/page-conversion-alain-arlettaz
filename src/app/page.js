@@ -15,7 +15,7 @@ import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
-import heroVisual from "@/assets/images/hero-2-polaroid-alain.jpg";
+import paintingMaterial from "@/assets/images/painting-material.png";
 import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
 import pressArbalete from "@/assets/press/arbalete.jpg";
 import pressDefi from "@/assets/press/defi.jpg";
@@ -45,14 +45,14 @@ const Page = () => (
         aria-label="Hero"
         className="relative overflow-hidden bg-black text-white"
       >
-        <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-[3000/1687] max-md:w-[200%] max-md:-translate-y-1/2">
+        <div className="absolute inset-0">
           <Image
-            src={heroVisual}
-            alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
+            src="/hero.png"
+            alt="Une élève sourit devant son chevalet, pinceau et palette en main, dans un atelier"
             fill
             priority
-            sizes="(min-width: 768px) 100vw, 200vw"
-            className="object-cover md:object-[93%_center] lg:object-right"
+            sizes="100vw"
+            className="object-cover"
           />
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
@@ -270,81 +270,89 @@ const Page = () => (
             </CallToAction>
           </SideVisualSection>
 
-          <div className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-          <SideVisualSection>
-            <h2 className="text-heading font-medium text-balance">
-              Tout est prévu pour vous, dont le matériel :
-            </h2>
-            <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-              <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
-                <thead>
-                  <tr>
-                    <th>Matériel</th>
-                    <th>Prix</th>
-                    <th>Pour vous</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Toile 40x50 cm</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈39.80 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Peinture</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈39.00 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Pinceaux</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈33.10 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Tablier</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈20.00 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
-                    <td>Total</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈131.90 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          <section className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+            <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+              <h2 className="text-heading font-medium text-balance">
+                Tout est prévu pour vous, dont le matériel :
+              </h2>
+              <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
+                  <thead>
+                    <tr>
+                      <th>Matériel</th>
+                      <th>Prix</th>
+                      <th>Pour vous</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Toile 40x50 cm</td>
+                      <td>
+                        <s className="text-was decoration-was decoration-1">
+                          ≈39.80 CHF
+                        </s>
+                      </td>
+                      <td>
+                        <span className="text-now">0 CHF</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Peinture</td>
+                      <td>
+                        <s className="text-was decoration-was decoration-1">
+                          ≈39.00 CHF
+                        </s>
+                      </td>
+                      <td>
+                        <span className="text-now">0 CHF</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Pinceaux</td>
+                      <td>
+                        <s className="text-was decoration-was decoration-1">
+                          ≈33.10 CHF
+                        </s>
+                      </td>
+                      <td>
+                        <span className="text-now">0 CHF</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Tablier</td>
+                      <td>
+                        <s className="text-was decoration-was decoration-1">
+                          ≈20.00 CHF
+                        </s>
+                      </td>
+                      <td>
+                        <span className="text-now">0 CHF</span>
+                      </td>
+                    </tr>
+                    <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
+                      <td>Total</td>
+                      <td>
+                        <s className="text-was decoration-was decoration-1">
+                          ≈131.90 CHF
+                        </s>
+                      </td>
+                      <td>
+                        <span className="text-now">0 CHF</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="mt-4 max-md:mx-[calc(0.5rem-var(--gutter))]">
+                <Image
+                  src={paintingMaterial}
+                  alt="La toile, le tablier, trois tubes de peinture et trois pinceaux fournis pour le cours"
+                  sizes="(min-width: 1024px) 80vw, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
             </div>
-          </SideVisualSection>
-          </div>
+          </section>
 
           <SideVisualSection
             label="Processus"
