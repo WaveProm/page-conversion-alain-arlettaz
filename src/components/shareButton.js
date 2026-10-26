@@ -8,7 +8,7 @@ import { shareLink } from "./shareLink";
 
 const copiedDurationMs = 2000;
 
-const ShareButton = ({ path, square }) => {
+const ShareButton = ({ path, filled }) => {
   const [copiedAt, setCopiedAt] = useState(null);
 
   useEffect(() => {
@@ -27,20 +27,26 @@ const ShareButton = ({ path, square }) => {
   };
 
   return (
-    <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
+    <div
+      className={
+        filled
+          ? "grid justify-items-center gap-2"
+          : "mt-4 flex flex-wrap items-center gap-x-3 gap-y-2"
+      }
+    >
       <button
         type="button"
         onClick={share}
         className={
-          square
-            ? "inline-flex min-h-[3.5em] items-center justify-center gap-[0.4em] bg-[#ff7605] pr-[2.8em] pl-[3em] text-lg/[1.3] text-white max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+          filled
+            ? "inline-flex min-h-[3.125rem] w-full items-center justify-center gap-[0.4em] rounded-xl bg-[#007aff] px-4 text-[1.0625rem]/[1.3] font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
             : "inline-flex min-h-[2.756em] items-center gap-[0.4em] rounded-full border border-booking pr-[1.159em] pl-[1.35em] text-lg/[1.3] text-booking focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         }
       >
         <Image
           src={shareIcon}
           alt=""
-          className={square ? "h-[1.1em] w-auto brightness-0 invert" : "h-[1.1em] w-auto"}
+          className={filled ? "h-[1.1em] w-auto brightness-0 invert" : "h-[1.1em] w-auto"}
         />
         Je partage le lien
       </button>

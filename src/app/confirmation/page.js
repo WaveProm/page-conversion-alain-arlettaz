@@ -2,7 +2,7 @@ import Image from "next/image";
 import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 import info from "@/assets/icons/info.circle.fill.svg";
 import Footer from "@/components/footer";
-import ShareButton from "@/components/shareButton";
+import SharePopup from "@/components/sharePopup";
 
 export const metadata = {
   robots: { index: false },
@@ -88,21 +88,12 @@ const Confirmation = () => (
           </span>
         </p>
 
-        <section className="mt-12 bg-white px-4 py-8 md:mt-16 md:p-10">
-          <h2 className="text-table-heading font-medium">
-            Vous avez pensé à venir avec quelqu'un&nbsp;?
-          </h2>
-          <p className="mt-2">
-            Si un nom vous vient en tête, partagez-lui le lien&nbsp;!
-          </p>
-          <ShareButton path="/" square />
-        </section>
-
         <div className="mt-12 px-2 md:mt-16 md:px-0">
           <p className="text-subheading">À très vite&nbsp;!</p>
           <p className="mt-2">- Alain</p>
         </div>
       </div>
+      <SharePopup />
     </main>
     <Footer />
   </>
