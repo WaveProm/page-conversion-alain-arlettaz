@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef } from "react";
 import ShareButton from "./shareButton";
 
@@ -18,7 +19,15 @@ const SharePopup = () => {
       aria-labelledby="share-popup-title"
       className="m-auto w-[calc(100%-2rem)] max-w-[24rem] overflow-hidden rounded-2xl border-0 bg-white p-0 text-ink outline-none backdrop:bg-black/60"
     >
-      <div className="aspect-[3/2] w-full bg-[#e5e3dc]" />
+      <Image
+        src="/friends-laughing-at-the-studio.png"
+        width={2048}
+        height={1360}
+        sizes="24rem"
+        priority
+        alt="Deux amies qui rient en peignant à l'atelier"
+        className="aspect-[3/2] w-full bg-[#e5e3dc] object-cover"
+      />
       <div className="p-5 sm:p-6">
         <h2 id="share-popup-title" className="text-table-heading font-medium">
           Vous avez pensé à venir avec quelqu'un&nbsp;?
