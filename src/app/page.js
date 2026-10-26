@@ -8,11 +8,9 @@ import banknote from "@/assets/icons/banknote.fill.svg";
 import calendarPlus from "@/assets/icons/calendar.badge.plus.svg";
 import figures from "@/assets/icons/figure.2.svg";
 import graduationCap from "@/assets/icons/graduationcap.fill.svg";
-import info from "@/assets/icons/info.circle.fill.svg";
 import paintbrushTile from "@/assets/icons/paintbrush-tile.svg";
 import paintbrush from "@/assets/icons/paintbrush.pointed.fill.svg";
 import partyPopper from "@/assets/icons/party.popper.fill.svg";
-import sparklesGold from "@/assets/icons/sparkles.gold.svg";
 import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
@@ -29,10 +27,15 @@ import pressDrawing from "@/assets/press/la-liberte-de-la-presse.png";
 import pressPorteOuverte from "@/assets/press/porte_ouverte.jpg";
 import pressSonges from "@/assets/press/songes.jpg";
 import pressSurrealiste from "@/assets/press/surrealiste.jpg";
-import BookingAction from "@/components/bookingAction";
 import CalCalendar from "@/components/cal";
-import CourseCard from "@/components/courseCard/courseCard";
-import ShareButton from "@/components/shareButton";
+import {
+  CallToAction,
+  CallToActionDetail,
+  CallToActionLink,
+} from "@/components/callToAction";
+import CardMotion from "@/components/courseCard/cardMotion";
+import card from "@/components/courseCard/courseCard.module.css";
+import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
 import { sfProRounded } from "@/fonts/sfProRounded";
 
@@ -78,24 +81,27 @@ const Page = () => (
         <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
           <p className="text-xl/[1.2] font-medium">École de peinture</p>
           <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
-            Viens faire de{" "}
+            Peignez 3H avec un{" "}
             <span className="bg-linear-to-r from-[#ff00aa] to-[#ffd400] bg-clip-text text-transparent">
-              superbes rencontres
+              professeur passionné
             </span>{" "}
-            !
+            pour seulement{" "}
+            <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
+            <span className="text-now">40&nbsp;CHF</span>.
           </h1>
           <p className="mt-2 text-[min(1.875rem,calc((100vw-70px)*0.08))]/[1.2] md:text-3xl/[1.2]">
-            Cours de 3H à seulement{" "}
-            <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
-            <span className="text-now">30&nbsp;CHF</span> (10&nbsp;CHF/H).
+            «&nbsp;L'académie n'a pas de secrets pour Alain Arlettaz&nbsp;» - La
+            Presse
           </p>
-          <p className="mt-2">*jusqu'au 1er&nbsp;novembre</p>
           <Image
             src={googleRating}
             alt="5 étoiles sur Google"
             className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
           />
-          <BookingAction />
+          <CallToAction>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+          </CallToAction>
         </div>
         <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
           <figure className="max-w-[38rem]">
@@ -131,7 +137,7 @@ const Page = () => (
         <section className="grid place-items-center md:justify-items-start">
           <div>
             <h2 className="text-heading font-medium text-balance">
-              Tu cherches…
+              Vous cherchez…
             </h2>
             <ul className="mt-8 grid gap-5">
               <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
@@ -156,7 +162,7 @@ const Page = () => (
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
-                <span>Un professeur renommé et pédagogue ?</span>
+                <span>Un professeur passionné et pédagogue ?</span>
               </li>
             </ul>
           </div>
@@ -165,7 +171,7 @@ const Page = () => (
         <section className="flex flex-col gap-12 lg:gap-16">
           <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
             <h2 className="text-heading font-medium text-balance">
-              Ton professeur, Alain Arlettaz
+              Votre professeur, Alain Arlettaz
             </h2>
             <p className="mt-2 text-subheading">
               Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école en
@@ -176,13 +182,16 @@ const Page = () => (
               accompagne ses élèves dans l’apprentissage de la peinture.
             </p>
             <p className="mt-4 text-subheading">
-              Créativité et ambiance de groupe conviviale
+              Passion pour la peinture et ambiance conviviale
             </p>
             <p className="mt-4">
-              Tout est réuni pour t'aider à progresser avec plaisir dans une
+              Tout est réuni pour vous aider à progresser avec plaisir dans une
               atmosphère d’échange et de bonne humeur.
             </p>
-            <BookingAction />
+            <CallToAction>
+              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+            </CallToAction>
           </div>
           <div className="grid gap-4 max-md:-mx-(--gutter) md:grid-cols-2">
             <Image
@@ -200,185 +209,222 @@ const Page = () => (
           </div>
         </section>
 
-        <section
-          aria-label="Cours unitaire"
-          className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
+        <SideVisualSection
+          label="Initiation"
+          visual={
+            <div className="w-[min(440px,100%)]">
+              <CardMotion>
+                <div className={card.stage}>
+                  <div className={card.tilt}>
+                    <div className={card.card}>
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <span className={card.edge} />
+                      <div className={card.face}>
+                        <div className={card.print}>
+                          <span
+                            className={card.brush}
+                            role="img"
+                            aria-label="Pinceau"
+                          />
+                          <p className={card.lead}>
+                            <span className={card.sparkles} aria-hidden="true" />
+                            NOUVEAU
+                          </p>
+                          <p className={card.title}>
+                            Initiation{" "}
+                            <span className={card.tail}>à la peinture</span>
+                          </p>
+                          <p className={card.detail}>3H (13,33 CHF/H)</p>
+                          <span
+                            className={card.mark}
+                            role="img"
+                            aria-label="Alain Arlettaz"
+                          />
+                          <p className={card.price}>
+                            <s className={card.was}>59 CHF</s> 40 CHF
+                          </p>
+                        </div>
+                        <span className={card.light} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </CardMotion>
+            </div>
+          }
         >
-          <div className="md:pr-[35px] lg:pr-0">
-            <h2 className="flex items-center gap-[0.35em] text-heading font-medium text-gold">
-              <Image src={sparklesGold} alt="" className="h-[0.9em] w-auto" />
-              <span>NOUVEAU</span>
-            </h2>
-            <p className="mt-4">
-              Nous te proposons le cours à l'unité à{" "}
-              <span className="text-now">30&nbsp;CHF</span> (10 CHF/h seulement)
-              pour que tu puisses démarrer à ton rythme ou simplement découvrir.
-            </p>
-            <p className="mt-4 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-[0.5em]">
+          <h2 className="text-heading font-medium text-balance">
+            Pour commencer facilement
+          </h2>
+          <p className="mt-4">
+            Nous vous proposons l'initiation à{" "}
+            <span className="text-now">40&nbsp;CHF</span> (13,33 CHF/h
+            seulement) pour que vous puissiez démarrer à votre rythme ou
+            simplement découvrir.
+          </p>
+          <CallToAction>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+          </CallToAction>
+        </SideVisualSection>
+
+        <SideVisualSection
+          visual={
+            <div className="max-md:-mx-(--gutter)">
               <Image
-                src={info}
+                src={drapedFigures}
+                alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+          }
+        >
+          <h2 className="text-heading font-medium text-balance">
+            Tout est prévu pour vous, dont le matériel :
+          </h2>
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
+              <thead>
+                <tr>
+                  <th>Matériel</th>
+                  <th>Prix</th>
+                  <th>Pour vous</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Toile 40x50 cm</td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      ≈39.80 CHF
+                    </s>
+                  </td>
+                  <td>
+                    <span className="text-now">0 CHF</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Peinture</td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      ≈39.00 CHF
+                    </s>
+                  </td>
+                  <td>
+                    <span className="text-now">0 CHF</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Pinceaux</td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      ≈33.10 CHF
+                    </s>
+                  </td>
+                  <td>
+                    <span className="text-now">0 CHF</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Tablier</td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      ≈20.00 CHF
+                    </s>
+                  </td>
+                  <td>
+                    <span className="text-now">0 CHF</span>
+                  </td>
+                </tr>
+                <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
+                  <td>Total</td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      ≈131.90 CHF
+                    </s>
+                  </td>
+                  <td>
+                    <span className="text-now">0 CHF</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h2 className="mt-8 text-heading font-medium text-balance">
+            Prêt(e) à créer votre 1ère œuvre d'art ?
+          </h2>
+          <CallToAction>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+          </CallToAction>
+        </SideVisualSection>
+
+        <SideVisualSection
+          label="Processus"
+          visual={
+            <div className="max-md:-mx-(--gutter)">
+              <Image
+                src={framedSwans}
+                alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+          }
+        >
+          <h2 className="text-heading font-medium text-balance">
+            Il ne manque plus que vous, votre place vous attend !
+          </h2>
+          <ol className="mt-8 grid gap-5 lg:mt-12">
+            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+              <Image
+                src={calendarPlus}
                 alt=""
-                className="mt-[calc((1.7em-1.1em)/2)] h-[1.1em] w-auto"
+                loading="eager"
+                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+              />
+              <span>Inscrivez-vous facilement en 15 secondes</span>
+            </li>
+            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+              <Image
+                src={banknote}
+                alt=""
+                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
               />
               <span>
-                Le cours unitaire est disponible à ce prix jusqu'au 1er
-                novembre.
+                Prévoyez seulement{" "}
+                <span className="text-now">40&nbsp;CHF</span> en liquide
               </span>
-            </p>
-            <BookingAction />
-          </div>
-          <div className="lg:order-first">
-            <div className="w-[min(440px,100%)]">
-              <CourseCard />
-            </div>
-          </div>
-        </section>
-
-        <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
-          <div className="md:pr-[35px] lg:pr-0">
-            <h2 className="text-heading font-medium text-balance">
-              Tout est prévu pour toi, dont le matériel :
-            </h2>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
-                <thead>
-                  <tr>
-                    <th>Matériel</th>
-                    <th>Prix</th>
-                    <th>Pour toi</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Toile 40x50 cm</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈39.80 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Peinture</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈39.00 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Pinceaux</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈33.10 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td>Tablier</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈20.00 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                  <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
-                    <td>Total</td>
-                    <td>
-                      <s className="text-was decoration-was decoration-1">
-                        ≈131.90 CHF
-                      </s>
-                    </td>
-                    <td>
-                      <span className="text-now">0 CHF</span>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <h2 className="mt-8 text-heading font-medium text-balance">
-              Prêt(e) à créer ta 1ère œuvre d'art ?
-            </h2>
-            <BookingAction />
-          </div>
-          <div className="max-md:-mx-(--gutter) lg:order-first">
-            <Image
-              src={drapedFigures}
-              alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="h-auto w-full"
-            />
-          </div>
-        </section>
-
-        <section
-          aria-label="Processus"
-          className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
-        >
-          <div className="md:pr-[35px] lg:pr-0">
-            <h2 className="text-heading font-medium text-balance">
-              Il ne manque plus que toi, ta place t'attend !
-            </h2>
-            <ol className="mt-8 grid gap-5 lg:mt-12">
-              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={calendarPlus}
-                  alt=""
-                  loading="eager"
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-                />
-                <span>Inscris-toi facilement en 15 secondes</span>
-              </li>
-              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={banknote}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-                />
-                <span>
-                  Prévois seulement{" "}
-                  <span className="text-now">30&nbsp;CHF</span> en liquide
-                </span>
-              </li>
-              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={sparkles}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-                />
-                <span>Viens uniquement avec ta bonne humeur</span>
-              </li>
-              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={partyPopper}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-                />
-                <span>Peins et fais de superbes rencontres !</span>
-              </li>
-            </ol>
-            <BookingAction />
-          </div>
-          <div className="max-md:-mx-(--gutter) lg:order-first">
-            <Image
-              src={framedSwans}
-              alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="h-auto w-full"
-            />
-          </div>
-        </section>
+            </li>
+            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+              <Image
+                src={sparkles}
+                alt=""
+                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+              />
+              <span>Venez uniquement avec votre bonne humeur</span>
+            </li>
+            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+              <Image
+                src={partyPopper}
+                alt=""
+                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+              />
+              <span>Peignez et faites de superbes rencontres !</span>
+            </li>
+          </ol>
+          <CallToAction>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+          </CallToAction>
+        </SideVisualSection>
 
         <section
           aria-label="Informations pratiques"
@@ -401,8 +447,21 @@ const Page = () => (
                   <td>(15.80 Chf./ heure)</td>
                 </tr>
                 <tr>
-                  <td>16 cours de 3h 2 fois par semaine pendant 2 mois</td>
-                  <td>550.- Chf.</td>
+                  <td>
+                    <span className="font-medium text-now">
+                      Plus avantageux pour vous
+                    </span>
+                    <br />
+                    16 cours de 3h 2 fois par semaine pendant 2 mois
+                    <br />
+                    <span className="text-now">Vous économisez 210.- Chf.</span>
+                  </td>
+                  <td>
+                    <s className="text-was decoration-was decoration-1">
+                      760.- Chf.
+                    </s>{" "}
+                    <span className="text-now">550.- Chf.</span>
+                  </td>
                   <td>(11.45 Chf./ heure)</td>
                 </tr>
               </tbody>
@@ -420,7 +479,7 @@ const Page = () => (
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-subheading">On t'attend :</p>
+          <p className="mt-4 text-subheading">On vous attend :</p>
           <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
             Rue de Bourgogne 25, 1203 Genève
             <br />
@@ -440,7 +499,10 @@ const Page = () => (
             </span>{" "}
             : Arrêt "Guye"
           </p>
-          <BookingAction />
+          <CallToAction>
+            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+          </CallToAction>
         </section>
 
         <section
@@ -460,7 +522,7 @@ const Page = () => (
           <div className="md:max-w-[600px] lg:max-w-[1100px]">
             <div className="flex flex-col items-start gap-2">
               <h2 className="text-heading font-medium text-balance">
-                Mur des coups de ❤️
+                Mur des coups de cœur
               </h2>
               <Image
                 src={googleRating}
@@ -566,13 +628,16 @@ const Page = () => (
           <h2 className="text-heading font-medium text-balance">
             Calendrier de réservation
           </h2>
-          <p className="mt-2 text-subheading">
-            Tu as pensé à venir avec quelqu'un ?
-          </p>
-          <p className="mt-4 text-subheading">
-            Si un nom te vient en tête, partage-lui le lien !
-          </p>
-          <ShareButton />
+          <ol className="mt-4 grid gap-2">
+            <li>1. Cliquez sur un jour disponible dans le calendrier.</li>
+            <li>2. Cliquez sur l'horaire qui vous convient.</li>
+            <li>3. Inscrivez votre nom et votre adresse e-mail.</li>
+            <li>
+              4. Ajoutez votre numéro de téléphone, l'indicatif suisse +41 est
+              déjà choisi.
+            </li>
+            <li>5. Cliquez sur « Confirmer » pour réserver votre place.</li>
+          </ol>
           <div className="mt-6 max-md:-mx-(--gutter)">
             <CalCalendar />
           </div>
@@ -699,9 +764,9 @@ const Page = () => (
 
     <ActionBadge
       lines={[
-        { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
-        { text: "30 CHF", color: "#34c759" },
-        { text: "-49 %", color: "#30d158" },
+        { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
+        { text: "40 CHF", color: "#34c759" },
+        { text: "-32 %", color: "#30d158" },
       ]}
       icon={paintbrushTile}
       gildedIcon

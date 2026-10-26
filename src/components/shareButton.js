@@ -8,7 +8,7 @@ import { shareLink } from "./shareLink";
 
 const copiedDurationMs = 2000;
 
-const ShareButton = () => {
+const ShareButton = ({ path }) => {
   const [copiedAt, setCopiedAt] = useState(null);
 
   useEffect(() => {
@@ -21,7 +21,7 @@ const ShareButton = () => {
     const outcome = await shareLink({
       title: "On va peindre ensemble ?",
       text: "Tu viens avec moi ?",
-      url: `${location.origin}${location.pathname}`,
+      url: `${location.origin}${path ?? location.pathname}`,
     });
     setCopiedAt(outcome === "copied" ? Date.now() : null);
   };
