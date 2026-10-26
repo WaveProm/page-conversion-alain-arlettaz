@@ -94,5 +94,7 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The course offers were to show their count of lessons without any image | BrushCount masks the existing paintbrush icon with the card's silver or gold gradient, eight per row below md and one row from md, so 16 reads as twice 8 | inbox 024 |
 | 2026-10-26 | The silver and gold brushes were to shine from time to time | One light band, positioned on the row and seen through each brush's mask, crosses the row by transform alone every 5 s, and stays off under prefers-reduced-motion | inbox 025 |
 | 2026-10-26 | The struck 760 CHF was to read in red on the green offer | It takes the page's red #ff3b30 on Gray's word, at 1.60:1 on #34c759, reported | inbox 024 |
+| 2026-10-26 | Under the course line, the brush rows sit in the first table cell, only 164 px wide at 768 px and 285 px at 1024 px | BrushCount sizes on its own container: 16 run on one row from a 28rem cell, else two rows of 8, and the brushes shrink only where 8 do not fit | inbox 027 |
+| 2026-10-26 | The struck red 760 CHF read too faintly | It takes font weight medium, its colour and strike unchanged | inbox 028 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
