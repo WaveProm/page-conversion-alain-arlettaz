@@ -459,7 +459,7 @@ const Page = () => (
                       <tr>
                         <td className="align-top md:pr-5">
                           <span className="text-lg/[1.4] font-bold md:text-xl/[1.3]">
-                            Plus avantageux pour vous
+                            Le plus avantageux pour vous
                           </span>
                           <br />
                           16 cours de 3h, 2 fois par semaine, pendant 2 mois
