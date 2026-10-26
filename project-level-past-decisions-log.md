@@ -75,5 +75,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | Chrome focuses the first button of a modal dialog on open, which draws a focus ring on « Non » before any interaction, and ignores `autofocus` on the dialog itself | The dialog takes `tabIndex={-1}` and is focused right after `showModal()` | brief arlettaz-share-popup |
 | 2026-10-26 | The share button's orange `square` variant lost its only caller when the box left the confirmation's body | The variant becomes `filled`: Apple's system blue #007AFF, white text and icon, rounded like an iOS filled button; the pill of /122023 is unchanged | brief arlettaz-share-popup |
 | 2026-10-26 | The popup's photograph is generated in another session and lands on the base branch | The slot is a 3:2 box in the page's grey until the file is on origin, then the same file is referenced with no second copy | inbox 001 |
+| 2026-10-26 | The confirmation scrolled past one screen, 1380 px tall at 1440x900 and 1378 px at 375x667 | The footer leaves /confirmation, its type and spacing shrink, and its column is centred in one small viewport height; 320x568 still scrolls | inbox 015 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
