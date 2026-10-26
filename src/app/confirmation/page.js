@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ShareButton from "@/components/shareButton";
 import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 import painting from "@/assets/images/tableau-alain-arlettaz.jpg";
 import { sfProRounded } from "@/fonts/sfProRounded";
@@ -26,30 +27,30 @@ const Confirmation = () => (
         <span className="bg-linear-to-r from-[#ff00aa] to-[#ffd400] bg-clip-text text-transparent">
           confirmer
         </span>{" "}
-        ton cours :
+        votre cours :
       </h1>
       <p className="mt-4">
-        1. Réponds{" "}
+        1. Répondez{" "}
         <span className="text-now">oui</span>{" "}
         <Image
           src={checkmark}
           alt=""
           className="inline h-[1.1em] w-auto align-[-0.2em]"
         />{" "}
-        au mail que tu as reçu (regarde aussi dans tes SPAMS)
+        au mail que vous avez reçu (regardez aussi dans vos SPAMS)
       </p>
       <p className="mt-4">
-        2. Enregistre le numéro{" "}
+        2. Enregistrez le numéro{" "}
         <a
           href="/alain-arlettaz.vcf"
           className="whitespace-nowrap text-follow underline decoration-1 underline-offset-[0.15em]"
         >
           +41 79 741 02 06
         </a>{" "}
-        (clique pour ajouter)
+        (cliquez pour ajouter)
       </p>
       <p className="mt-4">
-        3. Enregistre l'adresse{" "}
+        3. Enregistrez l'adresse{" "}
         <a
           href="https://www.google.com/maps/search/?api=1&query=Rue%20de%20Bourgogne%2025%2C%201203%20Gen%C3%A8ve"
           target="_blank"
@@ -59,7 +60,7 @@ const Confirmation = () => (
           Rue de Bourgogne 25, 1203 Genève
         </a>
       </p>
-      <p className="mt-4">4. Suis-nous sur Instagram</p>
+      <p className="mt-4">4. Suivez-nous sur Instagram</p>
       <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
         <span className="text-xl/[1.2] font-bold">@alain_arlettaz</span>
         <a
@@ -71,6 +72,9 @@ const Confirmation = () => (
           Suivre
         </a>
       </div>
+      <p className="mt-4">Vous avez pensé à venir avec quelqu'un ?</p>
+      <p className="mt-4">Si un nom vous vient en tête, partagez-lui le lien !</p>
+      <ShareButton path="/" />
       <p className="mt-4 text-[28px]/[1.2]">À très vite !</p>
       <p className="mt-4">- Alain</p>
     </div>
