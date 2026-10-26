@@ -57,14 +57,14 @@ const informationsARemplirMlpc = {
   },
 
   stackStandardUtilisee: {
-    // utiliseGtm: true,
-    // utiliseGa4: true,
-    // utiliseGoogleAds: true,
+    utiliseGtm: true,
+    utiliseGa4: true,
+    utiliseGoogleAds: true,
     utiliseFormulaires: true,
     utiliseCalCom: true,
-    // utiliseConsentModeGoogleV2: true,
-    // utiliseBanniereConsentementCmp: true,
-    // nomSolutionConsentementCmp: "CookieScript",
+    utiliseConsentModeGoogleV2: true,
+    utiliseBanniereConsentementCmp: true,
+    nomSolutionConsentementCmp: "CookieScript",
   },
 };
 
