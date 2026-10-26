@@ -15,7 +15,7 @@ import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
-import drapedFigures from "@/assets/images/painting-3.jpg";
+import heroVisual from "@/assets/images/hero-2-polaroid-alain.jpg";
 import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
 import pressArbalete from "@/assets/press/arbalete.jpg";
 import pressDefi from "@/assets/press/defi.jpg";
@@ -45,14 +45,14 @@ const Page = () => (
         aria-label="Hero"
         className="relative overflow-hidden bg-black text-white"
       >
-        <div className="absolute inset-0">
+        <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-[3000/1687] max-md:w-[200%] max-md:-translate-y-1/2">
           <Image
-            src={bluePortrait}
-            alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
+            src={heroVisual}
+            alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
             fill
             priority
-            sizes="100vw"
-            className="object-cover"
+            sizes="(min-width: 768px) 100vw, 200vw"
+            className="object-cover md:object-[93%_center] lg:object-right"
           />
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
@@ -99,7 +99,7 @@ const Page = () => (
               className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
             />
             <CallToAction>
-              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
@@ -134,7 +134,7 @@ const Page = () => (
         </div>
 
         <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
-          <section className="-mx-(--gutter) grid min-h-svh place-items-center bg-[#ff7605] px-(--gutter) py-[min(6rem,8svh)] text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <section className="-mx-(--gutter) grid min-h-svh place-items-center bg-[#004165] px-(--gutter) py-[min(6rem,8svh)] text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
             <div>
               <h2 className="text-heading font-medium text-balance">
                 Vous cherchez…
@@ -169,7 +169,7 @@ const Page = () => (
           </section>
 
           <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
-            <div className="max-md:-mx-(--gutter)">
+            <div className="max-lg:order-last max-md:-mx-(--gutter)">
               <Image
                 src={portrait}
                 alt="Alain Arlettaz dans son atelier"
@@ -197,7 +197,7 @@ const Page = () => (
                 atmosphère d’échange et de bonne humeur.
               </p>
               <CallToAction>
-                <CallToActionLink>Je veux peindre !</CallToActionLink>
+                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
             </div>
@@ -265,24 +265,13 @@ const Page = () => (
               simplement découvrir.
             </p>
             <CallToAction>
-              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
 
-          <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-          <SideVisualSection
-            visual={
-              <div className="max-md:-mx-(--gutter)">
-                <Image
-                  src={drapedFigures}
-                  alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
-                  sizes="(min-width: 1024px) 45vw, 100vw"
-                  className="h-auto w-full"
-                />
-              </div>
-            }
-          >
+          <div className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <SideVisualSection>
             <h2 className="text-heading font-medium text-balance">
               Tout est prévu pour vous, dont le matériel :
             </h2>
@@ -354,13 +343,6 @@ const Page = () => (
                 </tbody>
               </table>
             </div>
-            <h2 className="mt-8 text-heading font-medium text-balance">
-              Prêt(e) à créer votre 1ère œuvre d'art ?
-            </h2>
-            <CallToAction>
-              <CallToActionLink>Je veux peindre !</CallToActionLink>
-              <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-            </CallToAction>
           </SideVisualSection>
           </div>
 
@@ -419,14 +401,14 @@ const Page = () => (
               </li>
             </ol>
             <CallToAction>
-              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
 
           <section
             aria-label="Informations pratiques"
-            className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
+            className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
             <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
               <h2 className="text-heading font-medium text-balance">
@@ -527,7 +509,7 @@ const Page = () => (
                 </p>
               </div>
               <CallToAction>
-                <CallToActionLink>Je veux peindre !</CallToActionLink>
+                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
             </div>
@@ -546,7 +528,7 @@ const Page = () => (
             </div>
           </section>
 
-          <section className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <section className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
             <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
               <div className="md:max-w-[600px] lg:max-w-[1100px]">
                 <div className="flex flex-col items-start gap-2">
@@ -797,7 +779,7 @@ const Page = () => (
         silveredIcon
         shinyLines
         upright
-        background="#f2f2eb"
+        background="#f5f5f7"
         sectionId="booking"
       />
     </main>

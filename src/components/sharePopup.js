@@ -39,7 +39,7 @@ const SharePopup = () => {
           <button
             type="button"
             onClick={() => dialog.current.close()}
-            className="inline-flex min-h-[3.125rem] items-center justify-center rounded-xl bg-[#f2f2eb] px-4 text-[1.0625rem]/[1.3] font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            className="inline-flex min-h-[3.125rem] items-center justify-center rounded-xl bg-[#f5f5f7] px-4 text-[1.0625rem]/[1.3] font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           >
             Non
           </button>
