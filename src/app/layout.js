@@ -1,5 +1,5 @@
 // import { Geist, Geist_Mono } from "next/font/google";
-// import { GoogleTagManager } from "@next/third-parties/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "./globals.css";
 
 // const geistSans = Geist({
@@ -20,7 +20,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="fr">
-      {/* <GoogleTagManager gtmId="GTM-WNF3F6KP" /> */}
+      <GoogleTagManager gtmId="GTM-WNF3F6KP" />
       <body
         // className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         className="antialiased"
