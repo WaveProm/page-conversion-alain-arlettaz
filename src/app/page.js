@@ -36,12 +36,9 @@ import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
-import { sfPro } from "@/fonts/sfPro";
 
 const Page = () => (
-  <main
-    className={`${sfPro.className} overflow-x-clip bg-white text-lg/[1.7] text-ink`}
-  >
+  <main className="overflow-x-clip bg-white font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink">
     <section
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
@@ -99,7 +96,7 @@ const Page = () => (
           </CallToAction>
         </div>
         <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <figure className="max-w-[38rem]">
+          <figure className="max-w-[38rem] border border-white/60 px-5 py-4 md:px-6 md:py-5">
             <blockquote>
               <p className="text-base/[1.45]">
                 «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
@@ -128,8 +125,8 @@ const Page = () => (
         </div>
       </div>
 
-      <div className="flex flex-col gap-24 px-(--gutter) pt-24 pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
-        <section className="-mx-(--gutter) grid place-items-center bg-[#ff7605] px-(--gutter) py-10 text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+      <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
+        <section className="-mx-(--gutter) grid place-items-center bg-[#ff7605] px-(--gutter) py-24 text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
           <div>
             <h2 className="text-heading font-medium text-balance">
               Vous cherchez…
@@ -188,19 +185,23 @@ const Page = () => (
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
-          <div className="grid gap-4 max-md:-mx-(--gutter) md:grid-cols-2">
-            <Image
-              src={polaroid}
-              alt="Polaroid d'un cours à l'atelier, des élèves peignent à leur chevalet"
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="h-auto w-full"
-            />
-            <Image
-              src={portrait}
-              alt="Alain Arlettaz dans son atelier"
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="h-auto w-full"
-            />
+          <div className="contents md:grid md:grid-cols-2 md:gap-4">
+            <div className="max-md:order-first max-md:-mx-(--gutter)">
+              <Image
+                src={polaroid}
+                alt="Polaroid d'un cours à l'atelier, des élèves peignent à leur chevalet"
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+            <div className="max-md:-mx-(--gutter)">
+              <Image
+                src={portrait}
+                alt="Alain Arlettaz dans son atelier"
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
           </div>
         </section>
 
@@ -210,7 +211,7 @@ const Page = () => (
             <div className="w-[min(440px,100%)]">
               <CardMotion>
                 <div
-                  className={`${card.stage} [--card-core-lit:#ffbe97] [--card-core-shade:#e97222] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-lead:linear-gradient(#182038,#182038)] [--card-metal:linear-gradient(#182038,#182038)] [--card-price:#182038] [--card-surface:#ff7605] [--card-surface-deep:#dc5700] [--card-surface-pale:#ff9e61] [--card-was:#7a1a10]`}
+                  className={`${card.stage} [--card-core-lit:#ffbe97] [--card-core-shade:#e97222] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#ff7605] [--card-surface-deep:#dc5700] [--card-surface-pale:#ff9e61] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
                 >
                   <div className={card.tilt}>
                     <div className={card.card}>
@@ -287,7 +288,7 @@ const Page = () => (
           <h2 className="text-heading font-medium text-balance">
             Tout est prévu pour vous, dont le matériel :
           </h2>
-          <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
+          <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
             <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
               <thead>
                 <tr>
@@ -437,45 +438,45 @@ const Page = () => (
               Adultes
             </h3>
             <div className="mt-3 grid gap-4">
-              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                   <tbody>
                     <tr>
-                      <td className="pr-5 align-top">
+                      <td className="align-top md:pr-5">
                         8 cours de 3h, 1 fois par semaine, pendant 2 mois
                       </td>
-                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
+                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
                         380.- Chf.
                       </td>
-                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
                         (15.80 Chf./ heure)
                       </td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                   <tbody>
                     <tr>
-                      <td className="pr-5 align-top">
-                        <span className="font-medium text-now">
+                      <td className="align-top md:pr-5">
+                        <span className="text-lg/[1.4] font-bold text-now md:text-xl/[1.3]">
                           Plus avantageux pour vous
                         </span>
                         <br />
                         16 cours de 3h, 2 fois par semaine, pendant 2 mois
                         <br />
-                        <span className="text-now">
+                        <span className="font-bold text-now">
                           Vous économisez 210.- Chf.
                         </span>
                       </td>
-                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
-                        <s className="text-was decoration-was decoration-1">
+                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                        <s className="text-[0.9375rem] font-normal text-was decoration-was decoration-1 md:text-base">
                           760.- Chf.
                         </s>{" "}
                         <span className="text-now">550.- Chf.</span>
                       </td>
-                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
                         (11.45 Chf./ heure)
                       </td>
                     </tr>
@@ -487,15 +488,15 @@ const Page = () => (
               Enfants
             </h3>
             <div className="mt-3 grid gap-4">
-              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                   <tbody>
                     <tr>
-                      <td className="pr-5 align-top">8 cours de 2h</td>
-                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
+                      <td className="align-top md:pr-5">8 cours de 2h</td>
+                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
                         250.- Chf.
                       </td>
-                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
                         (15.60 Chf./ heure)
                       </td>
                     </tr>
@@ -503,23 +504,25 @@ const Page = () => (
                 </table>
               </div>
             </div>
-            <div className="mt-8 bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
-              <p className="text-subheading">On vous attend :</p>
-              <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
+            <div className="mt-8 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+              <p className="text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+                On vous attend :
+              </p>
+              <p className="mt-3 text-[0.9375rem]/[2] text-ink-soft">
                 Rue de Bourgogne 25, 1203 Genève
                 <br />
                 Bus{" "}
-                <span className="bg-blue-400 px-1.5 py-px font-bold text-white">
+                <span className="bg-blue-400 px-1 text-[0.8125rem] font-medium text-white">
                   6
                 </span>{" "}
                 et{" "}
-                <span className="bg-yellow-600 py-px pr-0.5 pl-px font-bold text-white">
+                <span className="bg-yellow-600 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
                   19
                 </span>{" "}
                 : Arrêt "Guye" ou "Les Ouches"
                 <br />
                 Bus{" "}
-                <span className="bg-green-950 py-px pr-0.5 pl-px font-bold text-white">
+                <span className="bg-green-950 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
                   10
                 </span>{" "}
                 : Arrêt "Guye"
@@ -545,108 +548,110 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-          <div className="md:max-w-[600px] lg:max-w-[1100px]">
-            <div className="flex flex-col items-start gap-2">
-              <h2 className="text-heading font-medium text-balance">
-                Les coups de cœur des élèves
-              </h2>
-              <Image
-                src={googleRating}
-                alt="5 étoiles sur Google"
-                className="h-[1.2em] w-auto text-4xl"
-              />
-            </div>
-            <div className="mt-8 lg:mt-12 lg:columns-2 lg:gap-16 [&>figure]:mb-12 [&>figure]:break-inside-avoid lg:[&>figure]:mb-16 [&>figure:last-child]:mb-0">
-              <Testimonial author="- Maria M.">
-                « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
-                tous les médiums. On apprend très vite toutes les techniques et
-                on est très vite satisfait des résultats. »
-              </Testimonial>
-              <Testimonial author="- Alexandra">
-                « Prof excellent! Plein d’humour. Grace à ces cours j’étais
-                accepté à l’école des beaux arts en Italie ! Je conseille à
-                tout le monde ! »
-              </Testimonial>
-              <Testimonial author="- Jonathan Tholoniat">
-                « Je remercie Alain Arlettaz de me faire progresser à chaque
-                séance, grâce à son regard d’expert, ses conseils avisés et ses
-                suggestions pertinentes. Nos discussions autour de l’art et de
-                certain.e.s artistes, connu.e.s ou non, sont également tres
-                enrichissantes. Le petit plus : les cours se terminent toujours
-                par un apéro convivial, animé par les histoires passionnantes
-                et amusantes du maestro. »
-              </Testimonial>
-              <Testimonial author="- damian van der schoen">
-                « Format de cours assez libre. On peut venir et faire ce que
-                l'on a envie, tout en recevant des conseils du regard aiguisé
-                du prof. Je suis venu sans experience et ai énormement
-                progressé en l'espace de 6 mois. Très bonne ambiance entre
-                étudiant. En général nous étions 4 ou 5 pendant le cours. On se
-                partage des conseils et des verres de vins. Je recommande à
-                quiconque veut faire du dessin ou de la peinture et passer un
-                bon moment. »
-              </Testimonial>
-              <Testimonial author="- Mark Hopfer">
-                « Atelier spacieux et lumineux, animé par un professeur
-                compétent et passionné. Grâce à son excellente pédagogie et à
-                l’ambiance conviviale, j’ai pu améliorer ma technique tout en
-                développant ma créativité. Une expérience que je recommande
-                sans hésitation. »
-              </Testimonial>
-              <Testimonial author="- Air Phanrai">
-                « J'ai vraiment apprécié ce cours de peinture ! Le professeur a
-                expliqué les techniques clairement.
-                <br />
-                Je le recommande vivement aux débutants comme aux amateurs. Le
-                prix est raisonnable. »
-              </Testimonial>
-              <Testimonial author="- Bob de Kaag">
-                « D'excellents cours libres dans un bel atelier. Un endroit
-                idéal pour se ressourcer et déconnecter du quotidien. »
-              </Testimonial>
-              <Testimonial author="- Alexandre Benzi">
-                « Cours donné par un professeur avec grande expérience
-                <br />
-                Grâce à son expertise j’ai pus développer ma technique mais
-                aussi et surtout ma créativité »
-              </Testimonial>
-              <Testimonial author="- Birgit Santines">
-                « Atelier grand et lumineux, professeur compétant et ambiance
-                agréable. »
-              </Testimonial>
-              <Testimonial author="- Brigitte Leuzinger">
-                « Très bon professeur, toujours encourageant, ambiance
-                sympathique. »
-              </Testimonial>
-              <Testimonial author="- Jayprakash Gandhi">
-                « Excellent pédagogie dans une ambiance
-                <br />
-                De bonnes et de bonnes humeur. »
-              </Testimonial>
-              <Testimonial author="- Carlos Peris">
-                « Excellente expérience, a recommander ! »
-              </Testimonial>
-              <Testimonial author="- Corine Péquignot">
-                « Excellent professeur ! »
-              </Testimonial>
-              <Testimonial author="- Artin Aslan">
-                « Excellente ambiance. »
-              </Testimonial>
-              <Testimonial author="- Cyril S.">
-                « Bon cours où chacun peut faire sa propre évolution. Le
-                professeur donne du soutien précis et individualisé. L'atelier
-                lumineux est très agréable. »
-              </Testimonial>
-              <Testimonial author="- Corine P.">
-                « Très sympa le prof. Explique très bien. Bonne ambiance. Je
-                recommande vivement. »
-              </Testimonial>
-              <Testimonial author="- Adrien F.">
-                « Ce cours m'a permis de progresser rapidement en dessin mais
-                aussi d'apprendre différentes techniques de peinture dans une
-                ambiances super sympathique »
-              </Testimonial>
+        <section className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <div className="md:max-w-[600px] lg:max-w-[1100px]">
+              <div className="flex flex-col items-start gap-2">
+                <h2 className="text-heading font-medium text-balance">
+                  Les coups de cœur des élèves
+                </h2>
+                <Image
+                  src={googleRating}
+                  alt="5 étoiles sur Google"
+                  className="h-[1.2em] w-auto text-4xl"
+                />
+              </div>
+              <div className="mt-8 lg:mt-12 lg:columns-2 lg:gap-4 [&>figure]:mb-4 [&>figure]:break-inside-avoid [&>figure]:bg-white [&>figure]:px-(--gutter) [&>figure]:py-8 max-md:[&>figure]:mx-[calc(0.5rem-var(--gutter))] md:[&>figure]:p-10 [&>figure:last-child]:mb-0">
+                <Testimonial author="- Maria M.">
+                  « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
+                  tous les médiums. On apprend très vite toutes les techniques et
+                  on est très vite satisfait des résultats. »
+                </Testimonial>
+                <Testimonial author="- Alexandra">
+                  « Prof excellent! Plein d’humour. Grace à ces cours j’étais
+                  accepté à l’école des beaux arts en Italie ! Je conseille à
+                  tout le monde ! »
+                </Testimonial>
+                <Testimonial author="- Jonathan Tholoniat">
+                  « Je remercie Alain Arlettaz de me faire progresser à chaque
+                  séance, grâce à son regard d’expert, ses conseils avisés et ses
+                  suggestions pertinentes. Nos discussions autour de l’art et de
+                  certain.e.s artistes, connu.e.s ou non, sont également tres
+                  enrichissantes. Le petit plus : les cours se terminent toujours
+                  par un apéro convivial, animé par les histoires passionnantes
+                  et amusantes du maestro. »
+                </Testimonial>
+                <Testimonial author="- damian van der schoen">
+                  « Format de cours assez libre. On peut venir et faire ce que
+                  l'on a envie, tout en recevant des conseils du regard aiguisé
+                  du prof. Je suis venu sans experience et ai énormement
+                  progressé en l'espace de 6 mois. Très bonne ambiance entre
+                  étudiant. En général nous étions 4 ou 5 pendant le cours. On se
+                  partage des conseils et des verres de vins. Je recommande à
+                  quiconque veut faire du dessin ou de la peinture et passer un
+                  bon moment. »
+                </Testimonial>
+                <Testimonial author="- Mark Hopfer">
+                  « Atelier spacieux et lumineux, animé par un professeur
+                  compétent et passionné. Grâce à son excellente pédagogie et à
+                  l’ambiance conviviale, j’ai pu améliorer ma technique tout en
+                  développant ma créativité. Une expérience que je recommande
+                  sans hésitation. »
+                </Testimonial>
+                <Testimonial author="- Air Phanrai">
+                  « J'ai vraiment apprécié ce cours de peinture ! Le professeur a
+                  expliqué les techniques clairement.
+                  <br />
+                  Je le recommande vivement aux débutants comme aux amateurs. Le
+                  prix est raisonnable. »
+                </Testimonial>
+                <Testimonial author="- Bob de Kaag">
+                  « D'excellents cours libres dans un bel atelier. Un endroit
+                  idéal pour se ressourcer et déconnecter du quotidien. »
+                </Testimonial>
+                <Testimonial author="- Alexandre Benzi">
+                  « Cours donné par un professeur avec grande expérience
+                  <br />
+                  Grâce à son expertise j’ai pus développer ma technique mais
+                  aussi et surtout ma créativité »
+                </Testimonial>
+                <Testimonial author="- Birgit Santines">
+                  « Atelier grand et lumineux, professeur compétant et ambiance
+                  agréable. »
+                </Testimonial>
+                <Testimonial author="- Brigitte Leuzinger">
+                  « Très bon professeur, toujours encourageant, ambiance
+                  sympathique. »
+                </Testimonial>
+                <Testimonial author="- Jayprakash Gandhi">
+                  « Excellent pédagogie dans une ambiance
+                  <br />
+                  De bonnes et de bonnes humeur. »
+                </Testimonial>
+                <Testimonial author="- Carlos Peris">
+                  « Excellente expérience, a recommander ! »
+                </Testimonial>
+                <Testimonial author="- Corine Péquignot">
+                  « Excellent professeur ! »
+                </Testimonial>
+                <Testimonial author="- Artin Aslan">
+                  « Excellente ambiance. »
+                </Testimonial>
+                <Testimonial author="- Cyril S.">
+                  « Bon cours où chacun peut faire sa propre évolution. Le
+                  professeur donne du soutien précis et individualisé. L'atelier
+                  lumineux est très agréable. »
+                </Testimonial>
+                <Testimonial author="- Corine P.">
+                  « Très sympa le prof. Explique très bien. Bonne ambiance. Je
+                  recommande vivement. »
+                </Testimonial>
+                <Testimonial author="- Adrien F.">
+                  « Ce cours m'a permis de progresser rapidement en dessin mais
+                  aussi d'apprendre différentes techniques de peinture dans une
+                  ambiances super sympathique »
+                </Testimonial>
+              </div>
             </div>
           </div>
         </section>
@@ -672,7 +677,21 @@ const Page = () => (
             </h2>
             <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
               <div>
-                <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
+                <Testimonial
+                  author={
+                    <>
+                      -{" "}
+                      <Image
+                        src="/press/le-nouvelliste.svg"
+                        alt="Le Nouvelliste"
+                        width={217}
+                        height={32}
+                        className="inline h-[1.15em] w-auto align-middle"
+                      />
+                      , « Femmes de mes rêves »
+                    </>
+                  }
+                >
                   « Arlettaz propose dans ses œuvres un monde onirique fait de
                   symboles et de couleurs. »
                 </Testimonial>
@@ -700,7 +719,21 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial author="- Coopération, « Soirée porte ouverte »">
+                <Testimonial
+                  author={
+                    <>
+                      -{" "}
+                      <Image
+                        src="/press/coop.svg"
+                        alt="Coopération"
+                        width={140}
+                        height={42}
+                        className="inline h-[1.45em] w-auto align-middle"
+                      />
+                      , « Soirée porte ouverte »
+                    </>
+                  }
+                >
                   « L'animation de groupe et la pédagogie active de M. Arlettaz
                   poussent chacun à donner le meilleur de lui-même »
                 </Testimonial>
@@ -736,7 +769,21 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial author="- Alain Arlettaz, Coopération Genève, « Peintre et enseignant »">
+                <Testimonial
+                  author={
+                    <>
+                      - Alain Arlettaz,{" "}
+                      <Image
+                        src="/press/coop.svg"
+                        alt="Coopération Genève"
+                        width={140}
+                        height={42}
+                        className="inline h-[1.45em] w-auto align-middle"
+                      />
+                      , « Peintre et enseignant »
+                    </>
+                  }
+                >
                   « Mon rôle se borne à donner aux élèves les moyens
                   d'expression. Libre à eux ensuite de reproduire la réalité ou
                   de révéler leur imaginaire. »
@@ -751,7 +798,21 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
+                <Testimonial
+                  author={
+                    <>
+                      -{" "}
+                      <Image
+                        src="/press/tribune-de-geneve.svg"
+                        alt="Tribune de Genève"
+                        width={128}
+                        height={50}
+                        className="inline h-[2em] w-auto align-middle"
+                      />
+                      , « Alain Arlettaz expose à L'Arbalète »
+                    </>
+                  }
+                >
                   « Des rêves colorés, des émotions fortes, un style très
                   personnel. »
                 </Testimonial>
@@ -765,7 +826,21 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial author="- M.-J. Fournier, Coopération Genève, « Le défi du peintre »">
+                <Testimonial
+                  author={
+                    <>
+                      - M.-J. Fournier,{" "}
+                      <Image
+                        src="/press/coop.svg"
+                        alt="Coopération Genève"
+                        width={140}
+                        height={42}
+                        className="inline h-[1.45em] w-auto align-middle"
+                      />
+                      , « Le défi du peintre »
+                    </>
+                  }
+                >
                   « Selon un programme bien structuré, il fait avancer chacun
                   selon son rythme et le pousse à se dépasser constamment. »
                 </Testimonial>
@@ -786,9 +861,9 @@ const Page = () => (
 
     <ActionBadge
       lines={[
-        { text: [{ text: "59 CHF", struck: true }], color: "#7a1a10" },
-        { text: "40 CHF", color: "#182038" },
-        { text: "-32 %", color: "#182038" },
+        { text: [{ text: "59 CHF", struck: true }], silvered: true },
+        { text: "40 CHF", silvered: true },
+        { text: "-32 %", silvered: true },
       ]}
       icon={paintbrushTile}
       silveredIcon

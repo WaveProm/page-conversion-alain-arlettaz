@@ -5,10 +5,11 @@ import { BadgeMotion } from "./badge-motion";
 
 export type ActionBadgeRun = { text: string; struck?: true };
 
-export type ActionBadgeLine = {
-  text: string | readonly [ActionBadgeRun, ...ActionBadgeRun[]];
-  color: string;
-};
+type ActionBadgeText = string | readonly [ActionBadgeRun, ...ActionBadgeRun[]];
+
+export type ActionBadgeLine =
+  | { text: ActionBadgeText; color: string }
+  | { text: ActionBadgeText; silvered: true };
 
 export type ActionBadgeProps = {
   lines: readonly [ActionBadgeLine, ...ActionBadgeLine[]];
@@ -20,7 +21,7 @@ export type ActionBadgeProps = {
   silveredIcon?: true;
 };
 
-const LineText = ({ text }: { text: ActionBadgeLine["text"] }) =>
+const LineText = ({ text }: { text: ActionBadgeText }) =>
   typeof text === "string"
     ? text
     : text.map((run, index) =>
@@ -66,11 +67,17 @@ export const ActionBadge = ({
           <div className={styles.light} />
           <div className={styles.content}>
             <p className={styles.text}>
-              {lines.map((line, index) => (
-                <span key={index} className={lineClassName} style={{ color: line.color }}>
-                  <LineText text={line.text} />
-                </span>
-              ))}
+              {lines.map((line, index) =>
+                "silvered" in line ? (
+                  <span key={index} className={`${lineClassName} ${styles.silveredLine}`}>
+                    <LineText text={line.text} />
+                  </span>
+                ) : (
+                  <span key={index} className={lineClassName} style={{ color: line.color }}>
+                    <LineText text={line.text} />
+                  </span>
+                ),
+              )}
             </p>
           </div>
         </a>

@@ -2,7 +2,6 @@ import Image from "next/image";
 import ShareButton from "@/components/shareButton";
 import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 import painting from "@/assets/images/tableau-alain-arlettaz.jpg";
-import { sfPro } from "@/fonts/sfPro";
 
 export const metadata = {
   robots: { index: false },
@@ -10,7 +9,7 @@ export const metadata = {
 
 const Confirmation = () => (
   <main
-    className={`${sfPro.className} relative flex min-h-screen flex-col justify-center overflow-hidden bg-black py-12 text-lg/[1.7] text-white`}
+    className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-black py-12 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-white"
   >
     <Image
       src={painting}

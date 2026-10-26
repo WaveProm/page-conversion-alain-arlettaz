@@ -259,6 +259,11 @@
 .price {
   grid-area: price;
   align-self: end;
+  background-image: var(--card-price-metal, none);
+  background-position: var(--card-ink-shift) 50%;
+  background-size: 320% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
   color: var(--card-price, #34c759);
   font-size: 4.4em;
   line-height: 1;
@@ -267,7 +272,7 @@
 
 .was {
   color: var(--card-was, #ff3b30);
-  text-decoration-color: var(--card-was, #ff3b30);
+  text-decoration-color: var(--card-was-line, var(--card-was, #ff3b30));
   text-decoration-thickness: 0.08em;
 }
 
