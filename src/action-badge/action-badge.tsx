@@ -5,11 +5,10 @@ import { BadgeMotion } from "./badge-motion";
 
 export type ActionBadgeRun = { text: string; struck?: true };
 
-type ActionBadgeText = string | readonly [ActionBadgeRun, ...ActionBadgeRun[]];
-
-export type ActionBadgeLine =
-  | { text: ActionBadgeText; color: string }
-  | { text: ActionBadgeText; silvered: true };
+export type ActionBadgeLine = {
+  text: string | readonly [ActionBadgeRun, ...ActionBadgeRun[]];
+  color: string;
+};
 
 export type ActionBadgeProps = {
   lines: readonly [ActionBadgeLine, ...ActionBadgeLine[]];
@@ -19,9 +18,10 @@ export type ActionBadgeProps = {
   upright?: true;
   gildedIcon?: true;
   silveredIcon?: true;
+  shinyLines?: true;
 };
 
-const LineText = ({ text }: { text: ActionBadgeText }) =>
+const LineText = ({ text }: { text: ActionBadgeLine["text"] }) =>
   typeof text === "string"
     ? text
     : text.map((run, index) =>
@@ -44,12 +44,15 @@ export const ActionBadge = ({
   upright,
   gildedIcon,
   silveredIcon,
+  shinyLines,
 }: ActionBadgeProps) => {
   const variables: BadgeVariables = {
     "--action-badge-motif": `url("${icon.src}")`,
     "--action-badge-background": background,
   };
-  const lineClassName = upright ? `${styles.line} ${styles.upright}` : styles.line;
+  const lineClassName = [styles.line, upright && styles.upright, shinyLines && styles.shiny]
+    .filter(Boolean)
+    .join(" ");
   const motifClassName = gildedIcon
     ? `${styles.motif} ${styles.gilded}`
     : silveredIcon
@@ -67,17 +70,11 @@ export const ActionBadge = ({
           <div className={styles.light} />
           <div className={styles.content}>
             <p className={styles.text}>
-              {lines.map((line, index) =>
-                "silvered" in line ? (
-                  <span key={index} className={`${lineClassName} ${styles.silveredLine}`}>
-                    <LineText text={line.text} />
-                  </span>
-                ) : (
-                  <span key={index} className={lineClassName} style={{ color: line.color }}>
-                    <LineText text={line.text} />
-                  </span>
-                ),
-              )}
+              {lines.map((line, index) => (
+                <span key={index} className={lineClassName} style={{ color: line.color }}>
+                  <LineText text={line.text} />
+                </span>
+              ))}
             </p>
           </div>
         </a>

@@ -211,7 +211,7 @@ const Page = () => (
             <div className="w-[min(440px,100%)]">
               <CardMotion>
                 <div
-                  className={`${card.stage} [--card-core-lit:#ffbe97] [--card-core-shade:#e97222] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#ff7605] [--card-surface-deep:#dc5700] [--card-surface-pale:#ff9e61] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
+                  className={`${card.stage} [--card-core-lit:#3c3c3c] [--card-core-shade:#161616] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#1b1b1b] [--card-surface-deep:#0a0a0a] [--card-surface-pale:#2d2d2d] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
                 >
                   <div className={card.tilt}>
                     <div className={card.card}>
@@ -455,28 +455,28 @@ const Page = () => (
                   </tbody>
                 </table>
               </div>
-              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+              <div className="bg-now px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
                 <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                   <tbody>
                     <tr>
                       <td className="align-top md:pr-5">
-                        <span className="text-lg/[1.4] font-bold text-now md:text-xl/[1.3]">
+                        <span className="text-lg/[1.4] font-bold md:text-xl/[1.3]">
                           Plus avantageux pour vous
                         </span>
                         <br />
                         16 cours de 3h, 2 fois par semaine, pendant 2 mois
                         <br />
-                        <span className="font-bold text-now">
+                        <span className="font-bold">
                           Vous économisez 210.- Chf.
                         </span>
                       </td>
                       <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        <s className="text-[0.9375rem] font-normal text-was decoration-was decoration-1 md:text-base">
+                        <s className="text-[0.9375rem] font-normal decoration-1 md:text-base">
                           760.- Chf.
                         </s>{" "}
-                        <span className="text-now">550.- Chf.</span>
+                        550.- Chf.
                       </td>
-                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                      <td className="align-top font-bold md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
                         (11.45 Chf./ heure)
                       </td>
                     </tr>
@@ -506,7 +506,7 @@ const Page = () => (
             </div>
             <div className="mt-8 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
               <p className="text-table-heading font-medium tracking-[0.04em] text-ink-soft">
-                On vous attend :
+                Accès :
               </p>
               <p className="mt-3 text-[0.9375rem]/[2] text-ink-soft">
                 Rue de Bourgogne 25, 1203 Genève
@@ -561,7 +561,7 @@ const Page = () => (
                   className="h-[1.2em] w-auto text-4xl"
                 />
               </div>
-              <div className="mt-8 lg:mt-12 lg:columns-2 lg:gap-4 [&>figure]:mb-4 [&>figure]:break-inside-avoid [&>figure]:bg-white [&>figure]:px-(--gutter) [&>figure]:py-8 max-md:[&>figure]:mx-[calc(0.5rem-var(--gutter))] md:[&>figure]:p-10 [&>figure:last-child]:mb-0">
+              <div className="mt-8 grid gap-4 lg:mt-12 lg:grid-cols-2 [&>figure]:bg-white [&>figure]:px-(--gutter) [&>figure]:py-8 max-md:[&>figure]:mx-[calc(0.5rem-var(--gutter))] md:[&>figure]:p-10">
                 <Testimonial author="- Maria M.">
                   « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
                   tous les médiums. On apprend très vite toutes les techniques et
@@ -677,21 +677,7 @@ const Page = () => (
             </h2>
             <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
               <div>
-                <Testimonial
-                  author={
-                    <>
-                      -{" "}
-                      <Image
-                        src="/press/le-nouvelliste.svg"
-                        alt="Le Nouvelliste"
-                        width={217}
-                        height={32}
-                        className="inline h-[1.15em] w-auto align-middle"
-                      />
-                      , « Femmes de mes rêves »
-                    </>
-                  }
-                >
+                <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
                   « Arlettaz propose dans ses œuvres un monde onirique fait de
                   symboles et de couleurs. »
                 </Testimonial>
@@ -719,21 +705,7 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial
-                  author={
-                    <>
-                      -{" "}
-                      <Image
-                        src="/press/coop.svg"
-                        alt="Coopération"
-                        width={140}
-                        height={42}
-                        className="inline h-[1.45em] w-auto align-middle"
-                      />
-                      , « Soirée porte ouverte »
-                    </>
-                  }
-                >
+                <Testimonial author="- Coopération, « Soirée porte ouverte »">
                   « L'animation de groupe et la pédagogie active de M. Arlettaz
                   poussent chacun à donner le meilleur de lui-même »
                 </Testimonial>
@@ -769,21 +741,7 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial
-                  author={
-                    <>
-                      - Alain Arlettaz,{" "}
-                      <Image
-                        src="/press/coop.svg"
-                        alt="Coopération Genève"
-                        width={140}
-                        height={42}
-                        className="inline h-[1.45em] w-auto align-middle"
-                      />
-                      , « Peintre et enseignant »
-                    </>
-                  }
-                >
+                <Testimonial author="- Alain Arlettaz, Coopération Genève, « Peintre et enseignant »">
                   « Mon rôle se borne à donner aux élèves les moyens
                   d'expression. Libre à eux ensuite de reproduire la réalité ou
                   de révéler leur imaginaire. »
@@ -798,21 +756,7 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial
-                  author={
-                    <>
-                      -{" "}
-                      <Image
-                        src="/press/tribune-de-geneve.svg"
-                        alt="Tribune de Genève"
-                        width={128}
-                        height={50}
-                        className="inline h-[2em] w-auto align-middle"
-                      />
-                      , « Alain Arlettaz expose à L'Arbalète »
-                    </>
-                  }
-                >
+                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
                   « Des rêves colorés, des émotions fortes, un style très
                   personnel. »
                 </Testimonial>
@@ -826,21 +770,7 @@ const Page = () => (
                 </div>
               </div>
               <div>
-                <Testimonial
-                  author={
-                    <>
-                      - M.-J. Fournier,{" "}
-                      <Image
-                        src="/press/coop.svg"
-                        alt="Coopération Genève"
-                        width={140}
-                        height={42}
-                        className="inline h-[1.45em] w-auto align-middle"
-                      />
-                      , « Le défi du peintre »
-                    </>
-                  }
-                >
+                <Testimonial author="- M.-J. Fournier, Coopération Genève, « Le défi du peintre »">
                   « Selon un programme bien structuré, il fait avancer chacun
                   selon son rythme et le pousse à se dépasser constamment. »
                 </Testimonial>
@@ -861,14 +791,15 @@ const Page = () => (
 
     <ActionBadge
       lines={[
-        { text: [{ text: "59 CHF", struck: true }], silvered: true },
-        { text: "40 CHF", silvered: true },
-        { text: "-32 %", silvered: true },
+        { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
+        { text: "40 CHF", color: "#34c759" },
+        { text: "-32 %", color: "#34c759" },
       ]}
       icon={paintbrushTile}
       silveredIcon
+      shinyLines
       upright
-      background="#ff7605"
+      background="#1b1b1b"
       sectionId="booking"
     />
   </main>

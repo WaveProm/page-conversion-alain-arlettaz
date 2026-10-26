@@ -211,27 +211,23 @@
   text-decoration-thickness: 0.11em;
 }
 
-.silveredLine {
+.shiny {
   background: linear-gradient(
       100deg,
-      #5c5c5c 0%,
-      #8a8a8a 16%,
-      #e6e6e6 26%,
-      #777777 40%,
-      #b3b3b3 56%,
-      #f4f4f4 62%,
-      #696969 76%,
-      #9e9e9e 90%,
-      #5c5c5c 100%
+      currentColor 0%,
+      color-mix(in srgb, currentColor, #fff 20%) 16%,
+      color-mix(in srgb, currentColor, #fff 45%) 26%,
+      currentColor 40%,
+      color-mix(in srgb, currentColor, #fff 25%) 56%,
+      color-mix(in srgb, currentColor, #fff 55%) 62%,
+      currentColor 76%,
+      color-mix(in srgb, currentColor, #fff 20%) 90%,
+      currentColor 100%
     )
     calc(50% + var(--action-badge-aim-x) * 45%) 50% / 320% 100%;
   -webkit-background-clip: text;
   background-clip: text;
-  color: transparent;
-}
-
-.silveredLine .struck {
-  text-decoration-color: #e6e6e6;
+  -webkit-text-fill-color: transparent;
 }
 
 @keyframes action-badge-arrive {
