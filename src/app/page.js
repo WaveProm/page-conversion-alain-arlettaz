@@ -178,7 +178,10 @@ const Page = () => (
             </div>
           </section>
 
-          <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
+          <section
+            id="professeur"
+            className="flex scroll-mt-10 flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
+          >
             <div className="max-lg:order-last max-md:-mx-(--gutter)">
               <Image
                 src={portrait}
@@ -214,6 +217,7 @@ const Page = () => (
           </section>
 
           <SideVisualSection
+            id="initiation"
             label="Initiation"
             visual={
               <div className="w-[min(440px,100%)]">
@@ -266,7 +270,7 @@ const Page = () => (
             }
           >
             <h2 className="text-heading font-medium text-balance">
-              Pour commencer facilement
+              Commencez facilement
             </h2>
             <p className="mt-4">
               Nous vous proposons l'initiation à{" "}
@@ -280,7 +284,10 @@ const Page = () => (
             </CallToAction>
           </SideVisualSection>
 
-          <section className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <section
+            id="materiel"
+            className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
+          >
             <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
               <h2 className="text-heading font-medium text-balance">
                 Tout est prévu pour vous, dont le matériel :
@@ -425,6 +432,7 @@ const Page = () => (
           </SideVisualSection>
 
           <section
+            id="cours"
             aria-label="Informations pratiques"
             className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
@@ -547,7 +555,10 @@ const Page = () => (
             </div>
           </section>
 
-          <section className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <section
+            id="avis"
+            className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
+          >
             <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
               <div className="md:max-w-[600px] lg:max-w-[1100px]">
                 <div className="flex flex-col items-start gap-2">
@@ -655,7 +666,7 @@ const Page = () => (
             </div>
           </section>
 
-          <section id="booking">
+          <section id="reservation" className="scroll-mt-10">
             <h2 className="text-heading font-medium text-balance">
               Calendrier de réservation
             </h2>
@@ -799,7 +810,7 @@ const Page = () => (
         shinyLines
         upright
         background="#f5f5f7"
-        sectionId="booking"
+        sectionId="reservation"
       />
     </main>
     <Footer />
