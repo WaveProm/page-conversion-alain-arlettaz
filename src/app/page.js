@@ -37,11 +37,12 @@ import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
-import { sfProRounded } from "@/fonts/sfProRounded";
+import { sfPro } from "@/fonts/sfPro";
+import paper from "../../public/textures/paper-faint-fibre.jpg";
 
 const Page = () => (
   <main
-    className={`${sfProRounded.className} bg-white text-lg/[1.7] text-ink`}
+    className={`${sfPro.className} bg-white text-lg/[1.7] text-ink`}
   >
     <section
       aria-label="Hero"
@@ -82,9 +83,7 @@ const Page = () => (
           <p className="text-xl/[1.2] font-medium">École de peinture</p>
           <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
             Peignez 3H avec un{" "}
-            <span className="bg-linear-to-r from-[#ff00aa] to-[#ffd400] bg-clip-text text-transparent">
-              professeur passionné
-            </span>{" "}
+            <span className="text-[#008aa1]">professeur passionné</span>{" "}
             pour seulement{" "}
             <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
             <span className="text-now">40&nbsp;CHF</span>.
@@ -99,7 +98,7 @@ const Page = () => (
             className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
           />
           <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
+            <CallToActionLink onDark>Je veux peindre !</CallToActionLink>
             <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
           </CallToAction>
         </div>
@@ -134,7 +133,7 @@ const Page = () => (
       </div>
 
       <div className="flex flex-col gap-24 overflow-x-clip px-(--gutter) pt-24 pb-20 [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--gutter:5vw]">
-        <section className="grid place-items-center md:justify-items-start">
+        <section className="-mx-(--gutter) grid place-items-center bg-[#c74300] px-(--gutter) py-10 text-white md:justify-items-start">
           <div>
             <h2 className="text-heading font-medium text-balance">
               Vous cherchez…
@@ -144,7 +143,7 @@ const Page = () => (
                 <Image
                   src={paintbrush}
                   alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
                 />
                 <span>Un cours qui ne demande aucun prérequis artistique ?</span>
               </li>
@@ -152,7 +151,7 @@ const Page = () => (
                 <Image
                   src={figures}
                   alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
                 />
                 <span>Une ambiance chaleureuse en petit comité ?</span>
               </li>
@@ -160,7 +159,7 @@ const Page = () => (
                 <Image
                   src={graduationCap}
                   alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
                 />
                 <span>Un professeur passionné et pédagogue ?</span>
               </li>
@@ -214,7 +213,9 @@ const Page = () => (
           visual={
             <div className="w-[min(440px,100%)]">
               <CardMotion>
-                <div className={card.stage}>
+                <div
+                  className={`${card.stage} [--card-surface:#e9e3d5] [--card-surface-deep:#cdc4ae] [--card-surface-pale:#f7f3ea]`}
+                >
                   <div className={card.tilt}>
                     <div className={card.card}>
                       <span className={card.edge} />
@@ -226,6 +227,13 @@ const Page = () => (
                       <span className={card.edge} />
                       <span className={card.edge} />
                       <div className={card.face}>
+                        <Image
+                          src={paper}
+                          alt=""
+                          fill
+                          sizes="440px"
+                          className="object-cover"
+                        />
                         <div className={card.print}>
                           <span
                             className={card.brush}
@@ -274,6 +282,7 @@ const Page = () => (
           </CallToAction>
         </SideVisualSection>
 
+        <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10">
         <SideVisualSection
           visual={
             <div className="max-md:-mx-(--gutter)">
@@ -289,7 +298,7 @@ const Page = () => (
           <h2 className="text-heading font-medium text-balance">
             Tout est prévu pour vous, dont le matériel :
           </h2>
-          <div className="mt-4 overflow-x-auto">
+          <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
             <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
               <thead>
                 <tr>
@@ -365,6 +374,7 @@ const Page = () => (
             <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
           </CallToAction>
         </SideVisualSection>
+        </div>
 
         <SideVisualSection
           label="Processus"
@@ -428,81 +438,109 @@ const Page = () => (
 
         <section
           aria-label="Informations pratiques"
-          className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]"
+          className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10"
         >
-          <h2 className="text-heading font-medium text-balance">
-            Des cours pour chacun
-          </h2>
-          <div className="mt-6 overflow-x-auto">
-            <table className="w-full border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 min-[372px]:[&_td+td]:whitespace-nowrap [&_th]:py-[0.55rem] [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_tbody+tbody_th]:pt-6">
-              <tbody>
-                <tr>
-                  <th colSpan={3} scope="colgroup">
-                    Adultes
-                  </th>
-                </tr>
-                <tr>
-                  <td>8 cours de 3h 1 fois par semaine pendant 2 mois</td>
-                  <td>380.- Chf.</td>
-                  <td>(15.80 Chf./ heure)</td>
-                </tr>
-                <tr>
-                  <td>
-                    <span className="font-medium text-now">
-                      Plus avantageux pour vous
-                    </span>
-                    <br />
-                    16 cours de 3h 2 fois par semaine pendant 2 mois
-                    <br />
-                    <span className="text-now">Vous économisez 210.- Chf.</span>
-                  </td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      760.- Chf.
-                    </s>{" "}
-                    <span className="text-now">550.- Chf.</span>
-                  </td>
-                  <td>(11.45 Chf./ heure)</td>
-                </tr>
-              </tbody>
-              <tbody>
-                <tr>
-                  <th colSpan={3} scope="colgroup">
-                    Enfants
-                  </th>
-                </tr>
-                <tr>
-                  <td>8 cours de 2h</td>
-                  <td>250.- Chf.</td>
-                  <td>(15.60 Chf./ heure)</td>
-                </tr>
-              </tbody>
-            </table>
+          <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <h2 className="text-heading font-medium text-balance">
+              Des cours pour chacun
+            </h2>
+            <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+              Adultes
+            </h3>
+            <div className="mt-3 grid gap-4">
+              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+                  <tbody>
+                    <tr>
+                      <td className="pr-5 align-top">
+                        8 cours de 3h 1 fois par semaine pendant 2 mois
+                      </td>
+                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
+                        380.- Chf.
+                      </td>
+                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                        (15.80 Chf./ heure)
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+                  <tbody>
+                    <tr>
+                      <td className="pr-5 align-top">
+                        <span className="font-medium text-now">
+                          Plus avantageux pour vous
+                        </span>
+                        <br />
+                        16 cours de 3h 2 fois par semaine pendant 2 mois
+                        <br />
+                        <span className="text-now">
+                          Vous économisez 210.- Chf.
+                        </span>
+                      </td>
+                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
+                        <s className="text-was decoration-was decoration-1">
+                          760.- Chf.
+                        </s>{" "}
+                        <span className="text-now">550.- Chf.</span>
+                      </td>
+                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                        (11.45 Chf./ heure)
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+              Enfants
+            </h3>
+            <div className="mt-3 grid gap-4">
+              <div className="bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
+                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums">
+                  <tbody>
+                    <tr>
+                      <td className="pr-5 align-top">8 cours de 2h</td>
+                      <td className="w-[6rem] pr-5 align-top md:w-[11.5rem] md:whitespace-nowrap">
+                        250.- Chf.
+                      </td>
+                      <td className="w-[6.5rem] align-top md:w-[9rem] md:whitespace-nowrap">
+                        (15.60 Chf./ heure)
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div className="mt-8 bg-white px-(--gutter) py-8 max-md:-mx-(--gutter) md:p-10">
+              <p className="text-subheading">On vous attend :</p>
+              <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
+                Rue de Bourgogne 25, 1203 Genève
+                <br />
+                Bus{" "}
+                <span className="bg-blue-400 px-1.5 py-px font-bold text-white">
+                  6
+                </span>{" "}
+                et{" "}
+                <span className="bg-yellow-600 py-px pr-0.5 pl-px font-bold text-white">
+                  19
+                </span>{" "}
+                : Arrêt "Guye" ou "Les Ouches"
+                <br />
+                Bus{" "}
+                <span className="bg-green-950 py-px pr-0.5 pl-px font-bold text-white">
+                  10
+                </span>{" "}
+                : Arrêt "Guye"
+              </p>
+            </div>
+            <CallToAction>
+              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+            </CallToAction>
           </div>
-          <p className="mt-4 text-subheading">On vous attend :</p>
-          <p className="mt-4 leading-[2.2] text-[rgb(15_45_74/0.9)]">
-            Rue de Bourgogne 25, 1203 Genève
-            <br />
-            Bus{" "}
-            <span className="bg-blue-400 px-1.5 py-px font-bold text-white">
-              6
-            </span>{" "}
-            et{" "}
-            <span className="bg-yellow-600 py-px pr-0.5 pl-px font-bold text-white">
-              19
-            </span>{" "}
-            : Arrêt "Guye" ou "Les Ouches"
-            <br />
-            Bus{" "}
-            <span className="bg-green-950 py-px pr-0.5 pl-px font-bold text-white">
-              10
-            </span>{" "}
-            : Arrêt "Guye"
-          </p>
-          <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
-            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-          </CallToAction>
         </section>
 
         <section

@@ -8,7 +8,7 @@ import { shareLink } from "./shareLink";
 
 const copiedDurationMs = 2000;
 
-const ShareButton = ({ path }) => {
+const ShareButton = ({ path, onDark }) => {
   const [copiedAt, setCopiedAt] = useState(null);
 
   useEffect(() => {
@@ -31,9 +31,17 @@ const ShareButton = ({ path }) => {
       <button
         type="button"
         onClick={share}
-        className="inline-flex min-h-[2.756em] items-center gap-[0.4em] rounded-full border border-booking pr-[1.159em] pl-[1.35em] text-lg/[1.3] text-booking focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        className={
+          onDark
+            ? "inline-flex min-h-[3.5em] items-center justify-center gap-[0.4em] border border-white pr-[2.8em] pl-[3em] text-lg/[1.3] text-white max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
+            : "inline-flex min-h-[2.756em] items-center gap-[0.4em] rounded-full border border-booking pr-[1.159em] pl-[1.35em] text-lg/[1.3] text-booking focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        }
       >
-        <Image src={shareIcon} alt="" className="h-[1.1em] w-auto" />
+        <Image
+          src={shareIcon}
+          alt=""
+          className={onDark ? "h-[1.1em] w-auto brightness-0 invert" : "h-[1.1em] w-auto"}
+        />
         Je partage le lien
       </button>
       <span role="status" className="text-sm/[1.45]">
