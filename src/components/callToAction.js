@@ -3,7 +3,7 @@ import arrowRight from "@/assets/icons/arrow.right.svg";
 import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 
 export const CallToAction = ({ children }) => (
-  <div className="mt-4 flex w-fit flex-col items-center max-md:w-full">
+  <div className="mt-4 flex w-fit flex-col items-start max-md:w-full">
     {children}
   </div>
 );
