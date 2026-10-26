@@ -491,6 +491,10 @@ const Page = () => (
                   </table>
                 </div>
               </div>
+              <CallToAction>
+                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+                <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+              </CallToAction>
               <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
                 Enfants
               </h3>
@@ -535,10 +539,6 @@ const Page = () => (
                   : Arrêt "Guye"
                 </p>
               </div>
-              <CallToAction>
-                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
-                <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-              </CallToAction>
             </div>
           </section>
 
