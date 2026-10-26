@@ -17,7 +17,7 @@ const SharePopup = () => {
       ref={dialog}
       tabIndex={-1}
       aria-labelledby="share-popup-title"
-      className="m-auto w-[calc(100%-2rem)] max-w-[24rem] overflow-hidden rounded-2xl border-0 bg-white p-0 text-ink outline-none backdrop:bg-black/60"
+      className="m-auto w-[calc(100%-2rem)] max-w-[24rem] overflow-hidden rounded-2xl border-0 bg-white p-0 text-ink outline-none backdrop:bg-black/70"
     >
       <Image
         src="/friends-laughing-at-the-studio.png"
