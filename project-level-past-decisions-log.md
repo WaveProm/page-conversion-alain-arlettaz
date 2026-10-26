@@ -68,5 +68,7 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The disclaimer's muted ink #756f63 reads 4.44:1 on #f2f2eb | The note takes the ink #3b3934, 10.26:1, and stays a note by its border, smaller size and the existing info icon | inbox 002 |
 | 2026-10-26 | The footer's hours need a source | Tuesday and Wednesday 10h-13h and 18h-21h, from the REFERENCE-PARTENAIRE row of strategy-sources.md, checked on cal.com on 2026-10-26: 10:00 and 18:00 slots of 3h on Tuesdays and Wednesdays | inbox 003 |
 | 2026-10-26 | A footer belongs outside `main` | « / » and /confirmation return a fragment, `main` then `Footer`, the home page's markup indented one level | inbox 003 |
+| 2026-10-26 | The human wanted the confirmation's column centred on the page and its text left-aligned | The title and the closing lose `text-center`; on desktop they sit flush with the boxes' edges, on phones 0.5rem inside them | inbox 005 |
+| 2026-10-26 | The Antwerp blue #008aa1 of the confirmation's links read as dull | Both links take Apple's system blue #007AFF, 4.02:1 on white, above 3:1 at 20 px bold | inbox 005 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

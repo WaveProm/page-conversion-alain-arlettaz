@@ -86,7 +86,7 @@ const Page = () => (
               <span className="text-now">40&nbsp;CHF</span>.
             </h1>
             <p className="mt-[calc(8*var(--hero-px))] text-[min(calc(30*var(--hero-px)),calc((100vw-70px)*0.08))]/[1.2] md:text-[calc(30*var(--hero-px))]">
-              «&nbsp;Des rêves colorés, des émotions fortes&nbsp;»&nbsp;-&nbsp;
+              «&nbsp;Des rêves colorés, des émotions fortes&nbsp;»&nbsp;
               <Image
                 src={tribuneDeGeneve}
                 alt="Tribune de Genève"

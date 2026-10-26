@@ -12,9 +12,10 @@ const Confirmation = () => (
   <>
     <main className="min-h-svh bg-[#f2f2eb] px-2 py-16 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink md:py-24">
       <div className="mx-auto max-w-[40rem]">
-        <h1 className="px-2 text-center text-heading font-medium text-balance">
-          Votre inscription n'est pas encore validée. Voici les dernières
-          étapes&nbsp;:
+        <h1 className="px-2 text-heading font-medium text-balance md:px-0">
+          Votre inscription n'est pas encore validée.
+          <br />
+          Voici les dernières étapes&nbsp;:
         </h1>
 
         <ol className="mt-10 grid gap-4 md:mt-12">
@@ -39,11 +40,11 @@ const Confirmation = () => (
             <span className="text-subheading font-medium">2.</span>
             <div>
               <p className="text-table-heading font-medium">
-                Enregistrez le numéro
+                Enregistrez le numéro d'Alain Arlettaz
               </p>
               <a
                 href="/alain-arlettaz.vcf"
-                className="mt-3 inline-block text-xl/[1.4] font-bold whitespace-nowrap text-[#008aa1] underline decoration-1 underline-offset-[0.15em]"
+                className="mt-3 inline-block text-xl/[1.4] font-bold whitespace-nowrap text-[#007aff] underline decoration-1 underline-offset-[0.15em]"
               >
                 +41 79 741 02 06
               </a>
@@ -56,13 +57,13 @@ const Confirmation = () => (
             <span className="text-subheading font-medium">3.</span>
             <div>
               <p className="text-table-heading font-medium">
-                Enregistrez l'adresse
+                Enregistrez l'adresse de l'école
               </p>
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Rue%20de%20Bourgogne%2025%2C%201203%20Gen%C3%A8ve"
                 target="_blank"
                 rel="noopener"
-                className="mt-3 inline-block text-xl/[1.4] font-bold text-[#008aa1] underline decoration-1 underline-offset-[0.15em]"
+                className="mt-3 inline-block text-xl/[1.4] font-bold text-[#007aff] underline decoration-1 underline-offset-[0.15em]"
               >
                 Rue de Bourgogne 25, 1203 Genève
               </a>
@@ -77,6 +78,8 @@ const Confirmation = () => (
             prévenir et de choisir une nouvelle date dans le{" "}
             <a
               href="/#booking"
+              target="_blank"
+              rel="noopener"
               className="underline decoration-1 underline-offset-[0.15em]"
             >
               calendrier de réservation
@@ -95,7 +98,7 @@ const Confirmation = () => (
           <ShareButton path="/" square />
         </section>
 
-        <div className="mt-12 text-center md:mt-16">
+        <div className="mt-12 px-2 md:mt-16 md:px-0">
           <p className="text-subheading">À très vite&nbsp;!</p>
           <p className="mt-2">- Alain</p>
         </div>
