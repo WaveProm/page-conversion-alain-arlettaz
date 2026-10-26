@@ -58,7 +58,7 @@ const Page = () => (
           />
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
-        <div className="relative flex min-h-svh flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((100svh-137px)/675)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/723)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/808)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/738)))]">
+        <div className="relative flex min-h-[max(100svh,724px)] flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((59svh-149px)/502)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/513)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/595)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/549)))] md:min-h-svh">
           <div className="mb-auto grid">
             <Image
               src={genevaFlag}
@@ -79,7 +79,7 @@ const Page = () => (
             </div>
           </div>
           <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-            <p className="text-[calc(18*var(--hero-px))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
+            <p className="text-[max(0.8125rem,calc(18*var(--hero-px)))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
               École de peinture
             </p>
             <h1 className="mt-[calc(8*var(--hero-px))] text-[min(calc(36*var(--hero-px)),calc((100vw-70px)*0.1125))]/none font-medium text-balance md:text-[calc(48*var(--hero-px))]/[1.1] lg:text-[calc(64*var(--hero-px))]">
@@ -105,8 +105,8 @@ const Page = () => (
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
-          <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-            <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[calc(16*var(--hero-px))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
+          <div className="px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+            <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[max(0.8125rem,calc(16*var(--hero-px)))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
               <blockquote>
                 <p>
                   «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
@@ -219,7 +219,7 @@ const Page = () => (
               <div className="w-[min(440px,100%)]">
                 <CardMotion>
                   <div
-                    className={`${card.stage} [--card-core-lit:#3c3c3c] [--card-core-shade:#161616] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#1b1b1b] [--card-surface-deep:#0a0a0a] [--card-surface-pale:#2d2d2d] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
+                    className={`${card.stage} [--card-core-lit:#f2f2f7] [--card-core-shade:#c7c7cc] [--card-gold:linear-gradient(100deg,#000000_0%,#1c1c1e_16%,#3a3a3c_26%,#121212_40%,#2c2c2e_56%,#3a3a3c_62%,#0e0e0e_76%,#1c1c1e_90%,#000000_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#f5f5f7] [--card-surface-deep:#e5e5ea] [--card-surface-pale:#ffffff] [--card-was-line:#3a3a3c] [--card-was:transparent]`}
                   >
                     <div className={card.tilt}>
                       <div className={card.card}>
