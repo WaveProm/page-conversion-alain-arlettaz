@@ -97,5 +97,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | Under the course line, the brush rows sit in the first table cell, only 164 px wide at 768 px and 285 px at 1024 px | BrushCount sizes on its own container: 16 run on one row from a 28rem cell, else two rows of 8, and the brushes shrink only where 8 do not fit | inbox 027 |
 | 2026-10-26 | The struck red 760 CHF read too faintly | It takes font weight medium, its colour and strike unchanged | inbox 028 |
 | 2026-10-26 | The 16-course card turns from green to the page grey #f5f5f7, where the page red #ff3b30 reads 3.26:1 and the gold brushes about 2.4:1 | The struck 760 CHF takes Apple's increased-contrast red #d70015 at 4.94:1, and the gold gradient darkens so the brushes' median pixel reads 4.85:1 | inbox 030 |
+| 2026-10-26 | Inbox 030 greyed the green 16-course card, while Gray meant the 3D « Initiation à la peinture » card | PR #16 is reverted: the 16-course card, its red 760 CHF and its gold brushes are back as before | inbox 032 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

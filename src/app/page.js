@@ -454,7 +454,7 @@ const Page = () => (
                     </tbody>
                   </table>
                 </div>
-                <div className="bg-[#f5f5f7] px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <div className="bg-now px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
                   <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                     <tbody>
                       <tr>
@@ -470,7 +470,7 @@ const Page = () => (
                           </span>
                         </td>
                         <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                          <s className="text-[0.9375rem] font-medium text-[#d70015] decoration-[#d70015] decoration-1 md:text-base">
+                          <s className="text-[0.9375rem] font-medium text-was decoration-was decoration-1 md:text-base">
                             760.- CHF.
                           </s>{" "}
                           550.- CHF.
