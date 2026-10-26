@@ -28,6 +28,7 @@ import pressSonges from "@/assets/press/songes.jpg";
 import pressSurrealiste from "@/assets/press/surrealiste.jpg";
 import tribuneDeGeneve from "@/assets/press/tribune-de-geneve.svg";
 import CalCalendar from "@/components/cal";
+import BrushCount from "@/components/brushCount/brushCount";
 import {
   CallToAction,
   CallToActionDetail,
@@ -436,7 +437,8 @@ const Page = () => (
               </h3>
               <div className="mt-3 grid gap-4">
                 <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-                  <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
+                  <BrushCount count={8} metal="silver" />
+                  <table className="mt-5 w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                     <tbody>
                       <tr>
                         <td className="align-top md:pr-5">
@@ -453,7 +455,8 @@ const Page = () => (
                   </table>
                 </div>
                 <div className="bg-now px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-                  <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
+                  <BrushCount count={16} metal="gold" />
+                  <table className="mt-5 w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
                     <tbody>
                       <tr>
                         <td className="align-top md:pr-5">
@@ -468,7 +471,7 @@ const Page = () => (
                           </span>
                         </td>
                         <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                          <s className="text-[0.9375rem] font-normal decoration-1 md:text-base">
+                          <s className="text-[0.9375rem] font-normal text-was decoration-was decoration-1 md:text-base">
                             760.- CHF.
                           </s>{" "}
                           550.- CHF.

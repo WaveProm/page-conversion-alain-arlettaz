@@ -91,5 +91,8 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The methodology's proof belongs at the project root, and inbox 002 limits the files this work may touch | The proof is written before the code in the session's data folder, arlettaz-conversion-tracking/proof.md | inbox 002 |
 | 2026-10-26 | The « Vous cherchez… » band takes a light pink cloud photograph, on which its white text would not read | The text and icons take the page ink, and the darkest pixel behind any of its text still reads at 5.35:1 or more from 320 to 1920 px | inbox 022 |
 | 2026-10-26 | The cloud photograph is cropped by height on portrait screens, so sizes="100vw" fetched a source too small for phones | sizes reads (max-aspect-ratio: 16/9) 178vh, 100vw, matching the width object-cover gives it | inbox 022 |
+| 2026-10-26 | The course offers were to show their count of lessons without any image | BrushCount masks the existing paintbrush icon with the card's silver or gold gradient, eight per row below md and one row from md, so 16 reads as twice 8 | inbox 024 |
+| 2026-10-26 | The silver and gold brushes were to shine from time to time | One light band, positioned on the row and seen through each brush's mask, crosses the row by transform alone every 5 s, and stays off under prefers-reduced-motion | inbox 025 |
+| 2026-10-26 | The struck 760 CHF was to read in red on the green offer | It takes the page's red #ff3b30 on Gray's word, at 1.60:1 on #34c759, reported | inbox 024 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
