@@ -62,5 +62,11 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-26 | The white Tribune de Genève logo of tdg.ch's dark mode was not recognisable | The hero takes tdg.ch's light-mode artwork, blue rgb(44,56,144) with white letters, moved to `src/assets/press` and imported like every other press image | brief arlettaz-redesign-3 |
 | 2026-10-26 | `SideVisualSection` puts its visual under the text below lg, and the portrait must sit above it on mobile | The teacher section takes the same classes inline with the portrait first in the markup | brief arlettaz-redesign-3 |
 | 2026-10-26 | The badge's red and green read 3.15:1 and 1.97:1 on #f2f2eb, their shine lower | Kept on the human's word; each line's contrast is measured and reported | brief arlettaz-redesign-3 |
+| 2026-10-26 | « La première section » the human meant is the orange « Vous cherchez… » band, not the hero | The band takes `min-h-svh` with its content centred, its padding `min(6rem, 8svh)` so the content fits down to 320 px tall screens; the hero keeps its one-screen height | inbox 004 |
+| 2026-10-26 | The shorter hero quote lowered the hero's design heights to 806 px on phones and 918 px from 1024 px | The phone and lg denominators of `--hero-px` follow, 675 and 808 | inbox 004 |
+| 2026-10-26 | The confirmation becomes a procedure on #f2f2eb, so the share button's `onDark` variant lost its dark ground and its only caller | The variant is renamed `square` and fills with the call to action's orange #ff7605, white text and icon; the pill of /122023 is unchanged | inbox 001 |
+| 2026-10-26 | The disclaimer's muted ink #756f63 reads 4.44:1 on #f2f2eb | The note takes the ink #3b3934, 10.26:1, and stays a note by its border, smaller size and the existing info icon | inbox 002 |
+| 2026-10-26 | The footer's hours need a source | Tuesday and Wednesday 10h-13h and 18h-21h, from the REFERENCE-PARTENAIRE row of strategy-sources.md, checked on cal.com on 2026-10-26: 10:00 and 18:00 slots of 3h on Tuesdays and Wednesdays | inbox 003 |
+| 2026-10-26 | A footer belongs outside `main` | « / » and /confirmation return a fragment, `main` then `Footer`, the home page's markup indented one level | inbox 003 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

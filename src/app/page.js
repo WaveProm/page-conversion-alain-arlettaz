@@ -34,772 +34,775 @@ import {
 } from "@/components/callToAction";
 import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
+import Footer from "@/components/footer";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
 
 const Page = () => (
-  <main className="overflow-x-clip bg-white font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink">
-    <section
-      aria-label="Hero"
-      className="relative overflow-hidden bg-black text-white"
-    >
-      <div className="absolute inset-0">
-        <Image
-          src={bluePortrait}
-          alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-      </div>
-      <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
-      <div className="relative flex min-h-svh flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((100svh-137px)/708)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/723)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/828)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/738)))]">
-        <div className="mb-auto grid">
-          <Image
-            src={genevaFlag}
-            alt="Drapeau de Genève"
-            className="col-start-1 row-start-1 h-[calc(40*var(--hero-px))] w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-[calc(96*var(--hero-px))] md:justify-self-start"
-          />
-          <div className="col-start-1 row-start-2 mt-[calc(12*var(--hero-px))] flex max-w-full flex-col items-center gap-[calc(10*var(--hero-px))] self-start justify-self-center md:row-start-1 md:mt-[calc(16*var(--hero-px))] md:gap-[calc(16*var(--hero-px))]">
-            <Image
-              src={logo}
-              alt="Alain Arlettaz, 1992"
-              className="h-[calc(32*var(--hero-px))] w-auto invert md:h-[calc(39*var(--hero-px))]"
-            />
-            <Image
-              src={logoSignature}
-              alt="Signature Alain Arlettaz"
-              className="h-[calc(36*var(--hero-px))] w-auto invert md:h-[calc(48*var(--hero-px))]"
-            />
-          </div>
-        </div>
-        <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <p className="text-[calc(18*var(--hero-px))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
-            École de peinture
-          </p>
-          <h1 className="mt-[calc(8*var(--hero-px))] text-[min(calc(36*var(--hero-px)),calc((100vw-70px)*0.1125))]/none font-medium text-balance md:text-[calc(48*var(--hero-px))]/[1.1] lg:text-[calc(64*var(--hero-px))]">
-            Peignez 3H avec un professeur passionné pour seulement{" "}
-            <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
-            <span className="text-now">40&nbsp;CHF</span>.
-          </h1>
-          <p className="mt-[calc(8*var(--hero-px))] text-[min(calc(30*var(--hero-px)),calc((100vw-70px)*0.08))]/[1.2] md:text-[calc(30*var(--hero-px))]">
-            «&nbsp;Des rêves colorés, des émotions fortes, un style très
-            personnel.&nbsp;»&nbsp;-&nbsp;
-            <Image
-              src={tribuneDeGeneve}
-              alt="Tribune de Genève"
-              className="inline h-[1.4em] w-auto align-middle"
-            />
-          </p>
-          <Image
-            src={googleRating}
-            alt="5 étoiles sur Google"
-            className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
-          />
-          <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
-            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-          </CallToAction>
-        </div>
-        <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[calc(16*var(--hero-px))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
-            <blockquote>
-              <p>
-                «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
-                vite et on est très vite satisfait des résultats.&nbsp;»
-              </p>
-            </blockquote>
-            <figcaption className="mt-[calc(8*var(--hero-px))] font-medium">
-              - Maria M.
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <div className="relative">
-      <div
-        aria-hidden="true"
-        className="absolute inset-y-0 left-[1%] z-10 hidden w-[calc(100vh*62.55/800)] lg:block"
+  <>
+    <main className="overflow-x-clip bg-white font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink">
+      <section
+        aria-label="Hero"
+        className="relative overflow-hidden bg-black text-white"
       >
-        <div className="sticky top-0 h-screen">
+        <div className="absolute inset-0">
           <Image
-            src={filigrane}
-            alt=""
-            className="absolute right-0 bottom-full h-auto w-[100vh] max-w-none origin-bottom-right -rotate-90"
+            src={bluePortrait}
+            alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
           />
         </div>
-      </div>
-
-      <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
-        <section className="-mx-(--gutter) grid place-items-center bg-[#ff7605] px-(--gutter) py-24 text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-          <div>
-            <h2 className="text-heading font-medium text-balance">
-              Vous cherchez…
-            </h2>
-            <ul className="mt-8 grid gap-5">
-              <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={paintbrush}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
-                />
-                <span>Un cours qui ne demande aucun prérequis artistique ?</span>
-              </li>
-              <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={figures}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
-                />
-                <span>Une ambiance chaleureuse en petit comité ?</span>
-              </li>
-              <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
-                <Image
-                  src={graduationCap}
-                  alt=""
-                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
-                />
-                <span>Un professeur passionné et pédagogue ?</span>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
-          <div className="max-md:-mx-(--gutter)">
+        <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
+        <div className="relative flex min-h-svh flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((100svh-137px)/675)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/723)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/808)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((100svh-117px)/738)))]">
+          <div className="mb-auto grid">
             <Image
-              src={portrait}
-              alt="Alain Arlettaz dans son atelier"
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              className="h-auto w-full"
+              src={genevaFlag}
+              alt="Drapeau de Genève"
+              className="col-start-1 row-start-1 h-[calc(40*var(--hero-px))] w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-[calc(96*var(--hero-px))] md:justify-self-start"
             />
+            <div className="col-start-1 row-start-2 mt-[calc(12*var(--hero-px))] flex max-w-full flex-col items-center gap-[calc(10*var(--hero-px))] self-start justify-self-center md:row-start-1 md:mt-[calc(16*var(--hero-px))] md:gap-[calc(16*var(--hero-px))]">
+              <Image
+                src={logo}
+                alt="Alain Arlettaz, 1992"
+                className="h-[calc(32*var(--hero-px))] w-auto invert md:h-[calc(39*var(--hero-px))]"
+              />
+              <Image
+                src={logoSignature}
+                alt="Signature Alain Arlettaz"
+                className="h-[calc(36*var(--hero-px))] w-auto invert md:h-[calc(48*var(--hero-px))]"
+              />
+            </div>
           </div>
-          <div className="md:pr-[35px] lg:pr-0">
-            <h2 className="text-heading font-medium text-balance">
-              Votre professeur, Alain Arlettaz
-            </h2>
-            <p className="mt-2 text-subheading">
-              Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école en
-              1992.
+          <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+            <p className="text-[calc(18*var(--hero-px))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
+              École de peinture
             </p>
-            <p className="mt-4">
-              Reconnu pour sa pédagogie hors-pair, depuis presque 40 ans, il
-              accompagne ses élèves dans l’apprentissage de la peinture.
+            <h1 className="mt-[calc(8*var(--hero-px))] text-[min(calc(36*var(--hero-px)),calc((100vw-70px)*0.1125))]/none font-medium text-balance md:text-[calc(48*var(--hero-px))]/[1.1] lg:text-[calc(64*var(--hero-px))]">
+              Peignez 3H avec un professeur passionné pour seulement{" "}
+              <s className="text-was decoration-was decoration-1">59&nbsp;CHF</s>{" "}
+              <span className="text-now">40&nbsp;CHF</span>.
+            </h1>
+            <p className="mt-[calc(8*var(--hero-px))] text-[min(calc(30*var(--hero-px)),calc((100vw-70px)*0.08))]/[1.2] md:text-[calc(30*var(--hero-px))]">
+              «&nbsp;Des rêves colorés, des émotions fortes&nbsp;»&nbsp;-&nbsp;
+              <Image
+                src={tribuneDeGeneve}
+                alt="Tribune de Genève"
+                className="inline h-[1.4em] w-auto align-middle"
+              />
             </p>
-            <p className="mt-4 text-subheading">
-              Passion pour la peinture et ambiance conviviale
-            </p>
-            <p className="mt-4">
-              Tout est réuni pour vous aider à progresser avec plaisir dans une
-              atmosphère d’échange et de bonne humeur.
-            </p>
+            <Image
+              src={googleRating}
+              alt="5 étoiles sur Google"
+              className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
+            />
             <CallToAction>
               <CallToActionLink>Je veux peindre !</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
-        </section>
+          <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+            <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[calc(16*var(--hero-px))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
+              <blockquote>
+                <p>
+                  «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
+                  vite et on est très vite satisfait des résultats.&nbsp;»
+                </p>
+              </blockquote>
+              <figcaption className="mt-[calc(8*var(--hero-px))] font-medium">
+                - Maria M.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
-        <SideVisualSection
-          label="Initiation"
-          visual={
-            <div className="w-[min(440px,100%)]">
-              <CardMotion>
-                <div
-                  className={`${card.stage} [--card-core-lit:#3c3c3c] [--card-core-shade:#161616] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#1b1b1b] [--card-surface-deep:#0a0a0a] [--card-surface-pale:#2d2d2d] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
-                >
-                  <div className={card.tilt}>
-                    <div className={card.card}>
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <span className={card.edge} />
-                      <div className={card.face}>
-                        <div className={card.print}>
-                          <span
-                            className={card.brush}
-                            role="img"
-                            aria-label="Pinceau"
-                          />
-                          <p className={card.lead}>
-                            <span className={card.sparkles} aria-hidden="true" />
-                            NOUVEAU
-                          </p>
-                          <p className={card.title}>
-                            Initiation{" "}
-                            <span className={card.tail}>à la peinture</span>
-                          </p>
-                          <p className={card.detail}>3H (13,33 CHF/H)</p>
-                          <span
-                            className={card.mark}
-                            role="img"
-                            aria-label="Alain Arlettaz"
-                          />
-                          <p className={card.price}>
-                            <s className={card.was}>59 CHF</s> 40 CHF
-                          </p>
+      <div className="relative">
+        <div
+          aria-hidden="true"
+          className="absolute inset-y-0 left-[1%] z-10 hidden w-[calc(100vh*62.55/800)] lg:block"
+        >
+          <div className="sticky top-0 h-screen">
+            <Image
+              src={filigrane}
+              alt=""
+              className="absolute right-0 bottom-full h-auto w-[100vh] max-w-none origin-bottom-right -rotate-90"
+            />
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
+          <section className="-mx-(--gutter) grid min-h-svh place-items-center bg-[#ff7605] px-(--gutter) py-[min(6rem,8svh)] text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+            <div>
+              <h2 className="text-heading font-medium text-balance">
+                Vous cherchez…
+              </h2>
+              <ul className="mt-8 grid gap-5">
+                <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
+                  <Image
+                    src={paintbrush}
+                    alt=""
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                  />
+                  <span>Un cours qui ne demande aucun prérequis artistique ?</span>
+                </li>
+                <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
+                  <Image
+                    src={figures}
+                    alt=""
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                  />
+                  <span>Une ambiance chaleureuse en petit comité ?</span>
+                </li>
+                <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
+                  <Image
+                    src={graduationCap}
+                    alt=""
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                  />
+                  <span>Un professeur passionné et pédagogue ?</span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
+            <div className="max-md:-mx-(--gutter)">
+              <Image
+                src={portrait}
+                alt="Alain Arlettaz dans son atelier"
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+            <div className="md:pr-[35px] lg:pr-0">
+              <h2 className="text-heading font-medium text-balance">
+                Votre professeur, Alain Arlettaz
+              </h2>
+              <p className="mt-2 text-subheading">
+                Diplômé des Beaux-Arts de Milan en 1983, il ouvre son école en
+                1992.
+              </p>
+              <p className="mt-4">
+                Reconnu pour sa pédagogie hors-pair, depuis presque 40 ans, il
+                accompagne ses élèves dans l’apprentissage de la peinture.
+              </p>
+              <p className="mt-4 text-subheading">
+                Passion pour la peinture et ambiance conviviale
+              </p>
+              <p className="mt-4">
+                Tout est réuni pour vous aider à progresser avec plaisir dans une
+                atmosphère d’échange et de bonne humeur.
+              </p>
+              <CallToAction>
+                <CallToActionLink>Je veux peindre !</CallToActionLink>
+                <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+              </CallToAction>
+            </div>
+          </section>
+
+          <SideVisualSection
+            label="Initiation"
+            visual={
+              <div className="w-[min(440px,100%)]">
+                <CardMotion>
+                  <div
+                    className={`${card.stage} [--card-core-lit:#3c3c3c] [--card-core-shade:#161616] [--card-gold:linear-gradient(100deg,#5c5c5c_0%,#8a8a8a_16%,#e6e6e6_26%,#777777_40%,#b3b3b3_56%,#f4f4f4_62%,#696969_76%,#9e9e9e_90%,#5c5c5c_100%)] [--card-metal:var(--card-gold)] [--card-price-metal:var(--card-gold)] [--card-price:transparent] [--card-surface:#1b1b1b] [--card-surface-deep:#0a0a0a] [--card-surface-pale:#2d2d2d] [--card-was-line:#e6e6e6] [--card-was:transparent]`}
+                  >
+                    <div className={card.tilt}>
+                      <div className={card.card}>
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <span className={card.edge} />
+                        <div className={card.face}>
+                          <div className={card.print}>
+                            <span
+                              className={card.brush}
+                              role="img"
+                              aria-label="Pinceau"
+                            />
+                            <p className={card.lead}>
+                              <span className={card.sparkles} aria-hidden="true" />
+                              NOUVEAU
+                            </p>
+                            <p className={card.title}>
+                              Initiation{" "}
+                              <span className={card.tail}>à la peinture</span>
+                            </p>
+                            <p className={card.detail}>3H (13,33 CHF/H)</p>
+                            <span
+                              className={card.mark}
+                              role="img"
+                              aria-label="Alain Arlettaz"
+                            />
+                            <p className={card.price}>
+                              <s className={card.was}>59 CHF</s> 40 CHF
+                            </p>
+                          </div>
+                          <span className={card.light} />
                         </div>
-                        <span className={card.light} />
                       </div>
                     </div>
                   </div>
-                </div>
-              </CardMotion>
-            </div>
-          }
-        >
-          <h2 className="text-heading font-medium text-balance">
-            Pour commencer facilement
-          </h2>
-          <p className="mt-4">
-            Nous vous proposons l'initiation à{" "}
-            <span className="text-now">40&nbsp;CHF</span> (13,33 CHF/h
-            seulement) pour que vous puissiez démarrer à votre rythme ou
-            simplement découvrir.
-          </p>
-          <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
-            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-          </CallToAction>
-        </SideVisualSection>
-
-        <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-        <SideVisualSection
-          visual={
-            <div className="max-md:-mx-(--gutter)">
-              <Image
-                src={drapedFigures}
-                alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
-                sizes="(min-width: 1024px) 45vw, 100vw"
-                className="h-auto w-full"
-              />
-            </div>
-          }
-        >
-          <h2 className="text-heading font-medium text-balance">
-            Tout est prévu pour vous, dont le matériel :
-          </h2>
-          <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-            <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
-              <thead>
-                <tr>
-                  <th>Matériel</th>
-                  <th>Prix</th>
-                  <th>Pour vous</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Toile 40x50 cm</td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      ≈39.80 CHF
-                    </s>
-                  </td>
-                  <td>
-                    <span className="text-now">0 CHF</span>
-                  </td>
-                </tr>
-                <tr>
-                  <td>Peinture</td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      ≈39.00 CHF
-                    </s>
-                  </td>
-                  <td>
-                    <span className="text-now">0 CHF</span>
-                  </td>
-                </tr>
-                <tr>
-                  <td>Pinceaux</td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      ≈33.10 CHF
-                    </s>
-                  </td>
-                  <td>
-                    <span className="text-now">0 CHF</span>
-                  </td>
-                </tr>
-                <tr>
-                  <td>Tablier</td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      ≈20.00 CHF
-                    </s>
-                  </td>
-                  <td>
-                    <span className="text-now">0 CHF</span>
-                  </td>
-                </tr>
-                <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
-                  <td>Total</td>
-                  <td>
-                    <s className="text-was decoration-was decoration-1">
-                      ≈131.90 CHF
-                    </s>
-                  </td>
-                  <td>
-                    <span className="text-now">0 CHF</span>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h2 className="mt-8 text-heading font-medium text-balance">
-            Prêt(e) à créer votre 1ère œuvre d'art ?
-          </h2>
-          <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
-            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-          </CallToAction>
-        </SideVisualSection>
-        </div>
-
-        <SideVisualSection
-          label="Processus"
-          visual={
-            <div className="max-md:-mx-(--gutter)">
-              <Image
-                src={framedSwans}
-                alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
-                sizes="(min-width: 1024px) 45vw, 100vw"
-                className="h-auto w-full"
-              />
-            </div>
-          }
-        >
-          <h2 className="text-heading font-medium text-balance">
-            Il ne manque plus que vous, votre place vous attend !
-          </h2>
-          <ol className="mt-8 grid gap-5 lg:mt-12">
-            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-              <Image
-                src={calendarPlus}
-                alt=""
-                loading="eager"
-                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-              />
-              <span>Inscrivez-vous facilement en 15 secondes</span>
-            </li>
-            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-              <Image
-                src={banknote}
-                alt=""
-                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-              />
-              <span>
-                Prévoyez seulement{" "}
-                <span className="text-now">40&nbsp;CHF</span> en liquide
-              </span>
-            </li>
-            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-              <Image
-                src={sparkles}
-                alt=""
-                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-              />
-              <span>Venez uniquement avec votre bonne humeur</span>
-            </li>
-            <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
-              <Image
-                src={partyPopper}
-                alt=""
-                className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
-              />
-              <span>Peignez et faites de superbes rencontres !</span>
-            </li>
-          </ol>
-          <CallToAction>
-            <CallToActionLink>Je veux peindre !</CallToActionLink>
-            <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
-          </CallToAction>
-        </SideVisualSection>
-
-        <section
-          aria-label="Informations pratiques"
-          className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
-        >
-          <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
+                </CardMotion>
+              </div>
+            }
+          >
             <h2 className="text-heading font-medium text-balance">
-              Des cours pour chacun
+              Pour commencer facilement
             </h2>
-            <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
-              Adultes
-            </h3>
-            <div className="mt-3 grid gap-4">
-              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
-                  <tbody>
-                    <tr>
-                      <td className="align-top md:pr-5">
-                        8 cours de 3h, 1 fois par semaine, pendant 2 mois
-                      </td>
-                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        380.- CHF.
-                      </td>
-                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (15.80 CHF./ heure)
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div className="bg-now px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
-                  <tbody>
-                    <tr>
-                      <td className="align-top md:pr-5">
-                        <span className="text-lg/[1.4] font-bold md:text-xl/[1.3]">
-                          Plus avantageux pour vous
-                        </span>
-                        <br />
-                        16 cours de 3h, 2 fois par semaine, pendant 2 mois
-                        <br />
-                        <span className="font-bold">
-                          Vous économisez 210.- CHF.
-                        </span>
-                      </td>
-                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        <s className="text-[0.9375rem] font-normal decoration-1 md:text-base">
-                          760.- CHF.
-                        </s>{" "}
-                        550.- CHF.
-                      </td>
-                      <td className="align-top font-bold md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (11.45 CHF./ heure)
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-            <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
-              Enfants
-            </h3>
-            <div className="mt-3 grid gap-4">
-              <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-                <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
-                  <tbody>
-                    <tr>
-                      <td className="align-top md:pr-5">8 cours de 2h</td>
-                      <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
-                        250.- CHF.
-                      </td>
-                      <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
-                        (15.60 CHF./ heure)
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-            <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
-              Accès
-            </h3>
-            <div className="mt-3 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
-              <p className="text-[0.9375rem]/[2] text-ink-soft">
-                Rue de Bourgogne 25, 1203 Genève
-                <br />
-                Bus{" "}
-                <span className="bg-blue-400 px-1 text-[0.8125rem] font-medium text-white">
-                  6
-                </span>{" "}
-                et{" "}
-                <span className="bg-yellow-600 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
-                  19
-                </span>{" "}
-                : Arrêt "Guye" ou "Les Ouches"
-                <br />
-                Bus{" "}
-                <span className="bg-green-950 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
-                  10
-                </span>{" "}
-                : Arrêt "Guye"
-              </p>
-            </div>
+            <p className="mt-4">
+              Nous vous proposons l'initiation à{" "}
+              <span className="text-now">40&nbsp;CHF</span> (13,33 CHF/h
+              seulement) pour que vous puissiez démarrer à votre rythme ou
+              simplement découvrir.
+            </p>
             <CallToAction>
               <CallToActionLink>Je veux peindre !</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
-          </div>
-        </section>
+          </SideVisualSection>
 
-        <section
-          aria-label="Tableau d'Alain Arlettaz"
-        >
-          <div className="max-md:-mx-(--gutter)">
-            <Image
-              src={bluePortrait}
-              alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
-              sizes="(min-width: 1024px) 85vw, 100vw"
-              className="h-auto w-full"
-            />
-          </div>
-        </section>
-
-        <section className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-          <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-            <div className="md:max-w-[600px] lg:max-w-[1100px]">
-              <div className="flex flex-col items-start gap-2">
-                <h2 className="text-heading font-medium text-balance">
-                  Les coups de cœur des élèves
-                </h2>
-                <Image
-                  src={googleRating}
-                  alt="5 étoiles sur Google"
-                  className="h-[1.2em] w-auto text-4xl"
-                />
-              </div>
-              <div className="mt-8 grid gap-4 lg:mt-12 lg:grid-cols-2 [&>figure]:bg-white [&>figure]:px-(--gutter) [&>figure]:py-8 max-md:[&>figure]:mx-[calc(0.5rem-var(--gutter))] md:[&>figure]:p-10">
-                <Testimonial author="- Maria M.">
-                  « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
-                  tous les médiums. On apprend très vite toutes les techniques et
-                  on est très vite satisfait des résultats. »
-                </Testimonial>
-                <Testimonial author="- Alexandra">
-                  « Prof excellent! Plein d’humour. Grace à ces cours j’étais
-                  accepté à l’école des beaux arts en Italie ! Je conseille à
-                  tout le monde ! »
-                </Testimonial>
-                <Testimonial author="- Jonathan Tholoniat">
-                  « Je remercie Alain Arlettaz de me faire progresser à chaque
-                  séance, grâce à son regard d’expert, ses conseils avisés et ses
-                  suggestions pertinentes. Nos discussions autour de l’art et de
-                  certain.e.s artistes, connu.e.s ou non, sont également tres
-                  enrichissantes. Le petit plus : les cours se terminent toujours
-                  par un apéro convivial, animé par les histoires passionnantes
-                  et amusantes du maestro. »
-                </Testimonial>
-                <Testimonial author="- damian van der schoen">
-                  « Format de cours assez libre. On peut venir et faire ce que
-                  l'on a envie, tout en recevant des conseils du regard aiguisé
-                  du prof. Je suis venu sans experience et ai énormement
-                  progressé en l'espace de 6 mois. Très bonne ambiance entre
-                  étudiant. En général nous étions 4 ou 5 pendant le cours. On se
-                  partage des conseils et des verres de vins. Je recommande à
-                  quiconque veut faire du dessin ou de la peinture et passer un
-                  bon moment. »
-                </Testimonial>
-                <Testimonial author="- Mark Hopfer">
-                  « Atelier spacieux et lumineux, animé par un professeur
-                  compétent et passionné. Grâce à son excellente pédagogie et à
-                  l’ambiance conviviale, j’ai pu améliorer ma technique tout en
-                  développant ma créativité. Une expérience que je recommande
-                  sans hésitation. »
-                </Testimonial>
-                <Testimonial author="- Air Phanrai">
-                  « J'ai vraiment apprécié ce cours de peinture ! Le professeur a
-                  expliqué les techniques clairement.
-                  <br />
-                  Je le recommande vivement aux débutants comme aux amateurs. Le
-                  prix est raisonnable. »
-                </Testimonial>
-                <Testimonial author="- Bob de Kaag">
-                  « D'excellents cours libres dans un bel atelier. Un endroit
-                  idéal pour se ressourcer et déconnecter du quotidien. »
-                </Testimonial>
-                <Testimonial author="- Alexandre Benzi">
-                  « Cours donné par un professeur avec grande expérience
-                  <br />
-                  Grâce à son expertise j’ai pus développer ma technique mais
-                  aussi et surtout ma créativité »
-                </Testimonial>
-                <Testimonial author="- Birgit Santines">
-                  « Atelier grand et lumineux, professeur compétant et ambiance
-                  agréable. »
-                </Testimonial>
-                <Testimonial author="- Brigitte Leuzinger">
-                  « Très bon professeur, toujours encourageant, ambiance
-                  sympathique. »
-                </Testimonial>
-                <Testimonial author="- Jayprakash Gandhi">
-                  « Excellent pédagogie dans une ambiance
-                  <br />
-                  De bonnes et de bonnes humeur. »
-                </Testimonial>
-                <Testimonial author="- Carlos Peris">
-                  « Excellente expérience, a recommander ! »
-                </Testimonial>
-                <Testimonial author="- Corine Péquignot">
-                  « Excellent professeur ! »
-                </Testimonial>
-                <Testimonial author="- Artin Aslan">
-                  « Excellente ambiance. »
-                </Testimonial>
-                <Testimonial author="- Cyril S.">
-                  « Bon cours où chacun peut faire sa propre évolution. Le
-                  professeur donne du soutien précis et individualisé. L'atelier
-                  lumineux est très agréable. »
-                </Testimonial>
-                <Testimonial author="- Corine P.">
-                  « Très sympa le prof. Explique très bien. Bonne ambiance. Je
-                  recommande vivement. »
-                </Testimonial>
-                <Testimonial author="- Adrien F.">
-                  « Ce cours m'a permis de progresser rapidement en dessin mais
-                  aussi d'apprendre différentes techniques de peinture dans une
-                  ambiances super sympathique »
-                </Testimonial>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="booking">
-          <h2 className="text-heading font-medium text-balance">
-            Calendrier de réservation
-          </h2>
-          <ol className="mt-4 grid gap-2">
-            <li>1. Choisissez un jour, puis un horaire.</li>
-            <li>2. Remplissez vos coordonnées.</li>
-            <li>3. Cliquez sur « Confirmer ».</li>
-          </ol>
-          <div className="mt-6 max-md:-mx-(--gutter)">
-            <CalCalendar />
-          </div>
-        </section>
-
-        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-          <div className="md:max-w-[600px] lg:max-w-[1100px]">
-            <h2 className="text-heading font-medium text-balance">
-              Dans la presse
-            </h2>
-            <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
-              <div>
-                <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
-                  « Arlettaz propose dans ses œuvres un monde onirique fait de
-                  symboles et de couleurs. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressFemmes}
-                    alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
-              <div>
-                <Testimonial author="- Mireille Schnorf, La Presse, « Le délire des songes »">
-                  « Le trait a du métier, l'académie n'a pas de secrets pour
-                  Alain Arlettaz »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressSonges}
-                    alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
-              <div>
-                <Testimonial author="- Coopération, « Soirée porte ouverte »">
-                  « L'animation de groupe et la pédagogie active de M. Arlettaz
-                  poussent chacun à donner le meilleur de lui-même »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressPorteOuverte}
-                    alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
+          <div className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+          <SideVisualSection
+            visual={
               <div className="max-md:-mx-(--gutter)">
                 <Image
-                  src={pressDrawing}
-                  alt="La liberté de la presse, dessin d'Alain Arlettaz"
-                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  src={drapedFigures}
+                  alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
+                  sizes="(min-width: 1024px) 45vw, 100vw"
                   className="h-auto w-full"
                 />
               </div>
-              <div>
-                <Testimonial author="- Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny »">
-                  « Très travailleur, il croit au précepte : “Cent fois sur le
-                  métier, remettez votre ouvrage”. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressSurrealiste}
-                    alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
+            }
+          >
+            <h2 className="text-heading font-medium text-balance">
+              Tout est prévu pour vous, dont le matériel :
+            </h2>
+            <div className="mt-4 overflow-x-auto bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+              <table className="w-full border-collapse text-left align-top text-[0.9375rem]/[1.55] tabular-nums [&_td]:border-b [&_td]:border-rule [&_td]:py-[0.55rem] [&_td]:pr-5 [&_td]:align-top [&_td:last-child]:pr-0 [&_th]:py-[0.55rem] [&_th]:pr-5 [&_th]:align-top [&_th]:text-table-heading [&_th]:font-medium [&_th]:tracking-[0.04em] [&_th]:text-ink-soft [&_th:last-child]:pr-0">
+                <thead>
+                  <tr>
+                    <th>Matériel</th>
+                    <th>Prix</th>
+                    <th>Pour vous</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Toile 40x50 cm</td>
+                    <td>
+                      <s className="text-was decoration-was decoration-1">
+                        ≈39.80 CHF
+                      </s>
+                    </td>
+                    <td>
+                      <span className="text-now">0 CHF</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Peinture</td>
+                    <td>
+                      <s className="text-was decoration-was decoration-1">
+                        ≈39.00 CHF
+                      </s>
+                    </td>
+                    <td>
+                      <span className="text-now">0 CHF</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Pinceaux</td>
+                    <td>
+                      <s className="text-was decoration-was decoration-1">
+                        ≈33.10 CHF
+                      </s>
+                    </td>
+                    <td>
+                      <span className="text-now">0 CHF</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Tablier</td>
+                    <td>
+                      <s className="text-was decoration-was decoration-1">
+                        ≈20.00 CHF
+                      </s>
+                    </td>
+                    <td>
+                      <span className="text-now">0 CHF</span>
+                    </td>
+                  </tr>
+                  <tr className="font-medium [&_td]:border-t [&_td]:border-b-0 [&_td]:border-t-rule-strong">
+                    <td>Total</td>
+                    <td>
+                      <s className="text-was decoration-was decoration-1">
+                        ≈131.90 CHF
+                      </s>
+                    </td>
+                    <td>
+                      <span className="text-now">0 CHF</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 className="mt-8 text-heading font-medium text-balance">
+              Prêt(e) à créer votre 1ère œuvre d'art ?
+            </h2>
+            <CallToAction>
+              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+            </CallToAction>
+          </SideVisualSection>
+          </div>
+
+          <SideVisualSection
+            label="Processus"
+            visual={
+              <div className="max-md:-mx-(--gutter)">
+                <Image
+                  src={framedSwans}
+                  alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
+                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
+            }
+          >
+            <h2 className="text-heading font-medium text-balance">
+              Il ne manque plus que vous, votre place vous attend !
+            </h2>
+            <ol className="mt-8 grid gap-5 lg:mt-12">
+              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+                <Image
+                  src={calendarPlus}
+                  alt=""
+                  loading="eager"
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                />
+                <span>Inscrivez-vous facilement en 15 secondes</span>
+              </li>
+              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+                <Image
+                  src={banknote}
+                  alt=""
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                />
+                <span>
+                  Prévoyez seulement{" "}
+                  <span className="text-now">40&nbsp;CHF</span> en liquide
+                </span>
+              </li>
+              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+                <Image
+                  src={sparkles}
+                  alt=""
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                />
+                <span>Venez uniquement avec votre bonne humeur</span>
+              </li>
+              <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
+                <Image
+                  src={partyPopper}
+                  alt=""
+                  className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
+                />
+                <span>Peignez et faites de superbes rencontres !</span>
+              </li>
+            </ol>
+            <CallToAction>
+              <CallToActionLink>Je veux peindre !</CallToActionLink>
+              <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+            </CallToAction>
+          </SideVisualSection>
+
+          <section
+            aria-label="Informations pratiques"
+            className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
+          >
+            <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
+              <h2 className="text-heading font-medium text-balance">
+                Des cours pour chacun
+              </h2>
+              <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+                Adultes
+              </h3>
+              <div className="mt-3 grid gap-4">
+                <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                  <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
+                    <tbody>
+                      <tr>
+                        <td className="align-top md:pr-5">
+                          8 cours de 3h, 1 fois par semaine, pendant 2 mois
+                        </td>
+                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                          380.- CHF.
+                        </td>
+                        <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                          (15.80 CHF./ heure)
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div className="bg-now px-(--gutter) py-8 text-[#1b1b1b] max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                  <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
+                    <tbody>
+                      <tr>
+                        <td className="align-top md:pr-5">
+                          <span className="text-lg/[1.4] font-bold md:text-xl/[1.3]">
+                            Plus avantageux pour vous
+                          </span>
+                          <br />
+                          16 cours de 3h, 2 fois par semaine, pendant 2 mois
+                          <br />
+                          <span className="font-bold">
+                            Vous économisez 210.- CHF.
+                          </span>
+                        </td>
+                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                          <s className="text-[0.9375rem] font-normal decoration-1 md:text-base">
+                            760.- CHF.
+                          </s>{" "}
+                          550.- CHF.
+                        </td>
+                        <td className="align-top font-bold md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                          (11.45 CHF./ heure)
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
-              <div>
-                <Testimonial author="- Alain Arlettaz, Coopération Genève, « Peintre et enseignant »">
-                  « Mon rôle se borne à donner aux élèves les moyens
-                  d'expression. Libre à eux ensuite de reproduire la réalité ou
-                  de révéler leur imaginaire. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressEnseignant}
-                    alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
+              <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+                Enfants
+              </h3>
+              <div className="mt-3 grid gap-4">
+                <div className="bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                  <table className="w-full table-fixed border-collapse text-left text-[0.9375rem]/[1.55] tabular-nums max-md:block md:text-base/[1.55] max-md:[&_tbody]:block max-md:[&_td:first-child]:col-span-2 max-md:[&_tr]:grid max-md:[&_tr]:grid-cols-[auto_minmax(0,1fr)] max-md:[&_tr]:items-baseline max-md:[&_tr]:gap-x-4 max-md:[&_tr]:gap-y-3">
+                    <tbody>
+                      <tr>
+                        <td className="align-top md:pr-5">8 cours de 2h</td>
+                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                          250.- CHF.
+                        </td>
+                        <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                          (15.60 CHF./ heure)
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
-              <div>
-                <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
-                  « Des rêves colorés, des émotions fortes, un style très
-                  personnel. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
+              <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+                Accès
+              </h3>
+              <div className="mt-3 bg-white px-(--gutter) py-8 max-md:mx-[calc(0.5rem-var(--gutter))] md:p-10">
+                <p className="text-[0.9375rem]/[2] text-ink-soft">
+                  Rue de Bourgogne 25, 1203 Genève
+                  <br />
+                  Bus{" "}
+                  <span className="bg-blue-400 px-1 text-[0.8125rem] font-medium text-white">
+                    6
+                  </span>{" "}
+                  et{" "}
+                  <span className="bg-yellow-600 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
+                    19
+                  </span>{" "}
+                  : Arrêt "Guye" ou "Les Ouches"
+                  <br />
+                  Bus{" "}
+                  <span className="bg-green-950 pr-0.5 pl-px text-[0.8125rem] font-medium text-white">
+                    10
+                  </span>{" "}
+                  : Arrêt "Guye"
+                </p>
+              </div>
+              <CallToAction>
+                <CallToActionLink>Je veux peindre !</CallToActionLink>
+                <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
+              </CallToAction>
+            </div>
+          </section>
+
+          <section
+            aria-label="Tableau d'Alain Arlettaz"
+          >
+            <div className="max-md:-mx-(--gutter)">
+              <Image
+                src={bluePortrait}
+                alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
+                sizes="(min-width: 1024px) 85vw, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+          </section>
+
+          <section className="-mx-(--gutter) bg-[#f2f2eb] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+            <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+              <div className="md:max-w-[600px] lg:max-w-[1100px]">
+                <div className="flex flex-col items-start gap-2">
+                  <h2 className="text-heading font-medium text-balance">
+                    Les coups de cœur des élèves
+                  </h2>
                   <Image
-                    src={pressArbalete}
-                    alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
+                    src={googleRating}
+                    alt="5 étoiles sur Google"
+                    className="h-[1.2em] w-auto text-4xl"
                   />
                 </div>
-              </div>
-              <div>
-                <Testimonial author="- M.-J. Fournier, Coopération Genève, « Le défi du peintre »">
-                  « Selon un programme bien structuré, il fait avancer chacun
-                  selon son rythme et le pousse à se dépasser constamment. »
-                </Testimonial>
-                <div className="mt-4 max-md:-mx-(--gutter)">
-                  <Image
-                    src={pressDefi}
-                    alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
-                    className="h-auto w-full"
-                  />
+                <div className="mt-8 grid gap-4 lg:mt-12 lg:grid-cols-2 [&>figure]:bg-white [&>figure]:px-(--gutter) [&>figure]:py-8 max-md:[&>figure]:mx-[calc(0.5rem-var(--gutter))] md:[&>figure]:p-10">
+                  <Testimonial author="- Maria M.">
+                    « Cela fait 21 ans que je suis ce cours. Le professeur enseigne
+                    tous les médiums. On apprend très vite toutes les techniques et
+                    on est très vite satisfait des résultats. »
+                  </Testimonial>
+                  <Testimonial author="- Alexandra">
+                    « Prof excellent! Plein d’humour. Grace à ces cours j’étais
+                    accepté à l’école des beaux arts en Italie ! Je conseille à
+                    tout le monde ! »
+                  </Testimonial>
+                  <Testimonial author="- Jonathan Tholoniat">
+                    « Je remercie Alain Arlettaz de me faire progresser à chaque
+                    séance, grâce à son regard d’expert, ses conseils avisés et ses
+                    suggestions pertinentes. Nos discussions autour de l’art et de
+                    certain.e.s artistes, connu.e.s ou non, sont également tres
+                    enrichissantes. Le petit plus : les cours se terminent toujours
+                    par un apéro convivial, animé par les histoires passionnantes
+                    et amusantes du maestro. »
+                  </Testimonial>
+                  <Testimonial author="- damian van der schoen">
+                    « Format de cours assez libre. On peut venir et faire ce que
+                    l'on a envie, tout en recevant des conseils du regard aiguisé
+                    du prof. Je suis venu sans experience et ai énormement
+                    progressé en l'espace de 6 mois. Très bonne ambiance entre
+                    étudiant. En général nous étions 4 ou 5 pendant le cours. On se
+                    partage des conseils et des verres de vins. Je recommande à
+                    quiconque veut faire du dessin ou de la peinture et passer un
+                    bon moment. »
+                  </Testimonial>
+                  <Testimonial author="- Mark Hopfer">
+                    « Atelier spacieux et lumineux, animé par un professeur
+                    compétent et passionné. Grâce à son excellente pédagogie et à
+                    l’ambiance conviviale, j’ai pu améliorer ma technique tout en
+                    développant ma créativité. Une expérience que je recommande
+                    sans hésitation. »
+                  </Testimonial>
+                  <Testimonial author="- Air Phanrai">
+                    « J'ai vraiment apprécié ce cours de peinture ! Le professeur a
+                    expliqué les techniques clairement.
+                    <br />
+                    Je le recommande vivement aux débutants comme aux amateurs. Le
+                    prix est raisonnable. »
+                  </Testimonial>
+                  <Testimonial author="- Bob de Kaag">
+                    « D'excellents cours libres dans un bel atelier. Un endroit
+                    idéal pour se ressourcer et déconnecter du quotidien. »
+                  </Testimonial>
+                  <Testimonial author="- Alexandre Benzi">
+                    « Cours donné par un professeur avec grande expérience
+                    <br />
+                    Grâce à son expertise j’ai pus développer ma technique mais
+                    aussi et surtout ma créativité »
+                  </Testimonial>
+                  <Testimonial author="- Birgit Santines">
+                    « Atelier grand et lumineux, professeur compétant et ambiance
+                    agréable. »
+                  </Testimonial>
+                  <Testimonial author="- Brigitte Leuzinger">
+                    « Très bon professeur, toujours encourageant, ambiance
+                    sympathique. »
+                  </Testimonial>
+                  <Testimonial author="- Jayprakash Gandhi">
+                    « Excellent pédagogie dans une ambiance
+                    <br />
+                    De bonnes et de bonnes humeur. »
+                  </Testimonial>
+                  <Testimonial author="- Carlos Peris">
+                    « Excellente expérience, a recommander ! »
+                  </Testimonial>
+                  <Testimonial author="- Corine Péquignot">
+                    « Excellent professeur ! »
+                  </Testimonial>
+                  <Testimonial author="- Artin Aslan">
+                    « Excellente ambiance. »
+                  </Testimonial>
+                  <Testimonial author="- Cyril S.">
+                    « Bon cours où chacun peut faire sa propre évolution. Le
+                    professeur donne du soutien précis et individualisé. L'atelier
+                    lumineux est très agréable. »
+                  </Testimonial>
+                  <Testimonial author="- Corine P.">
+                    « Très sympa le prof. Explique très bien. Bonne ambiance. Je
+                    recommande vivement. »
+                  </Testimonial>
+                  <Testimonial author="- Adrien F.">
+                    « Ce cours m'a permis de progresser rapidement en dessin mais
+                    aussi d'apprendre différentes techniques de peinture dans une
+                    ambiances super sympathique »
+                  </Testimonial>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
-    </div>
+          </section>
 
-    <ActionBadge
-      lines={[
-        { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
-        { text: "40 CHF", color: "#34c759" },
-        { text: "-32 %", color: "#34c759" },
-      ]}
-      icon={paintbrushTile}
-      silveredIcon
-      shinyLines
-      upright
-      background="#f2f2eb"
-      sectionId="booking"
-    />
-  </main>
+          <section id="booking">
+            <h2 className="text-heading font-medium text-balance">
+              Calendrier de réservation
+            </h2>
+            <ol className="mt-4 grid gap-2">
+              <li>1. Choisissez un jour, puis un horaire.</li>
+              <li>2. Remplissez vos coordonnées.</li>
+              <li>3. Cliquez sur « Confirmer ».</li>
+            </ol>
+            <div className="mt-6 max-md:-mx-(--gutter)">
+              <CalCalendar />
+            </div>
+          </section>
+
+          <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <div className="md:max-w-[600px] lg:max-w-[1100px]">
+              <h2 className="text-heading font-medium text-balance">
+                Dans la presse
+              </h2>
+              <div className="mt-8 grid gap-12 lg:mt-12 lg:grid-cols-2 lg:items-start lg:gap-16">
+                <div>
+                  <Testimonial author="- Le Nouvelliste, « Femmes de mes rêves »">
+                    « Arlettaz propose dans ses œuvres un monde onirique fait de
+                    symboles et de couleurs. »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressFemmes}
+                      alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <Testimonial author="- Mireille Schnorf, La Presse, « Le délire des songes »">
+                    « Le trait a du métier, l'académie n'a pas de secrets pour
+                    Alain Arlettaz »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressSonges}
+                      alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <Testimonial author="- Coopération, « Soirée porte ouverte »">
+                    « L'animation de groupe et la pédagogie active de M. Arlettaz
+                    poussent chacun à donner le meilleur de lui-même »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressPorteOuverte}
+                      alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div className="max-md:-mx-(--gutter)">
+                  <Image
+                    src={pressDrawing}
+                    alt="La liberté de la presse, dessin d'Alain Arlettaz"
+                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    className="h-auto w-full"
+                  />
+                </div>
+                <div>
+                  <Testimonial author="- Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny »">
+                    « Très travailleur, il croit au précepte : “Cent fois sur le
+                    métier, remettez votre ouvrage”. »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressSurrealiste}
+                      alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <Testimonial author="- Alain Arlettaz, Coopération Genève, « Peintre et enseignant »">
+                    « Mon rôle se borne à donner aux élèves les moyens
+                    d'expression. Libre à eux ensuite de reproduire la réalité ou
+                    de révéler leur imaginaire. »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressEnseignant}
+                      alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <Testimonial author="- Tribune de Genève, « Alain Arlettaz expose à L'Arbalète »">
+                    « Des rêves colorés, des émotions fortes, un style très
+                    personnel. »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressArbalete}
+                      alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <Testimonial author="- M.-J. Fournier, Coopération Genève, « Le défi du peintre »">
+                    « Selon un programme bien structuré, il fait avancer chacun
+                    selon son rythme et le pousse à se dépasser constamment. »
+                  </Testimonial>
+                  <div className="mt-4 max-md:-mx-(--gutter)">
+                    <Image
+                      src={pressDefi}
+                      alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"
+                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      className="h-auto w-full"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <ActionBadge
+        lines={[
+          { text: [{ text: "59 CHF", struck: true }], color: "#ff3b30" },
+          { text: "40 CHF", color: "#34c759" },
+          { text: "-32 %", color: "#34c759" },
+        ]}
+        icon={paintbrushTile}
+        silveredIcon
+        shinyLines
+        upright
+        background="#f2f2eb"
+        sectionId="booking"
+      />
+    </main>
+    <Footer />
+  </>
 );
 
 export default Page;
