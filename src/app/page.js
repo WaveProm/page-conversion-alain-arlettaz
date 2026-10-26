@@ -15,6 +15,7 @@ import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
+import pinkClouds from "@/assets/images/pink-clouds.png";
 import paintingMaterial from "@/assets/images/painting-material.png";
 import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
 import pressArbalete from "@/assets/press/arbalete.jpg";
@@ -134,8 +135,16 @@ const Page = () => (
         </div>
 
         <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
-          <section className="-mx-(--gutter) grid min-h-svh place-items-center bg-[#004165] px-(--gutter) py-[min(6rem,8svh)] text-white md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-            <div>
+          <section className="relative -mx-(--gutter) grid min-h-svh place-items-center overflow-hidden px-(--gutter) py-[min(6rem,8svh)] md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
+            <Image
+              src={pinkClouds}
+              alt=""
+              fill
+              placeholder="blur"
+              sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+              className="object-cover"
+            />
+            <div className="relative">
               <h2 className="text-heading font-medium text-balance">
                 Vous cherchez…
               </h2>
@@ -144,7 +153,7 @@ const Page = () => (
                   <Image
                     src={paintbrush}
                     alt=""
-                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                   />
                   <span>Un cours qui ne demande aucun prérequis artistique ?</span>
                 </li>
@@ -152,7 +161,7 @@ const Page = () => (
                   <Image
                     src={figures}
                     alt=""
-                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                   />
                   <span>Une ambiance chaleureuse en petit comité ?</span>
                 </li>
@@ -160,7 +169,7 @@ const Page = () => (
                   <Image
                     src={graduationCap}
                     alt=""
-                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto invert"
+                    className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                   />
                   <span>Un professeur passionné et pédagogue ?</span>
                 </li>
