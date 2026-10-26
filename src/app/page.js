@@ -13,7 +13,6 @@ import paintbrush from "@/assets/icons/paintbrush.pointed.fill.svg";
 import partyPopper from "@/assets/icons/party.popper.fill.svg";
 import sparkles from "@/assets/icons/sparkles.svg";
 import framedSwans from "@/assets/images/9-2.jpg";
-import friendsLaughing from "@/assets/images/friends-laughing-at-the-studio.png";
 import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
 import googleRating from "@/assets/images/google-widget.png";
 import drapedFigures from "@/assets/images/painting-3.jpg";
@@ -48,8 +47,8 @@ const Page = () => (
       >
         <div className="absolute inset-0">
           <Image
-            src={friendsLaughing}
-            alt="Deux amies rient ensemble à l'atelier, un pinceau à la main, la ville illuminée derrière la fenêtre"
+            src={bluePortrait}
+            alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
             fill
             priority
             sizes="100vw"
