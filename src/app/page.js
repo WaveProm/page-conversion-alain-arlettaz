@@ -8,7 +8,6 @@ import banknote from "@/assets/icons/banknote.fill.svg";
 import calendarPlus from "@/assets/icons/calendar.badge.plus.svg";
 import figures from "@/assets/icons/figure.2.svg";
 import graduationCap from "@/assets/icons/graduationcap.fill.svg";
-import paintbrushTile from "@/assets/icons/paintbrush-tile.svg";
 import paintbrush from "@/assets/icons/paintbrush.pointed.fill.svg";
 import partyPopper from "@/assets/icons/party.popper.fill.svg";
 import sparkles from "@/assets/icons/sparkles.svg";
@@ -27,6 +26,7 @@ import pressPorteOuverte from "@/assets/press/porte_ouverte.jpg";
 import pressSonges from "@/assets/press/songes.jpg";
 import pressSurrealiste from "@/assets/press/surrealiste.jpg";
 import tribuneDeGeneve from "@/assets/press/tribune-de-geneve.svg";
+import { badgeFinish } from "@/components/badgeFinish";
 import CalCalendar from "@/components/cal";
 import BrushCount from "@/components/brushCount/brushCount";
 import {
@@ -101,7 +101,7 @@ const Page = () => (
               className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
             />
             <CallToAction>
-              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+              <CallToActionLink hero>Je veux mon cours d'essai</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
@@ -805,11 +805,9 @@ const Page = () => (
           { text: "40 CHF", color: "#34c759" },
           { text: "-32 %", color: "#34c759" },
         ]}
-        icon={paintbrushTile}
-        silveredIcon
+        {...badgeFinish}
         shinyLines
         upright
-        background="#f5f5f7"
         sectionId="reservation"
       />
     </main>
