@@ -16,6 +16,11 @@
   --foil-deep: var(--foil-background);
   --foil-light-x: calc(50% + var(--foil-aim-x) * 36%);
   --foil-light-y: calc(50% + var(--foil-aim-y) * 36%);
+  --foil-light-core: rgb(255 255 255 / 0.62);
+  --foil-light-rim: rgb(255 255 255 / 0.16);
+  --foil-sheen-start: rgb(255 184 226 / 0.55);
+  --foil-sheen-middle: rgb(255 246 196 / 0.5);
+  --foil-sheen-end: rgb(168 240 228 / 0.55);
 
   position: absolute;
   inset: 0;
@@ -33,6 +38,15 @@
     --foil-pale: oklch(from var(--foil-background) calc(l + 0.118) calc(c * 0.34) h);
     --foil-deep: oklch(from var(--foil-background) calc(l - 0.106) calc(c * 1.57) h);
   }
+}
+
+.tinted {
+  --foil-tint: oklch(from var(--foil-background) calc(l + (1 - l) * 0.8) c h);
+  --foil-light-core: oklch(from var(--foil-tint) l c h / 0.62);
+  --foil-light-rim: oklch(from var(--foil-tint) l c h / 0.16);
+  --foil-sheen-start: oklch(from var(--foil-tint) l c h / 0.55);
+  --foil-sheen-middle: oklch(from var(--foil-tint) l c h / 0.5);
+  --foil-sheen-end: oklch(from var(--foil-tint) l c h / 0.55);
 }
 
 .foil {
@@ -112,9 +126,9 @@
   background: linear-gradient(
       115deg,
       transparent 32%,
-      rgb(255 184 226 / 0.55) 43%,
-      rgb(255 246 196 / 0.5) 50%,
-      rgb(168 240 228 / 0.55) 57%,
+      var(--foil-sheen-start) 43%,
+      var(--foil-sheen-middle) 50%,
+      var(--foil-sheen-end) 57%,
       transparent 68%
     )
     calc(50% + var(--foil-aim-x) * 55%) calc(50% + var(--foil-aim-y) * 55%) / 260% 260%
@@ -128,8 +142,8 @@
   container-type: size;
   background: radial-gradient(
     circle at var(--foil-light-x) var(--foil-light-y),
-    rgb(255 255 255 / 0.62),
-    rgb(255 255 255 / 0.16) 30%,
+    var(--foil-light-core),
+    var(--foil-light-rim) 30%,
     transparent 58%
   );
 }

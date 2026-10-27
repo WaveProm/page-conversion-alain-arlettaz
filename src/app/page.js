@@ -42,10 +42,10 @@ import Testimonial from "@/components/testimonial";
 
 const Page = () => (
   <>
-    <main className="overflow-x-clip bg-white font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink">
+    <main className="overflow-x-clip bg-(--surface) font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-lg/[1.7] text-ink [--surface:#fff]">
       <section
         aria-label="Hero"
-        className="relative overflow-hidden bg-black text-white"
+        className="relative overflow-hidden bg-black text-white [--surface:#201d16]"
       >
         <div className="absolute inset-0">
           <Image
@@ -434,7 +434,7 @@ const Page = () => (
           <section
             id="cours"
             aria-label="Informations pratiques"
-            className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
+            className="-mx-(--gutter) bg-(--surface) px-(--gutter) py-10 [--surface:#f5f5f7] lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
             <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
               <h2 className="text-heading font-medium text-balance">

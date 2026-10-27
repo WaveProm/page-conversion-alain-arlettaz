@@ -4,7 +4,7 @@ import { badgeFinish } from "@/components/badgeFinish";
 import { FoilSurface } from "@/foil-surface";
 import styles from "./callToAction.module.css";
 
-const blueFinish = { ...badgeFinish, background: "#004165" };
+const blueFinish = { ...badgeFinish, background: "#004165", tintedLight: true };
 
 export const CallToAction = ({ children }) => (
   <div className="mt-4 flex w-fit flex-col items-start max-md:w-full">
@@ -20,8 +20,9 @@ export const CallToActionLink = ({ hero, children }) => (
     <span
       className={`${styles.face} relative flex min-h-[3.9em] flex-1 items-stretch overflow-hidden ${hero ? "text-[#004165]" : `text-white ${styles.halo}`}`}
     >
-      <FoilSurface {...(hero ? badgeFinish : blueFinish)} />
-      <span aria-hidden="true" className={styles.body} />
+      <FoilSurface {...(hero ? badgeFinish : blueFinish)}>
+        <span className={styles.body} />
+      </FoilSurface>
       <span className="relative flex flex-1 items-center justify-center py-[1.2em] pr-[1.6em] pl-[2.2em] text-center text-balance max-md:px-[1em]">
         {children}
       </span>
