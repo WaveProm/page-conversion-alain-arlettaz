@@ -41,7 +41,16 @@
 }
 
 .tinted {
+  --foil-pale: oklch(from var(--foil-background) calc(l + 0.118) c h);
   --foil-tint: oklch(from var(--foil-background) calc(l + (1 - l) * 0.8) c h);
+  --foil-silver-1: oklch(from var(--foil-background) 0.47 c h);
+  --foil-silver-2: oklch(from var(--foil-background) 0.63 c h);
+  --foil-silver-3: oklch(from var(--foil-background) 0.92 c h);
+  --foil-silver-4: oklch(from var(--foil-background) 0.56 c h);
+  --foil-silver-5: oklch(from var(--foil-background) 0.77 c h);
+  --foil-silver-6: oklch(from var(--foil-background) 0.96 c h);
+  --foil-silver-7: oklch(from var(--foil-background) 0.52 c h);
+  --foil-silver-8: oklch(from var(--foil-background) 0.7 c h);
   --foil-light-core: oklch(from var(--foil-tint) l c h / 0.62);
   --foil-light-rim: oklch(from var(--foil-tint) l c h / 0.16);
   --foil-sheen-start: oklch(from var(--foil-tint) l c h / 0.55);
@@ -104,15 +113,15 @@
 
   background: linear-gradient(
       100deg,
-      #5c5c5c calc(-40.883% + var(--foil-silver-shift)),
-      #8a8a8a calc(-11.607% + var(--foil-silver-shift)),
-      #e6e6e6 calc(6.691% + var(--foil-silver-shift)),
-      #777777 calc(32.307% + var(--foil-silver-shift)),
-      #b3b3b3 calc(61.584% + var(--foil-silver-shift)),
-      #f4f4f4 calc(72.562% + var(--foil-silver-shift)),
-      #696969 calc(98.179% + var(--foil-silver-shift)),
-      #9e9e9e calc(123.795% + var(--foil-silver-shift)),
-      #5c5c5c calc(142.093% + var(--foil-silver-shift))
+      var(--foil-silver-1, #5c5c5c) calc(-40.883% + var(--foil-silver-shift)),
+      var(--foil-silver-2, #8a8a8a) calc(-11.607% + var(--foil-silver-shift)),
+      var(--foil-silver-3, #e6e6e6) calc(6.691% + var(--foil-silver-shift)),
+      var(--foil-silver-4, #777777) calc(32.307% + var(--foil-silver-shift)),
+      var(--foil-silver-5, #b3b3b3) calc(61.584% + var(--foil-silver-shift)),
+      var(--foil-silver-6, #f4f4f4) calc(72.562% + var(--foil-silver-shift)),
+      var(--foil-silver-7, #696969) calc(98.179% + var(--foil-silver-shift)),
+      var(--foil-silver-8, #9e9e9e) calc(123.795% + var(--foil-silver-shift)),
+      var(--foil-silver-1, #5c5c5c) calc(142.093% + var(--foil-silver-shift))
     )
     0 0 / var(--foil-tile) var(--foil-tile) repeat;
   -webkit-mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
