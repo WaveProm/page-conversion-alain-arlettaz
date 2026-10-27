@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import styles from "./action-badge.module.css";
 import { startBadgeMotion } from "./start-badge-motion";
 
-export const BadgeMotion = ({ style, children }: { style: CSSProperties; children: ReactNode }) => {
+export const BadgeMotion = ({ children }: { children: ReactNode }) => {
   const badgeRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -14,7 +14,7 @@ export const BadgeMotion = ({ style, children }: { style: CSSProperties; childre
   }, []);
 
   return (
-    <aside ref={badgeRef} className={styles.badge} style={style}>
+    <aside ref={badgeRef} className={styles.badge}>
       {children}
     </aside>
   );

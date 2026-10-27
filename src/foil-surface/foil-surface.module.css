@@ -1,0 +1,135 @@
+@property --foil-aim-x {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: -0.35;
+}
+
+@property --foil-aim-y {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: -0.45;
+}
+
+.surface {
+  --foil-pale: var(--foil-background);
+  --foil-mid: var(--foil-background);
+  --foil-deep: var(--foil-background);
+  --foil-light-x: calc(50% + var(--foil-aim-x) * 36%);
+  --foil-light-y: calc(50% + var(--foil-aim-y) * 36%);
+
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  background: radial-gradient(
+    circle at var(--foil-light-x) var(--foil-light-y),
+    var(--foil-pale),
+    var(--foil-mid) 48%,
+    var(--foil-deep) 100%
+  );
+}
+
+@supports (color: oklch(from red calc(l + 0.118) calc(c * 0.34) h)) {
+  .surface {
+    --foil-pale: oklch(from var(--foil-background) calc(l + 0.118) calc(c * 0.34) h);
+    --foil-deep: oklch(from var(--foil-background) calc(l - 0.106) calc(c * 1.57) h);
+  }
+}
+
+.foil {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image: radial-gradient(
+    circle at var(--foil-light-x) var(--foil-light-y),
+    #000,
+    rgb(0 0 0 / 0.5) 45%,
+    rgb(0 0 0 / 0.28) 100%
+  );
+  mask-image: radial-gradient(
+    circle at var(--foil-light-x) var(--foil-light-y),
+    #000,
+    rgb(0 0 0 / 0.5) 45%,
+    rgb(0 0 0 / 0.28) 100%
+  );
+}
+
+.motif {
+  position: absolute;
+  inset: min(-30%, calc(50% - 80cqi + 1px)) min(-30%, calc(50% - 80cqb + 1px));
+  background: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  opacity: 0.7;
+  transform: rotate(-12deg)
+    translate(
+      calc(var(--foil-aim-x) * var(--foil-tile) * -0.3),
+      calc(var(--foil-aim-y) * var(--foil-tile) * -0.3)
+    );
+}
+
+.gilded {
+  --foil-gold-shift: calc(var(--foil-aim-x) * -53.652%);
+
+  background: linear-gradient(
+      100deg,
+      #6f5117 calc(-40.883% + var(--foil-gold-shift)),
+      #a07a2c calc(-11.607% + var(--foil-gold-shift)),
+      #e3c47a calc(6.691% + var(--foil-gold-shift)),
+      #8c6824 calc(32.307% + var(--foil-gold-shift)),
+      #c29a48 calc(61.584% + var(--foil-gold-shift)),
+      #f0d78f calc(72.562% + var(--foil-gold-shift)),
+      #7d5c1e calc(98.179% + var(--foil-gold-shift)),
+      #b08a3a calc(123.795% + var(--foil-gold-shift)),
+      #6f5117 calc(142.093% + var(--foil-gold-shift))
+    )
+    0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  -webkit-mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  opacity: 1;
+}
+
+.silvered {
+  --foil-silver-shift: calc(var(--foil-aim-x) * -53.652%);
+
+  background: linear-gradient(
+      100deg,
+      #5c5c5c calc(-40.883% + var(--foil-silver-shift)),
+      #8a8a8a calc(-11.607% + var(--foil-silver-shift)),
+      #e6e6e6 calc(6.691% + var(--foil-silver-shift)),
+      #777777 calc(32.307% + var(--foil-silver-shift)),
+      #b3b3b3 calc(61.584% + var(--foil-silver-shift)),
+      #f4f4f4 calc(72.562% + var(--foil-silver-shift)),
+      #696969 calc(98.179% + var(--foil-silver-shift)),
+      #9e9e9e calc(123.795% + var(--foil-silver-shift)),
+      #5c5c5c calc(142.093% + var(--foil-silver-shift))
+    )
+    0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  -webkit-mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
+  opacity: 1;
+}
+
+.sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+      115deg,
+      transparent 32%,
+      rgb(255 184 226 / 0.55) 43%,
+      rgb(255 246 196 / 0.5) 50%,
+      rgb(168 240 228 / 0.55) 57%,
+      transparent 68%
+    )
+    calc(50% + var(--foil-aim-x) * 55%) calc(50% + var(--foil-aim-y) * 55%) / 260% 260%
+    no-repeat;
+  mix-blend-mode: soft-light;
+}
+
+.light {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  background: radial-gradient(
+    circle at var(--foil-light-x) var(--foil-light-y),
+    rgb(255 255 255 / 0.62),
+    rgb(255 255 255 / 0.16) 30%,
+    transparent 58%
+  );
+}

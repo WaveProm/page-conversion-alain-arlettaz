@@ -19,8 +19,8 @@ export const createPose = (badge: HTMLElement): Pose => {
   let lastTime = 0;
 
   const paint = () => {
-    badge.style.setProperty("--action-badge-aim-x", current.x.toFixed(4));
-    badge.style.setProperty("--action-badge-aim-y", current.y.toFixed(4));
+    badge.style.setProperty("--foil-aim-x", current.x.toFixed(4));
+    badge.style.setProperty("--foil-aim-y", current.y.toFixed(4));
   };
 
   const step = (time: number) => {
