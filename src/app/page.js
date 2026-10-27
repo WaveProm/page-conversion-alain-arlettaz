@@ -101,7 +101,7 @@ const Page = () => (
               className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
             />
             <CallToAction>
-              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
@@ -210,7 +210,7 @@ const Page = () => (
                 atmosphère d’échange et de bonne humeur.
               </p>
               <CallToAction>
-                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
             </div>
@@ -279,7 +279,7 @@ const Page = () => (
               simplement découvrir.
             </p>
             <CallToAction>
-              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
@@ -426,7 +426,7 @@ const Page = () => (
               </li>
             </ol>
             <CallToAction>
-              <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
@@ -492,7 +492,7 @@ const Page = () => (
                 </div>
               </div>
               <CallToAction>
-                <CallToActionLink>Je veux essayer la peinture</CallToActionLink>
+                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
               <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
