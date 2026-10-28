@@ -14,7 +14,7 @@ export const CallToActionLink = ({ hero, children }) => (
     className={`${styles.button} inline-flex text-lg/[1.3] max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current`}
   >
     <span
-      className={`${styles.face} ${hero ? styles.hero : styles.blue} relative flex min-h-[3.9em] flex-1 items-center justify-center overflow-hidden px-[2.2em] py-[1.2em] text-center text-balance max-md:px-[1em]`}
+      className={`${styles.face} ${hero ? styles.hero : styles.blue} relative flex min-h-[3.4em] flex-1 items-center justify-center overflow-hidden px-[1.9em] py-[1em] text-center text-balance max-md:px-[1em]`}
     >
       <span className={styles.body} />
       <span className="relative">{children}</span>
