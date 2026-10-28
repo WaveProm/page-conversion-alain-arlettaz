@@ -16,11 +16,6 @@
   --foil-deep: var(--foil-background);
   --foil-light-x: calc(50% + var(--foil-aim-x) * 36%);
   --foil-light-y: calc(50% + var(--foil-aim-y) * 36%);
-  --foil-light-core: rgb(255 255 255 / 0.62);
-  --foil-light-rim: rgb(255 255 255 / 0.16);
-  --foil-sheen-start: rgb(255 184 226 / 0.55);
-  --foil-sheen-middle: rgb(255 246 196 / 0.5);
-  --foil-sheen-end: rgb(168 240 228 / 0.55);
 
   position: absolute;
   inset: 0;
@@ -38,24 +33,6 @@
     --foil-pale: oklch(from var(--foil-background) calc(l + 0.118) calc(c * 0.34) h);
     --foil-deep: oklch(from var(--foil-background) calc(l - 0.106) calc(c * 1.57) h);
   }
-}
-
-.tinted {
-  --foil-pale: oklch(from var(--foil-background) calc(l + 0.118) c h);
-  --foil-tint: oklch(from var(--foil-background) calc(l + (1 - l) * 0.8) c h);
-  --foil-silver-1: oklch(from var(--foil-background) 0.47 c h);
-  --foil-silver-2: oklch(from var(--foil-background) 0.63 c h);
-  --foil-silver-3: oklch(from var(--foil-background) 0.92 c h);
-  --foil-silver-4: oklch(from var(--foil-background) 0.56 c h);
-  --foil-silver-5: oklch(from var(--foil-background) 0.77 c h);
-  --foil-silver-6: oklch(from var(--foil-background) 0.96 c h);
-  --foil-silver-7: oklch(from var(--foil-background) 0.52 c h);
-  --foil-silver-8: oklch(from var(--foil-background) 0.7 c h);
-  --foil-light-core: oklch(from var(--foil-tint) l c h / 0.62);
-  --foil-light-rim: oklch(from var(--foil-tint) l c h / 0.16);
-  --foil-sheen-start: oklch(from var(--foil-tint) l c h / 0.55);
-  --foil-sheen-middle: oklch(from var(--foil-tint) l c h / 0.5);
-  --foil-sheen-end: oklch(from var(--foil-tint) l c h / 0.55);
 }
 
 .foil {
@@ -113,15 +90,15 @@
 
   background: linear-gradient(
       100deg,
-      var(--foil-silver-1, #5c5c5c) calc(-40.883% + var(--foil-silver-shift)),
-      var(--foil-silver-2, #8a8a8a) calc(-11.607% + var(--foil-silver-shift)),
-      var(--foil-silver-3, #e6e6e6) calc(6.691% + var(--foil-silver-shift)),
-      var(--foil-silver-4, #777777) calc(32.307% + var(--foil-silver-shift)),
-      var(--foil-silver-5, #b3b3b3) calc(61.584% + var(--foil-silver-shift)),
-      var(--foil-silver-6, #f4f4f4) calc(72.562% + var(--foil-silver-shift)),
-      var(--foil-silver-7, #696969) calc(98.179% + var(--foil-silver-shift)),
-      var(--foil-silver-8, #9e9e9e) calc(123.795% + var(--foil-silver-shift)),
-      var(--foil-silver-1, #5c5c5c) calc(142.093% + var(--foil-silver-shift))
+      #5c5c5c calc(-40.883% + var(--foil-silver-shift)),
+      #8a8a8a calc(-11.607% + var(--foil-silver-shift)),
+      #e6e6e6 calc(6.691% + var(--foil-silver-shift)),
+      #777777 calc(32.307% + var(--foil-silver-shift)),
+      #b3b3b3 calc(61.584% + var(--foil-silver-shift)),
+      #f4f4f4 calc(72.562% + var(--foil-silver-shift)),
+      #696969 calc(98.179% + var(--foil-silver-shift)),
+      #9e9e9e calc(123.795% + var(--foil-silver-shift)),
+      #5c5c5c calc(142.093% + var(--foil-silver-shift))
     )
     0 0 / var(--foil-tile) var(--foil-tile) repeat;
   -webkit-mask: var(--foil-motif) 0 0 / var(--foil-tile) var(--foil-tile) repeat;
@@ -135,9 +112,9 @@
   background: linear-gradient(
       115deg,
       transparent 32%,
-      var(--foil-sheen-start) 43%,
-      var(--foil-sheen-middle) 50%,
-      var(--foil-sheen-end) 57%,
+      rgb(255 184 226 / 0.55) 43%,
+      rgb(255 246 196 / 0.5) 50%,
+      rgb(168 240 228 / 0.55) 57%,
       transparent 68%
     )
     calc(50% + var(--foil-aim-x) * 55%) calc(50% + var(--foil-aim-y) * 55%) / 260% 260%
@@ -151,8 +128,8 @@
   container-type: size;
   background: radial-gradient(
     circle at var(--foil-light-x) var(--foil-light-y),
-    var(--foil-light-core),
-    var(--foil-light-rim) 30%,
+    rgb(255 255 255 / 0.62),
+    rgb(255 255 255 / 0.16) 30%,
     transparent 58%
   );
 }
