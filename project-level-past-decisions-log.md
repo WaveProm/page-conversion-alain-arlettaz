@@ -130,5 +130,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-29 | Three acrylics were offered for « Acrylique »: Hockney, Wonner, Thiebaud | Gray chose Wayne Thiebaud's « Winding River », 2002, acrylic on canvas per Phillips, shown unframed until its framed version arrives | inbox 006 |
 | 2026-10-29 | The Thiebaud's framed version arrived, in a slim brushed brass frame | It replaces the unframed file as public/acrylique-encadree.jpg, treated like the three other framed cards | inbox 007 |
 | 2026-10-29 | The medium names already inherited the page's body size, 18 px at 1.7, and Gray still saw no hierarchy over the course prices | They take the text size of their own section, the course lines' `text-[0.9375rem]/[1.55] md:text-base/[1.55]` | inbox 008 |
+| 2026-10-29 | Visitors may click the paintings, and « / » must stay free of client code | Each painting is a plain link to `#adultes`, the « Adultes » heading, which the page's smooth scroll brings to the top; no scroll margin, since only the badge is fixed and it sits at the bottom | inbox 010 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->

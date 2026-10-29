@@ -442,7 +442,7 @@ const Page = () => (
                 Des cours pour chacun
               </h2>
               <div className="mt-6 mb-2 grid grid-cols-2 gap-x-(--gutter) gap-y-12 xl:grid-cols-4">
-                <FramedArtwork name="Peinture à l'huile">
+                <FramedArtwork name="Peinture à l'huile" href="#adultes">
                   <Image
                     src="/huile-encadree.jpg"
                     alt="Peinture à l'huile"
@@ -452,7 +452,7 @@ const Page = () => (
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
-                <FramedArtwork name="Acrylique">
+                <FramedArtwork name="Acrylique" href="#adultes">
                   <Image
                     src="/acrylique-encadree.jpg"
                     alt="Acrylique"
@@ -462,7 +462,7 @@ const Page = () => (
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
-                <FramedArtwork name="Aquarelle">
+                <FramedArtwork name="Aquarelle" href="#adultes">
                   <Image
                     src="/aquarelle-encadree.jpg"
                     alt="Aquarelle"
@@ -472,7 +472,7 @@ const Page = () => (
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
-                <FramedArtwork name="Dessin">
+                <FramedArtwork name="Dessin" href="#adultes">
                   <Image
                     src="/dessin-encadre.jpg"
                     alt="Dessin"
@@ -483,7 +483,10 @@ const Page = () => (
                   />
                 </FramedArtwork>
               </div>
-              <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
+              <h3
+                id="adultes"
+                className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft"
+              >
                 Adultes
               </h3>
               <div className="mt-3 grid gap-4">
