@@ -454,10 +454,10 @@ const Page = () => (
                 </FramedArtwork>
                 <FramedArtwork name="Acrylique">
                   <Image
-                    src="/acrylique.jpg"
+                    src="/acrylique-encadree.jpg"
                     alt="Acrylique"
-                    width={1500}
-                    height={1793}
+                    width={1628}
+                    height={1921}
                     sizes="(min-width: 1280px) 20vw, 50vw"
                     className="h-auto w-full"
                   />

@@ -128,5 +128,6 @@ Problem and decision are one line each. An error code, a trace id or a ticket nu
 | 2026-10-29 | The acrylic shown is Herman Gvardjančič's « Krajina », under CC BY-SA 3.0, which requires its credit | « Acrylique » shows its framed photograph like the three others, the CSS frame leaves, and its caption carries the credit in the page's small text, the licence and the source linked in a new tab | inbox 004 |
 | 2026-10-29 | Gray wants a simple, pretty acrylic, a still life or a landscape by a good painter, not « Krajina » nor pop art, and the rights do not matter | « Acrylique » shows Hockney's « Nichols Canyon », 1980, acrylic on canvas per Phillips, unframed and without credit until Gray approves it on :3000; a Wonner still life and a Thiebaud landscape wait in the mediums folder | inbox 005 |
 | 2026-10-29 | Three acrylics were offered for « Acrylique »: Hockney, Wonner, Thiebaud | Gray chose Wayne Thiebaud's « Winding River », 2002, acrylic on canvas per Phillips, shown unframed until its framed version arrives | inbox 006 |
+| 2026-10-29 | The Thiebaud's framed version arrived, in a slim brushed brass frame | It replaces the unframed file as public/acrylique-encadree.jpg, treated like the three other framed cards | inbox 007 |
 
 <!-- | 2026-08-30 | Build fails on the host, passes locally | Node pinned to 22 in .nvmrc and engines | ERR_REQUIRE_ESM | -->
