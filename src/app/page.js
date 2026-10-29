@@ -442,15 +442,40 @@ const Page = () => (
                 Des cours pour chacun
               </h2>
               <div className="mt-6 mb-2 grid grid-cols-2 gap-x-(--gutter) gap-y-12 xl:grid-cols-4">
-                <FramedArtwork format="aspect-[4/5]">
-                  Peinture à l'huile
+                <FramedArtwork name="Peinture à l'huile">
+                  <Image
+                    src="/huile-encadree.jpg"
+                    alt="Peinture à l'huile"
+                    width={2929}
+                    height={3240}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
                 </FramedArtwork>
-                <FramedArtwork format="aspect-square">Acrylique</FramedArtwork>
-                <FramedArtwork format="aspect-[4/3]" matted>
-                  Aquarelle
+                <FramedArtwork name="Acrylique">
+                  <div className="bg-ink p-[7%] shadow-[inset_0_1px_0_oklch(from_var(--color-ink)_calc(l_+_(1_-_l)_*_0.25)_c_h),inset_0_-1px_0_oklch(from_var(--color-ink)_calc(l_*_0.6)_c_h)]">
+                    <div className="aspect-square bg-rule shadow-[inset_0_2px_4px_oklch(from_var(--color-rule)_calc(l_*_0.75)_c_h)]" />
+                  </div>
                 </FramedArtwork>
-                <FramedArtwork format="aspect-[3/4]" matted>
-                  Dessin
+                <FramedArtwork name="Aquarelle">
+                  <Image
+                    src="/aquarelle-encadree.jpg"
+                    alt="Aquarelle"
+                    width={3724}
+                    height={2842}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </FramedArtwork>
+                <FramedArtwork name="Dessin">
+                  <Image
+                    src="/dessin-encadre.jpg"
+                    alt="Dessin"
+                    width={1744}
+                    height={2336}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
                 </FramedArtwork>
               </div>
               <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
