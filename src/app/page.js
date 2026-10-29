@@ -106,7 +106,7 @@ const Page = () => (
             </CallToAction>
           </div>
           <div className="px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-            <figure className="max-w-[38rem] border border-white/60 px-5 py-[calc(16*var(--hero-px))] text-[max(0.8125rem,calc(16*var(--hero-px)))]/[1.45] md:px-6 md:py-[calc(20*var(--hero-px))]">
+            <figure className="max-w-[38rem] border border-white/60 bg-black/20 px-5 py-[calc(16*var(--hero-px))] text-[15px]/[1.45] backdrop-blur-md md:px-6 md:py-[calc(20*var(--hero-px))]">
               <blockquote>
                 <p>
                   «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
