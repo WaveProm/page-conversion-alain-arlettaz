@@ -37,6 +37,7 @@ import {
 import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
 import Footer from "@/components/footer";
+import FramedArtwork from "@/components/framedArtwork";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
 
@@ -430,6 +431,22 @@ const Page = () => (
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
+
+          <section
+            id="mediums"
+            className="grid scroll-mt-10 grid-cols-2 gap-x-(--gutter) gap-y-12 md:pr-[35px] lg:pr-[min(6%,86px)] xl:grid-cols-4"
+          >
+            <FramedArtwork format="aspect-[4/5]">
+              Peinture à l'huile
+            </FramedArtwork>
+            <FramedArtwork format="aspect-square">Acrylique</FramedArtwork>
+            <FramedArtwork format="aspect-[4/3]" matted>
+              Aquarelle
+            </FramedArtwork>
+            <FramedArtwork format="aspect-[3/4]" matted>
+              Dessin
+            </FramedArtwork>
+          </section>
 
           <section
             id="cours"
