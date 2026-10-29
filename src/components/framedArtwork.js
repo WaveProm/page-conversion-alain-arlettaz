@@ -3,7 +3,7 @@ const FramedArtwork = ({ children, name }) => (
     <div className="self-end shadow-[0_14px_24px_-10px_oklch(from_var(--surface)_calc(l_*_0.86)_c_h)]">
       {children}
     </div>
-    <figcaption className="text-table-heading font-medium text-balance">
+    <figcaption className="text-balance">
       {name}
     </figcaption>
   </figure>
