@@ -452,10 +452,40 @@ const Page = () => (
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
-                <FramedArtwork name="Acrylique">
-                  <div className="bg-ink p-[7%] shadow-[inset_0_1px_0_oklch(from_var(--color-ink)_calc(l_+_(1_-_l)_*_0.25)_c_h),inset_0_-1px_0_oklch(from_var(--color-ink)_calc(l_*_0.6)_c_h)]">
-                    <div className="aspect-square bg-rule shadow-[inset_0_2px_4px_oklch(from_var(--color-rule)_calc(l_*_0.75)_c_h)]" />
-                  </div>
+                <FramedArtwork
+                  name="Acrylique"
+                  credit={
+                    <>
+                      Herman Gvardjančič, Krajina, 1979, acrylique sur toile.{" "}
+                      <a
+                        href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
+                        target="_blank"
+                        rel="noopener"
+                        className="underline decoration-1 underline-offset-[0.15em]"
+                      >
+                        CC BY-SA 3.0
+                      </a>
+                      , via{" "}
+                      <a
+                        href="https://commons.wikimedia.org/wiki/File:Krajina,_1979,_akril,_platno,_180_x_230_cm.jpg"
+                        target="_blank"
+                        rel="noopener"
+                        className="underline decoration-1 underline-offset-[0.15em]"
+                      >
+                        Wikimedia Commons
+                      </a>
+                      . Cadre ajouté.
+                    </>
+                  }
+                >
+                  <Image
+                    src="/acrylique-encadree.jpg"
+                    alt="Acrylique"
+                    width={3273}
+                    height={2503}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
                 </FramedArtwork>
                 <FramedArtwork name="Aquarelle">
                   <Image
