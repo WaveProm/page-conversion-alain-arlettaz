@@ -457,7 +457,7 @@ const Page = () => (
                     src="/acrylique.jpg"
                     alt="Acrylique"
                     width={1500}
-                    height={2101}
+                    height={1793}
                     sizes="(min-width: 1280px) 20vw, 50vw"
                     className="h-auto w-full"
                   />
