@@ -433,22 +433,6 @@ const Page = () => (
           </SideVisualSection>
 
           <section
-            id="mediums"
-            className="grid scroll-mt-10 grid-cols-2 gap-x-(--gutter) gap-y-12 md:pr-[35px] lg:pr-[min(6%,86px)] xl:grid-cols-4"
-          >
-            <FramedArtwork format="aspect-[4/5]">
-              Peinture à l'huile
-            </FramedArtwork>
-            <FramedArtwork format="aspect-square">Acrylique</FramedArtwork>
-            <FramedArtwork format="aspect-[4/3]" matted>
-              Aquarelle
-            </FramedArtwork>
-            <FramedArtwork format="aspect-[3/4]" matted>
-              Dessin
-            </FramedArtwork>
-          </section>
-
-          <section
             id="cours"
             aria-label="Informations pratiques"
             className="-mx-(--gutter) bg-(--surface) px-(--gutter) py-10 [--surface:#f5f5f7] lg:-ml-(--band-inset) lg:pl-(--band-inset)"
@@ -457,6 +441,18 @@ const Page = () => (
               <h2 className="text-heading font-medium text-balance">
                 Des cours pour chacun
               </h2>
+              <div className="mt-6 mb-2 grid grid-cols-2 gap-x-(--gutter) gap-y-12 xl:grid-cols-4">
+                <FramedArtwork format="aspect-[4/5]">
+                  Peinture à l'huile
+                </FramedArtwork>
+                <FramedArtwork format="aspect-square">Acrylique</FramedArtwork>
+                <FramedArtwork format="aspect-[4/3]" matted>
+                  Aquarelle
+                </FramedArtwork>
+                <FramedArtwork format="aspect-[3/4]" matted>
+                  Dessin
+                </FramedArtwork>
+              </div>
               <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
                 Adultes
               </h3>

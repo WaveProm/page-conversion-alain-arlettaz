@@ -9,7 +9,7 @@ const FramedArtwork = ({ children, format, matted }) => (
         />
       </div>
     </div>
-    <figcaption className="border-t border-rule-strong pt-3 text-table-heading font-medium text-balance">
+    <figcaption className="text-table-heading font-medium text-balance">
       {children}
     </figcaption>
   </figure>
