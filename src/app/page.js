@@ -37,6 +37,7 @@ import {
 import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
 import Footer from "@/components/footer";
+import FramedArtwork from "@/components/framedArtwork";
 import SideVisualSection from "@/components/sideVisualSection";
 import Testimonial from "@/components/testimonial";
 
@@ -440,6 +441,48 @@ const Page = () => (
               <h2 className="text-heading font-medium text-balance">
                 Des cours pour chacun
               </h2>
+              <div className="mt-6 mb-2 grid grid-cols-2 gap-x-(--gutter) gap-y-12 xl:grid-cols-4">
+                <FramedArtwork name="Peinture à l'huile">
+                  <Image
+                    src="/huile-encadree.jpg"
+                    alt="Peinture à l'huile"
+                    width={2929}
+                    height={3240}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </FramedArtwork>
+                <FramedArtwork name="Acrylique">
+                  <Image
+                    src="/acrylique-encadree.jpg"
+                    alt="Acrylique"
+                    width={1628}
+                    height={1921}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </FramedArtwork>
+                <FramedArtwork name="Aquarelle">
+                  <Image
+                    src="/aquarelle-encadree.jpg"
+                    alt="Aquarelle"
+                    width={3724}
+                    height={2842}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </FramedArtwork>
+                <FramedArtwork name="Dessin">
+                  <Image
+                    src="/dessin-encadre.jpg"
+                    alt="Dessin"
+                    width={1744}
+                    height={2336}
+                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    className="h-auto w-full"
+                  />
+                </FramedArtwork>
+              </div>
               <h3 className="mt-6 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
                 Adultes
               </h3>
