@@ -598,6 +598,14 @@ const Page = () => (
                 sizes="(min-width: 1024px) 85vw, 100vw"
                 className="h-auto w-full"
               />
+              <Image
+                src="/10.jpg"
+                alt="Tableau encadré d'Alain Arlettaz, un oiseau en vol au-dessus d'une eau sombre, face à un cargo et à une ville dans la brume"
+                width={3271}
+                height={2158}
+                sizes="(min-width: 1024px) 85vw, 100vw"
+                className="h-auto w-full"
+              />
             </div>
           </section>
 
