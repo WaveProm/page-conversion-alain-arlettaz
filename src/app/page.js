@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { ActionBadge } from "@/action-badge";
 import { badgeFinish } from "@/components/badgeFinish";
 import BrushCount from "@/components/brushCount/brushCount";
@@ -124,12 +124,14 @@ const Page = () => (
 
         <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
           <section className="relative -mx-(--gutter) grid min-h-svh place-items-center overflow-hidden px-(--gutter) py-[min(6rem,8svh)] md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-            <Image
-              src="/images/pink-clouds.png"
-              alt=""
-              fill
-              sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
-              className="object-cover"
+            <img
+              {...getImageProps({
+                src: "/images/pink-clouds.png",
+                alt: "",
+                fill: true,
+                sizes: "(max-aspect-ratio: 16/9) 178vh, 100vw",
+                className: "object-cover",
+              }).props}
             />
             <div className="relative">
               <h2 className="text-heading font-medium text-balance">
