@@ -180,7 +180,7 @@ const Page = () => (
                 width={2160}
                 height={2700}
                 alt="Alain Arlettaz dans son atelier"
-                sizes="(min-width: 1024px) 45vw, 100vw"
+                sizes="(min-width: 1024px) calc(44.5vw - 3.9vh - 56px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
             </div>
@@ -376,7 +376,7 @@ const Page = () => (
                   width={2160}
                   height={2700}
                   alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
-                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  sizes="(min-width: 1024px) calc(44.5vw - 3.9vh - 56px), (min-width: 768px) calc(90vw - 32px), 100vw"
                   className="h-auto w-full"
                 />
               </div>
@@ -453,7 +453,7 @@ const Page = () => (
                     alt="Peinture à l'huile"
                     width={2929}
                     height={3240}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -463,7 +463,7 @@ const Page = () => (
                     alt="Acrylique"
                     width={1628}
                     height={1921}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -473,7 +473,7 @@ const Page = () => (
                     alt="Aquarelle"
                     width={3724}
                     height={2842}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -483,7 +483,7 @@ const Page = () => (
                     alt="Dessin"
                     width={1744}
                     height={2336}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -602,7 +602,7 @@ const Page = () => (
                 width={3000}
                 height={2000}
                 alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
-                sizes="(min-width: 1024px) 85vw, 100vw"
+                sizes="(min-width: 1024px) calc(89vw - 7.81vh - 48px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
               <Image
@@ -610,7 +610,7 @@ const Page = () => (
                 alt="Tableau encadré d'Alain Arlettaz, un oiseau en vol au-dessus d'une eau sombre, face à un cargo et à une ville dans la brume"
                 width={3271}
                 height={2158}
-                sizes="(min-width: 1024px) 85vw, 100vw"
+                sizes="(min-width: 1024px) calc(89vw - 7.81vh - 48px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
             </div>
@@ -758,7 +758,7 @@ const Page = () => (
                       width={553}
                       height={646}
                       alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -774,7 +774,7 @@ const Page = () => (
                       width={1130}
                       height={426}
                       alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -790,7 +790,7 @@ const Page = () => (
                       width={438}
                       height={657}
                       alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -801,7 +801,7 @@ const Page = () => (
                     width={1744}
                     height={2336}
                     alt="La liberté de la presse, dessin d'Alain Arlettaz"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                     className="h-auto w-full"
                   />
                 </div>
@@ -816,7 +816,7 @@ const Page = () => (
                       width={680}
                       height={913}
                       alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -833,7 +833,7 @@ const Page = () => (
                       width={823}
                       height={913}
                       alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -849,7 +849,7 @@ const Page = () => (
                       width={859}
                       height={432}
                       alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -865,7 +865,7 @@ const Page = () => (
                       width={834}
                       height={1133}
                       alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
