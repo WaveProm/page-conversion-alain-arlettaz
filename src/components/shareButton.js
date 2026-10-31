@@ -2,8 +2,6 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
-import shareIcon from "@/assets/icons/square.and.arrow.up.blue.svg";
 import { shareLink } from "./shareLink";
 
 const copiedDurationMs = 2000;
@@ -44,7 +42,9 @@ const ShareButton = ({ path, filled }) => {
         }
       >
         <Image
-          src={shareIcon}
+          src="/icons/square.and.arrow.up.blue.svg"
+          width={19}
+          height={24}
           alt=""
           className={filled ? "h-[1.1em] w-auto brightness-0 invert" : "h-[1.1em] w-auto"}
         />
@@ -54,7 +54,7 @@ const ShareButton = ({ path, filled }) => {
         {copiedAt !== null && (
           <span className="flex items-center gap-1">
             Lien copié
-            <Image src={checkmark} alt="" className="h-[1.1em] w-auto" />
+            <Image src="/icons/checkmark.circle.fill.green.svg" width={24} height={24} alt="" className="h-[1.1em] w-auto" />
           </span>
         )}
       </span>

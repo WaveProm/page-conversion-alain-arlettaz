@@ -1,6 +1,4 @@
 import Image from "next/image";
-import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
-import info from "@/assets/icons/info.circle.fill.svg";
 import SharePopup from "@/components/sharePopup";
 
 export const metadata = {
@@ -23,7 +21,9 @@ const Confirmation = () => (
             <p className="text-[1.0625rem]/[1.35] font-medium md:text-lg/[1.35]">
               Répondez <span className="font-bold text-now">oui</span>{" "}
               <Image
-                src={checkmark}
+                src="/icons/checkmark.circle.fill.green.svg"
+                width={24}
+                height={24}
                 alt=""
                 className="inline h-[1.1em] w-auto align-[-0.2em]"
               />{" "}
@@ -70,7 +70,7 @@ const Confirmation = () => (
       </ol>
 
       <p className="mt-2 grid grid-cols-[1.125rem_minmax(0,1fr)] gap-x-2.5 border border-rule-strong px-4 py-3 text-sm/[1.45] md:mt-3 md:px-8 md:py-4 md:text-[0.9375rem]/[1.5]">
-        <Image src={info} alt="" className="mt-[0.1em] h-4.5 w-auto opacity-70" />
+        <Image src="/icons/info.circle.fill.svg" width={24} height={24} alt="" className="mt-[0.1em] h-4.5 w-auto opacity-70" />
         <span>
           Si vous ne pouvez pas venir au cours réservé, merci de nous
           prévenir et de choisir une nouvelle date dans le{" "}
