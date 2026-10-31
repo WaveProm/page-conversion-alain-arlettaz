@@ -218,7 +218,7 @@ const Page = () => (
               <Image
                 src={info}
                 alt=""
-                className="mt-[calc(0.5999999999999999em/2)] h-[1.1em] w-auto"
+                className="mt-[0.3em] h-[1.1em] w-auto"
               />
               <span>
                 Le cours unitaire est disponible à ce prix jusqu'au 1er
