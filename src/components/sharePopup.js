@@ -26,7 +26,7 @@ const SharePopup = () => {
         sizes="24rem"
         priority
         alt="Deux amies qui rient en peignant à l'atelier"
-        className="aspect-[3/2] w-full bg-[#e5e3dc] object-cover"
+        className="aspect-3/2 w-full bg-[#e5e3dc] object-cover"
       />
       <div className="p-5 sm:p-6">
         <h2 id="share-popup-title" className="text-table-heading font-medium">
@@ -39,7 +39,7 @@ const SharePopup = () => {
           <button
             type="button"
             onClick={() => dialog.current.close()}
-            className="inline-flex min-h-[3.125rem] items-center justify-center rounded-xl bg-[#f5f5f7] px-4 text-[1.0625rem]/[1.3] font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            className="inline-flex min-h-12.5 items-center justify-center rounded-xl bg-[#f5f5f7] px-4 text-[1.0625rem]/[1.3] font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
           >
             Non
           </button>
