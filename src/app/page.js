@@ -22,7 +22,7 @@ const Page = () => (
         aria-label="Hero"
         className="relative overflow-hidden bg-black text-white [--surface:#201d16]"
       >
-        <div className="absolute inset-0">
+        <div className="absolute inset-x-0 top-0 bottom-px">
           <Image
             src="/hero.png"
             alt="Une élève sourit devant son chevalet, pinceau et palette en main, dans un atelier"
