@@ -2,7 +2,7 @@ const FramedArtwork = ({ children, name, credit, href }) => (
   <figure className="row-span-2 grid grid-rows-subgrid gap-y-4">
     <a
       href={href}
-      className="block cursor-pointer self-end shadow-[0_14px_24px_-10px_oklch(from_var(--surface)_calc(l_*_0.86)_c_h)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
+      className="block cursor-pointer self-end shadow-[0_14px_24px_-10px_oklch(from_var(--surface)_calc(l*0.86)_c_h)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
     >
       {children}
     </a>

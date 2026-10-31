@@ -44,7 +44,7 @@ const Page = () => (
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
     >
-      <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-[3000/1687] max-md:w-[200%] max-md:-translate-y-1/2">
+      <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-3000/1687 max-md:w-[200%] max-md:-translate-y-1/2">
         <Image
           src={heroVisual}
           alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
@@ -66,7 +66,7 @@ const Page = () => (
             <Image
               src={logo}
               alt="Alain Arlettaz, 1992"
-              className="h-auto w-[286px] max-w-full invert"
+              className="h-auto w-71.5 max-w-full invert"
             />
             <Image
               src={logoSignature}
@@ -75,7 +75,7 @@ const Page = () => (
             />
           </div>
         </div>
-        <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+        <div className="flex flex-col items-start px-8.75 md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
           <p className="text-xl/[1.2] font-medium">École de peinture</p>
           <h1 className="mt-2 text-5xl/none font-medium text-balance md:leading-[1.1] lg:text-[64px]/[1.1]">
             Viens faire de{" "}
@@ -97,8 +97,8 @@ const Page = () => (
           />
           <BookingAction />
         </div>
-        <div className="mt-auto px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-          <figure className="max-w-[38rem]">
+        <div className="mt-auto px-8.75 md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+          <figure className="max-w-152">
             <blockquote>
               <p className="text-base/[1.45]">
                 «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
@@ -163,7 +163,7 @@ const Page = () => (
         </section>
 
         <section className="flex flex-col gap-12 lg:gap-16">
-          <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+          <div className="md:pr-8.75 lg:pr-[min(6%,86px)]">
             <h2 className="text-heading font-medium text-balance">
               Ton professeur, Alain Arlettaz
             </h2>
@@ -204,7 +204,7 @@ const Page = () => (
           aria-label="Cours unitaire"
           className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
         >
-          <div className="md:pr-[35px] lg:pr-0">
+          <div className="md:pr-8.75 lg:pr-0">
             <h2 className="flex items-center gap-[0.35em] text-heading font-medium text-gold">
               <Image src={sparklesGold} alt="" className="h-[0.9em] w-auto" />
               <span>NOUVEAU</span>
@@ -218,7 +218,7 @@ const Page = () => (
               <Image
                 src={info}
                 alt=""
-                className="mt-[calc((1.7em-1.1em)/2)] h-[1.1em] w-auto"
+                className="mt-[0.3em] h-[1.1em] w-auto"
               />
               <span>
                 Le cours unitaire est disponible à ce prix jusqu'au 1er
@@ -235,7 +235,7 @@ const Page = () => (
         </section>
 
         <section className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]">
-          <div className="md:pr-[35px] lg:pr-0">
+          <div className="md:pr-8.75 lg:pr-0">
             <h2 className="text-heading font-medium text-balance">
               Tout est prévu pour toi, dont le matériel :
             </h2>
@@ -326,7 +326,7 @@ const Page = () => (
           aria-label="Processus"
           className="flex flex-col gap-12 lg:grid lg:grid-cols-2 lg:content-center lg:items-start lg:gap-16 lg:pr-[min(6%,86px)]"
         >
-          <div className="md:pr-[35px] lg:pr-0">
+          <div className="md:pr-8.75 lg:pr-0">
             <h2 className="text-heading font-medium text-balance">
               Il ne manque plus que toi, ta place t'attend !
             </h2>
@@ -382,7 +382,7 @@ const Page = () => (
 
         <section
           aria-label="Informations pratiques"
-          className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]"
+          className="flex flex-col md:pr-8.75 lg:pr-[min(6%,86px)]"
         >
           <h2 className="text-heading font-medium text-balance">
             Des cours pour chacun
@@ -456,8 +456,8 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-          <div className="md:max-w-[600px] lg:max-w-[1100px]">
+        <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
+          <div className="md:max-w-150 lg:max-w-275">
             <div className="flex flex-col items-start gap-2">
               <h2 className="text-heading font-medium text-balance">
                 Mur des coups de ❤️
@@ -578,8 +578,8 @@ const Page = () => (
           </div>
         </section>
 
-        <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-          <div className="md:max-w-[600px] lg:max-w-[1100px]">
+        <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
+          <div className="md:max-w-150 lg:max-w-275">
             <h2 className="text-heading font-medium text-balance">
               Dans la presse
             </h2>

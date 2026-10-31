@@ -79,7 +79,7 @@ const Page = () => (
               />
             </div>
           </div>
-          <div className="flex flex-col items-start px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+          <div className="flex flex-col items-start px-8.75 md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
             <p className="text-[max(0.8125rem,calc(18*var(--hero-px)))]/[1.2] font-medium md:text-[calc(20*var(--hero-px))]">
               École de peinture
             </p>
@@ -106,8 +106,8 @@ const Page = () => (
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </div>
-          <div className="px-[35px] md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
-            <figure className="max-w-[38rem] border border-white/60 bg-black/20 px-5 py-[calc(16*var(--hero-px))] text-[15px]/[1.45] backdrop-blur-md md:px-6 md:py-[calc(20*var(--hero-px))]">
+          <div className="px-8.75 md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
+            <figure className="max-w-152 border border-white/60 bg-black/20 px-5 py-[calc(16*var(--hero-px))] text-[15px]/[1.45] backdrop-blur-md md:px-6 md:py-[calc(20*var(--hero-px))]">
               <blockquote>
                 <p>
                   «&nbsp;Cela fait 21 ans que je suis ce cours. On apprend très
@@ -191,7 +191,7 @@ const Page = () => (
                 className="h-auto w-full"
               />
             </div>
-            <div className="md:pr-[35px] lg:pr-0">
+            <div className="md:pr-8.75 lg:pr-0">
               <h2 className="text-heading font-medium text-balance">
                 Votre professeur, Alain Arlettaz
               </h2>
@@ -289,7 +289,7 @@ const Page = () => (
             id="materiel"
             className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
-            <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <div className="md:pr-8.75 lg:pr-[min(6%,86px)]">
               <h2 className="text-heading font-medium text-balance">
                 Tout est prévu pour vous, dont le matériel :
               </h2>
@@ -437,7 +437,7 @@ const Page = () => (
             aria-label="Informations pratiques"
             className="-mx-(--gutter) bg-(--surface) px-(--gutter) py-10 [--surface:#f5f5f7] lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
-            <div className="flex flex-col md:pr-[35px] lg:pr-[min(6%,86px)]">
+            <div className="flex flex-col md:pr-8.75 lg:pr-[min(6%,86px)]">
               <h2 className="text-heading font-medium text-balance">
                 Des cours pour chacun
               </h2>
@@ -498,10 +498,10 @@ const Page = () => (
                           8 cours de 3h, 1 fois par semaine, pendant 2 mois
                           <BrushCount count={8} metal="silver" />
                         </td>
-                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                        <td className="align-top text-xl/[1.3] font-bold md:w-50 md:pr-5 md:whitespace-nowrap">
                           380.- CHF.
                         </td>
-                        <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                        <td className="align-top font-bold text-now md:w-40 md:text-lg/[1.45] md:whitespace-nowrap">
                           (15.80 CHF./ heure)
                         </td>
                       </tr>
@@ -523,13 +523,13 @@ const Page = () => (
                             Vous économisez 210.- CHF.
                           </span>
                         </td>
-                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                        <td className="align-top text-xl/[1.3] font-bold md:w-50 md:pr-5 md:whitespace-nowrap">
                           <s className="text-[0.9375rem] font-medium text-was decoration-was decoration-1 md:text-base">
                             760.- CHF.
                           </s>{" "}
                           550.- CHF.
                         </td>
-                        <td className="align-top font-bold md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                        <td className="align-top font-bold md:w-40 md:text-lg/[1.45] md:whitespace-nowrap">
                           (11.45 CHF./ heure)
                         </td>
                       </tr>
@@ -550,10 +550,10 @@ const Page = () => (
                     <tbody>
                       <tr>
                         <td className="align-top md:pr-5">8 cours de 2h</td>
-                        <td className="align-top text-xl/[1.3] font-bold md:w-[12.5rem] md:pr-5 md:whitespace-nowrap">
+                        <td className="align-top text-xl/[1.3] font-bold md:w-50 md:pr-5 md:whitespace-nowrap">
                           250.- CHF.
                         </td>
-                        <td className="align-top font-bold text-now md:w-[10rem] md:text-lg/[1.45] md:whitespace-nowrap">
+                        <td className="align-top font-bold text-now md:w-40 md:text-lg/[1.45] md:whitespace-nowrap">
                           (15.60 CHF./ heure)
                         </td>
                       </tr>
@@ -605,8 +605,8 @@ const Page = () => (
             id="avis"
             className="-mx-(--gutter) bg-[#f5f5f7] px-(--gutter) py-10 lg:-ml-(--band-inset) lg:pl-(--band-inset)"
           >
-            <div className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-              <div className="md:max-w-[600px] lg:max-w-[1100px]">
+            <div className="md:pr-8.75 lg:pr-[min(6%,86px)]">
+              <div className="md:max-w-150 lg:max-w-275">
                 <div className="flex flex-col items-start gap-2">
                   <h2 className="text-heading font-medium text-balance">
                     Les coups de ❤️ des élèves
@@ -726,8 +726,8 @@ const Page = () => (
             </div>
           </section>
 
-          <section className="md:pr-[35px] lg:pr-[min(6%,86px)]">
-            <div className="md:max-w-[600px] lg:max-w-[1100px]">
+          <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
+            <div className="md:max-w-150 lg:max-w-275">
               <h2 className="text-heading font-medium text-balance">
                 Dans la presse
               </h2>

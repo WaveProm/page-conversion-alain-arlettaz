@@ -39,7 +39,7 @@ const ShareButton = ({ path, filled }) => {
         onClick={share}
         className={
           filled
-            ? "inline-flex min-h-[3.125rem] w-full items-center justify-center gap-[0.4em] rounded-xl bg-[#007aff] px-4 text-[1.0625rem]/[1.3] font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            ? "inline-flex min-h-12.5 w-full items-center justify-center gap-[0.4em] rounded-xl bg-[#007aff] px-4 text-[1.0625rem]/[1.3] font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
             : "inline-flex min-h-[2.756em] items-center gap-[0.4em] rounded-full border border-booking pr-[1.159em] pl-[1.35em] text-lg/[1.3] text-booking focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         }
       >

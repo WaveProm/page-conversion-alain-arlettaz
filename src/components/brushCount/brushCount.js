@@ -6,7 +6,7 @@ const BrushCount = ({ count, metal }) => (
       {Array.from({ length: count }, (_, index) => (
         <span
           key={index}
-          className={`${styles.brush} ${styles[metal]} aspect-[2171/2550] w-[min(1.277rem,calc((100cqw-3.5rem)/8))]`}
+          className={`${styles.brush} ${styles[metal]} aspect-2171/2550 w-[min(1.277rem,calc((100cqw-3.5rem)/8))]`}
         />
       ))}
     </div>

@@ -74,7 +74,7 @@ export default function Page() {
                 <div className="mt-6">
                   <a
                     href="#reserver"
-                    className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                   >
                     Je réserve mon initiation
                   </a>
@@ -161,7 +161,7 @@ export default function Page() {
               <div className="mt-7">
                 <a
                   href="#reserver"
-                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                 >
                   Je résèrve mon initiation
                 </a>
@@ -198,7 +198,7 @@ export default function Page() {
 
               <div className="flex flex-col max-w-170 gap-2">
                 <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-                  Venez les mains <span className="text-[#aa8a4f]">libres</span>
+                  Venez les mains <span className="text-gold">libres</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
@@ -209,7 +209,7 @@ export default function Page() {
                 </p>
 
                 <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
-                  Même si vous <span className="text-[#aa8a4f]">débutez</span>
+                  Même si vous <span className="text-gold">débutez</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
@@ -221,7 +221,7 @@ export default function Page() {
 
                 <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
                   Peignez et progressez en{" "}
-                  <span className="text-[#aa8a4f]">3h</span>
+                  <span className="text-gold">3h</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
@@ -233,7 +233,7 @@ export default function Page() {
 
                 <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
                   Repartez avec votre première{" "}
-                  <span className="text-[#aa8a4f]">œuvre</span>
+                  <span className="text-gold">œuvre</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
@@ -245,7 +245,7 @@ export default function Page() {
 
                 <a
                   href="#reserver"
-                  className="w-fit inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
+                  className="w-fit inline-flex items-center justify-center border border-gold bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
                 >
                   Je résèrve mon initiation
                 </a>
@@ -275,7 +275,7 @@ export default function Page() {
               />
             </div>
 
-            <div className="max-w-[760px]">
+            <div className="max-w-190">
               <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
                 Qu'allez-vous découvrir ?
               </h2>
@@ -300,7 +300,7 @@ export default function Page() {
               <div className="mt-6">
                 <a
                   href="#reserver"
-                  className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
                 >
                   Je résèrve mon initiation
                 </a>
@@ -315,13 +315,13 @@ export default function Page() {
 
       <section id="commencer" className="bg-white text-[#0f2d4a] lg:ml-32">
         <div className="mx-auto w-full max-w-[1800px] px-6 py-14 sm:px-10 sm:py-16 lg:px-16 lg:py-20">
-          <div className="max-w-[980px]">
+          <div className="max-w-245">
             <h2 className="text-2xl font-light leading-tight tracking-tight sm:text-3xl lg:text-4xl">
               Comment commencer ?
             </h2>
           </div>
 
-          <div className="mt-12 flex max-w-[760px] flex-col gap-12">
+          <div className="mt-12 flex max-w-190 flex-col gap-12">
             <article>
               <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
                 1. Réservez votre créneau
@@ -361,7 +361,7 @@ export default function Page() {
             <div className="mt-6">
               <a
                 href="#reserver"
-                className="inline-flex items-center justify-center border border-[#aa8a4f] bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
               >
                 Je résèrve mon initiation
               </a>
@@ -425,7 +425,7 @@ export default function Page() {
                 src="/3.jpg"
                 alt="Tableau 3"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
 
@@ -433,7 +433,7 @@ export default function Page() {
                 src="/1.jpg"
                 alt="Tableau 1"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
 
@@ -441,7 +441,7 @@ export default function Page() {
                 src="/5.jpg"
                 alt="Tableau 5"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
 
@@ -449,7 +449,7 @@ export default function Page() {
                 src="/7.jpg"
                 alt="Tableau 7"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
 
@@ -457,7 +457,7 @@ export default function Page() {
                 src="/9.jpg"
                 alt="Tableau 9"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
             </div>
@@ -467,35 +467,35 @@ export default function Page() {
                 src="/2.jpg"
                 alt="Tableau 2"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
               <img
                 src="/4.jpg"
                 alt="Tableau 4"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
               <img
                 src="/6.jpg"
                 alt="Tableau 6"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
               <img
                 src="/8.jpg"
                 alt="Tableau 8"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
               <img
                 src="/10.jpg"
                 alt="Tableau 10"
                 loading="lazy"
-                className="block w-full md:max-w-[400px] h-auto"
+                className="block w-full md:max-w-100 h-auto"
                 style={{ filter: "saturate(1.2) brightness(1.1)" }}
               />
             </div>

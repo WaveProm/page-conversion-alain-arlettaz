@@ -8,8 +8,8 @@ export const metadata = {
 };
 
 const Confirmation = () => (
-  <main className="grid min-h-svh content-center bg-[#f5f5f7] px-2 py-5 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-base/[1.5] text-ink md:py-12">
-    <div className="mx-auto w-full max-w-[36rem]">
+  <main className="grid min-h-svh content-center bg-[#f5f5f7] px-2 py-5 font-['Helvetica_Neue',Helvetica,Arial,sans-serif] text-base/normal text-ink md:py-12">
+    <div className="mx-auto w-full max-w-xl">
       <h1 className="px-2 text-[1.375rem]/[1.2] font-medium text-balance md:px-0 md:text-[1.75rem]/[1.2]">
         Votre inscription n'est pas encore validée.
         <br />
@@ -70,7 +70,7 @@ const Confirmation = () => (
       </ol>
 
       <p className="mt-2 grid grid-cols-[1.125rem_minmax(0,1fr)] gap-x-2.5 border border-rule-strong px-4 py-3 text-sm/[1.45] md:mt-3 md:px-8 md:py-4 md:text-[0.9375rem]/[1.5]">
-        <Image src={info} alt="" className="mt-[0.1em] h-[1.125rem] w-auto opacity-70" />
+        <Image src={info} alt="" className="mt-[0.1em] h-4.5 w-auto opacity-70" />
         <span>
           Si vous ne pouvez pas venir au cours réservé, merci de nous
           prévenir et de choisir une nouvelle date dans le{" "}
