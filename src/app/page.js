@@ -591,7 +591,7 @@ const Page = () => (
           <section
             aria-label="Tableau d'Alain Arlettaz"
           >
-            <div className="max-md:-mx-(--gutter)">
+            <div className="grid gap-2 max-md:-mx-(--gutter)">
               <Image
                 src={bluePortrait}
                 alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
