@@ -591,10 +591,18 @@ const Page = () => (
           <section
             aria-label="Tableau d'Alain Arlettaz"
           >
-            <div className="max-md:-mx-(--gutter)">
+            <div className="grid gap-2 max-md:-mx-(--gutter)">
               <Image
                 src={bluePortrait}
                 alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
+                sizes="(min-width: 1024px) 85vw, 100vw"
+                className="h-auto w-full"
+              />
+              <Image
+                src="/10.jpg"
+                alt="Tableau encadré d'Alain Arlettaz, un oiseau en vol au-dessus d'une eau sombre, face à un cargo et à une ville dans la brume"
+                width={3271}
+                height={2158}
                 sizes="(min-width: 1024px) 85vw, 100vw"
                 className="h-auto w-full"
               />
