@@ -1,8 +1,8 @@
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { ActionBadge } from "@/action-badge";
 import { badgeFinish } from "@/components/badgeFinish";
-import CalCalendar from "@/components/cal";
 import BrushCount from "@/components/brushCount/brushCount";
+import CalendarBox from "@/components/calendarBox";
 import {
   CallToAction,
   CallToActionDetail,
@@ -22,7 +22,7 @@ const Page = () => (
         aria-label="Hero"
         className="relative overflow-hidden bg-black text-white [--surface:#201d16]"
       >
-        <div className="absolute inset-0">
+        <div className="absolute inset-x-0 top-0 bottom-px">
           <Image
             src="/hero.png"
             alt="Une élève sourit devant son chevalet, pinceau et palette en main, dans un atelier"
@@ -124,12 +124,14 @@ const Page = () => (
 
         <div className="flex flex-col gap-24 px-(--gutter) pb-20 [--band-inset:var(--gutter)] [--gutter:1rem] md:[--gutter:calc(5vw+1rem)] lg:ml-[calc(1%+100vh*62.55/800+48px)] lg:[--band-inset:calc(1vw+100vh*62.55/800+48px+5vw)] lg:[--gutter:5vw]">
           <section className="relative -mx-(--gutter) grid min-h-svh place-items-center overflow-hidden px-(--gutter) py-[min(6rem,8svh)] md:justify-items-start lg:-ml-(--band-inset) lg:pl-(--band-inset)">
-            <Image
-              src="/images/pink-clouds.png"
-              alt=""
-              fill
-              sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
-              className="object-cover"
+            <img
+              {...getImageProps({
+                src: "/images/pink-clouds.png",
+                alt: "",
+                fill: true,
+                sizes: "(max-aspect-ratio: 16/9) 178vh, 100vw",
+                className: "object-cover",
+              }).props}
             />
             <div className="relative">
               <h2 className="text-heading font-medium text-balance">
@@ -180,7 +182,7 @@ const Page = () => (
                 width={2160}
                 height={2700}
                 alt="Alain Arlettaz dans son atelier"
-                sizes="(min-width: 1024px) 45vw, 100vw"
+                sizes="(min-width: 1024px) calc(44.5vw - 3.9vh - 56px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
             </div>
@@ -376,7 +378,7 @@ const Page = () => (
                   width={2160}
                   height={2700}
                   alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
-                  sizes="(min-width: 1024px) 45vw, 100vw"
+                  sizes="(min-width: 1024px) calc(44.5vw - 3.9vh - 56px), (min-width: 768px) calc(90vw - 32px), 100vw"
                   className="h-auto w-full"
                 />
               </div>
@@ -453,7 +455,7 @@ const Page = () => (
                     alt="Peinture à l'huile"
                     width={2929}
                     height={3240}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -463,7 +465,7 @@ const Page = () => (
                     alt="Acrylique"
                     width={1628}
                     height={1921}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -473,7 +475,7 @@ const Page = () => (
                     alt="Aquarelle"
                     width={3724}
                     height={2842}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -483,7 +485,7 @@ const Page = () => (
                     alt="Dessin"
                     width={1744}
                     height={2336}
-                    sizes="(min-width: 1280px) 20vw, 50vw"
+                    sizes="(min-width: 1280px) calc(18.5vw - 1.95vh - 12px), (min-width: 1024px) calc(42vw - 3.9vh - 24px), (min-width: 768px) calc(42.5vw - 41.5px), calc(50vw - 24px)"
                     className="h-auto w-full"
                   />
                 </FramedArtwork>
@@ -602,7 +604,7 @@ const Page = () => (
                 width={3000}
                 height={2000}
                 alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
-                sizes="(min-width: 1024px) 85vw, 100vw"
+                sizes="(min-width: 1024px) calc(89vw - 7.81vh - 48px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
               <Image
@@ -610,7 +612,7 @@ const Page = () => (
                 alt="Tableau encadré d'Alain Arlettaz, un oiseau en vol au-dessus d'une eau sombre, face à un cargo et à une ville dans la brume"
                 width={3271}
                 height={2158}
-                sizes="(min-width: 1024px) 85vw, 100vw"
+                sizes="(min-width: 1024px) calc(89vw - 7.81vh - 48px), (min-width: 768px) calc(90vw - 32px), 100vw"
                 className="h-auto w-full"
               />
             </div>
@@ -738,9 +740,7 @@ const Page = () => (
               <li>2. Remplissez vos coordonnées.</li>
               <li>3. Cliquez sur « Confirmer ».</li>
             </ol>
-            <div className="mt-6 max-md:-mx-(--gutter)">
-              <CalCalendar />
-            </div>
+            <CalendarBox />
           </section>
 
           <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
@@ -760,7 +760,7 @@ const Page = () => (
                       width={553}
                       height={646}
                       alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -776,7 +776,7 @@ const Page = () => (
                       width={1130}
                       height={426}
                       alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -792,7 +792,7 @@ const Page = () => (
                       width={438}
                       height={657}
                       alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -803,7 +803,7 @@ const Page = () => (
                     width={1744}
                     height={2336}
                     alt="La liberté de la presse, dessin d'Alain Arlettaz"
-                    sizes="(min-width: 1024px) 40vw, 100vw"
+                    sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                     className="h-auto w-full"
                   />
                 </div>
@@ -818,7 +818,7 @@ const Page = () => (
                       width={680}
                       height={913}
                       alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -835,7 +835,7 @@ const Page = () => (
                       width={823}
                       height={913}
                       alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -851,7 +851,7 @@ const Page = () => (
                       width={859}
                       height={432}
                       alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>
@@ -867,7 +867,7 @@ const Page = () => (
                       width={834}
                       height={1133}
                       alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"
-                      sizes="(min-width: 1024px) 40vw, 100vw"
+                      sizes="(min-width: 1024px) 518px, (min-width: 768px) 600px, 100vw"
                       className="h-auto w-full"
                     />
                   </div>

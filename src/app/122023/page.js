@@ -1,16 +1,13 @@
 import Image from "next/image";
 import { ActionBadge } from "@/action-badge";
 import BookingAction from "@/components/bookingAction";
-import CalCalendar from "@/components/cal";
+import CalendarBox from "@/components/calendarBox";
 import CourseCard from "@/components/courseCard/courseCard";
 import ShareButton from "@/components/shareButton";
 import Testimonial from "@/components/testimonial";
-import { sfProRounded } from "@/fonts/sfProRounded";
 
 const Page = () => (
-  <main
-    className={`${sfProRounded.className} bg-white text-lg/[1.7] text-ink`}
-  >
+  <main className="bg-white font-[ui-rounded,system-ui,sans-serif] text-lg/[1.7] text-ink">
     <section
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
@@ -582,9 +579,7 @@ const Page = () => (
             Si un nom te vient en tête, partage-lui le lien !
           </p>
           <ShareButton />
-          <div className="mt-6 max-md:-mx-(--gutter)">
-            <CalCalendar />
-          </div>
+          <CalendarBox />
         </section>
 
         <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
