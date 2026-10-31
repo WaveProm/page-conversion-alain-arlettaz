@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { ActionBadge } from "@/action-badge";
 import { badgeFinish } from "@/components/badgeFinish";
-import CalCalendar from "@/components/cal";
 import BrushCount from "@/components/brushCount/brushCount";
+import CalendarBox from "@/components/calendarBox";
 import {
   CallToAction,
   CallToActionDetail,
@@ -738,9 +738,7 @@ const Page = () => (
               <li>2. Remplissez vos coordonnées.</li>
               <li>3. Cliquez sur « Confirmer ».</li>
             </ol>
-            <div className="mt-6 max-md:-mx-(--gutter)">
-              <CalCalendar />
-            </div>
+            <CalendarBox />
           </section>
 
           <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">

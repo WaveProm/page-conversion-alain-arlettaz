@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ActionBadge } from "@/action-badge";
 import BookingAction from "@/components/bookingAction";
-import CalCalendar from "@/components/cal";
+import CalendarBox from "@/components/calendarBox";
 import CourseCard from "@/components/courseCard/courseCard";
 import ShareButton from "@/components/shareButton";
 import Testimonial from "@/components/testimonial";
@@ -582,9 +582,7 @@ const Page = () => (
             Si un nom te vient en tête, partage-lui le lien !
           </p>
           <ShareButton />
-          <div className="mt-6 max-md:-mx-(--gutter)">
-            <CalCalendar />
-          </div>
+          <CalendarBox />
         </section>
 
         <section className="md:pr-8.75 lg:pr-[min(6%,86px)]">
