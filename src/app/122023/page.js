@@ -5,12 +5,9 @@ import CalendarBox from "@/components/calendarBox";
 import CourseCard from "@/components/courseCard/courseCard";
 import ShareButton from "@/components/shareButton";
 import Testimonial from "@/components/testimonial";
-import { sfProRounded } from "@/fonts/sfProRounded";
 
 const Page = () => (
-  <main
-    className={`${sfProRounded.className} bg-white text-lg/[1.7] text-ink`}
-  >
+  <main className="bg-white font-[ui-rounded,system-ui,sans-serif] text-lg/[1.7] text-ink">
     <section
       aria-label="Hero"
       className="relative overflow-hidden bg-black text-white"
