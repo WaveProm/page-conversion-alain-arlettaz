@@ -1,5 +1,4 @@
 import Image from "next/image";
-import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 
 const BookingAction = () => (
   <div className="mt-4 flex w-fit flex-col items-center max-md:mx-auto">
@@ -11,7 +10,7 @@ const BookingAction = () => (
     </a>
     <p className="mt-2 flex items-center gap-1 text-sm/[1.45]">
       Tout le matériel est fourni
-      <Image src={checkmark} alt="" className="h-[1.1em] w-auto" />
+      <Image src="/icons/checkmark.circle.fill.green.svg" width={24} height={24} alt="" className="h-[1.1em] w-auto" />
     </p>
   </div>
 );

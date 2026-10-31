@@ -204,9 +204,9 @@
   width: 1em;
   height: 1em;
   background: var(--card-gold) var(--card-ink-shift) 50% / 320% 100%;
-  -webkit-mask: url("../../assets/icons/sparkles.svg") center / contain
+  -webkit-mask: url("/icons/sparkles.svg") center / contain
     no-repeat;
-  mask: url("../../assets/icons/sparkles.svg") center / contain no-repeat;
+  mask: url("/icons/sparkles.svg") center / contain no-repeat;
 }
 
 .brush {
@@ -216,9 +216,9 @@
   width: 6.4em;
   aspect-ratio: 1;
   background: var(--card-gold) var(--card-ink-shift) 50% / 320% 100%;
-  -webkit-mask: url("../../assets/icons/paintbrush.pointed.fill.svg") center /
+  -webkit-mask: url("/icons/paintbrush.pointed.fill.svg") center /
     contain no-repeat;
-  mask: url("../../assets/icons/paintbrush.pointed.fill.svg") center / contain
+  mask: url("/icons/paintbrush.pointed.fill.svg") center / contain
     no-repeat;
 }
 
@@ -250,9 +250,9 @@
   aspect-ratio: 800 / 62.55;
   margin-bottom: 0.9em;
   background: var(--card-metal) var(--card-ink-shift) 50% / 320% 100%;
-  -webkit-mask: url("../../assets/brand/filigrane-alain-arlettaz.svg") center /
+  -webkit-mask: url("/brand/filigrane-alain-arlettaz.svg") center /
     100% 100% no-repeat;
-  mask: url("../../assets/brand/filigrane-alain-arlettaz.svg") center / 100%
+  mask: url("/brand/filigrane-alain-arlettaz.svg") center / 100%
     100% no-repeat;
 }
 

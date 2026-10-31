@@ -1,34 +1,5 @@
 import Image from "next/image";
 import { ActionBadge } from "@/action-badge";
-import filigrane from "@/assets/brand/filigrane-alain-arlettaz.svg";
-import genevaFlag from "@/assets/brand/ge.svg";
-import logo from "@/assets/brand/logo-alain-complet.svg";
-import logoSignature from "@/assets/brand/logo-alain-signature.svg";
-import banknote from "@/assets/icons/banknote.fill.svg";
-import calendarPlus from "@/assets/icons/calendar.badge.plus.svg";
-import figures from "@/assets/icons/figure.2.svg";
-import graduationCap from "@/assets/icons/graduationcap.fill.svg";
-import info from "@/assets/icons/info.circle.fill.svg";
-import paintbrushTile from "@/assets/icons/paintbrush-tile.svg";
-import paintbrush from "@/assets/icons/paintbrush.pointed.fill.svg";
-import partyPopper from "@/assets/icons/party.popper.fill.svg";
-import sparklesGold from "@/assets/icons/sparkles.gold.svg";
-import sparkles from "@/assets/icons/sparkles.svg";
-import framedSwans from "@/assets/images/9-2.jpg";
-import portrait from "@/assets/images/alain-arlettaz-portrait.jpg";
-import googleRating from "@/assets/images/google-widget.png";
-import heroVisual from "@/assets/images/hero-2-polaroid-alain.jpg";
-import drapedFigures from "@/assets/images/painting-3.jpg";
-import polaroid from "@/assets/images/polaroid-alain-arlettaz.jpg";
-import bluePortrait from "@/assets/images/tableau-alain-arlettaz.jpg";
-import pressArbalete from "@/assets/press/arbalete.jpg";
-import pressDefi from "@/assets/press/defi.jpg";
-import pressEnseignant from "@/assets/press/enseignant.jpg";
-import pressFemmes from "@/assets/press/femmes.jpg";
-import pressDrawing from "@/assets/press/la-liberte-de-la-presse.png";
-import pressPorteOuverte from "@/assets/press/porte_ouverte.jpg";
-import pressSonges from "@/assets/press/songes.jpg";
-import pressSurrealiste from "@/assets/press/surrealiste.jpg";
 import BookingAction from "@/components/bookingAction";
 import CalCalendar from "@/components/cal";
 import CourseCard from "@/components/courseCard/courseCard";
@@ -46,7 +17,7 @@ const Page = () => (
     >
       <div className="absolute inset-0 max-md:inset-x-auto max-md:top-1/2 max-md:bottom-auto max-md:left-0 max-md:aspect-3000/1687 max-md:w-[200%] max-md:-translate-y-1/2">
         <Image
-          src={heroVisual}
+          src="/images/hero-2-polaroid-alain.jpg"
           alt="Deux polaroids de l'atelier, des élèves peignent à leur chevalet"
           fill
           priority
@@ -58,18 +29,24 @@ const Page = () => (
       <div className="relative flex min-h-svh flex-col justify-end gap-12 pb-12 lg:gap-16 lg:pb-[min(6vw,86px)]">
         <div className="mb-auto grid">
           <Image
-            src={genevaFlag}
+            src="/ge.svg"
+            width={470}
+            height={470}
             alt="Drapeau de Genève"
             className="col-start-1 row-start-1 h-12 w-auto self-start justify-self-center md:ml-[min(6vw,86px)] md:h-24 md:justify-self-start"
           />
           <div className="col-start-1 row-start-2 mt-4 flex max-w-full flex-col items-center gap-4 self-start justify-self-center md:row-start-1">
             <Image
-              src={logo}
+              src="/brand/logo-alain-complet.svg"
+              width={1080}
+              height={148}
               alt="Alain Arlettaz, 1992"
               className="h-auto w-71.5 max-w-full invert"
             />
             <Image
-              src={logoSignature}
+              src="/brand/logo-alain-signature.svg"
+              width={306}
+              height={124}
               alt="Signature Alain Arlettaz"
               className="h-12 w-auto invert"
             />
@@ -91,7 +68,9 @@ const Page = () => (
           </p>
           <p className="mt-2">*jusqu'au 1er&nbsp;novembre</p>
           <Image
-            src={googleRating}
+            src="/images/google-widget.png"
+            width={941}
+            height={209}
             alt="5 étoiles sur Google"
             className="mt-4 h-[1.2em] w-auto text-[1.35rem] max-md:self-center md:text-4xl"
           />
@@ -120,7 +99,9 @@ const Page = () => (
       >
         <div className="sticky top-0 h-screen">
           <Image
-            src={filigrane}
+            src="/brand/filigrane-alain-arlettaz.svg"
+            width={800}
+            height={63}
             alt=""
             className="absolute right-0 bottom-full h-auto w-[100vh] max-w-none origin-bottom-right -rotate-90"
           />
@@ -136,7 +117,9 @@ const Page = () => (
             <ul className="mt-8 grid gap-5">
               <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={paintbrush}
+                  src="/icons/paintbrush.pointed.fill.svg"
+                  width={20}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -144,7 +127,9 @@ const Page = () => (
               </li>
               <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={figures}
+                  src="/icons/figure.2.svg"
+                  width={27}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -152,7 +137,9 @@ const Page = () => (
               </li>
               <li className="grid grid-cols-[2.5rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={graduationCap}
+                  src="/icons/graduationcap.fill.svg"
+                  width={25}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -186,13 +173,17 @@ const Page = () => (
           </div>
           <div className="grid gap-4 max-md:-mx-(--gutter) md:grid-cols-2">
             <Image
-              src={polaroid}
+              src="/images/polaroid-alain-arlettaz.jpg"
+              width={2160}
+              height={2700}
               alt="Polaroid d'un cours à l'atelier, des élèves peignent à leur chevalet"
               sizes="(min-width: 768px) 50vw, 100vw"
               className="h-auto w-full"
             />
             <Image
-              src={portrait}
+              src="/images/alain-arlettaz-portrait.jpg"
+              width={2160}
+              height={2700}
               alt="Alain Arlettaz dans son atelier"
               sizes="(min-width: 768px) 50vw, 100vw"
               className="h-auto w-full"
@@ -206,7 +197,7 @@ const Page = () => (
         >
           <div className="md:pr-8.75 lg:pr-0">
             <h2 className="flex items-center gap-[0.35em] text-heading font-medium text-gold">
-              <Image src={sparklesGold} alt="" className="h-[0.9em] w-auto" />
+              <Image src="/icons/sparkles.gold.svg" width={18} height={24} alt="" className="h-[0.9em] w-auto" />
               <span>NOUVEAU</span>
             </h2>
             <p className="mt-4">
@@ -216,7 +207,9 @@ const Page = () => (
             </p>
             <p className="mt-4 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-[0.5em]">
               <Image
-                src={info}
+                src="/icons/info.circle.fill.svg"
+                width={24}
+                height={24}
                 alt=""
                 className="mt-[0.3em] h-[1.1em] w-auto"
               />
@@ -314,7 +307,9 @@ const Page = () => (
           </div>
           <div className="max-md:-mx-(--gutter) lg:order-first">
             <Image
-              src={drapedFigures}
+              src="/images/painting-3.jpg"
+              width={2451}
+              height={3102}
               alt="Trois figures drapées flottant entre des colonnes, au-dessus des montagnes"
               sizes="(min-width: 1024px) 45vw, 100vw"
               className="h-auto w-full"
@@ -333,7 +328,9 @@ const Page = () => (
             <ol className="mt-8 grid gap-5 lg:mt-12">
               <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={calendarPlus}
+                  src="/icons/calendar.badge.plus.svg"
+                  width={24}
+                  height={24}
                   alt=""
                   loading="eager"
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
@@ -342,7 +339,9 @@ const Page = () => (
               </li>
               <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={banknote}
+                  src="/icons/banknote.fill.svg"
+                  width={26}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -353,7 +352,9 @@ const Page = () => (
               </li>
               <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={sparkles}
+                  src="/icons/sparkles.svg"
+                  width={18}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -361,7 +362,9 @@ const Page = () => (
               </li>
               <li className="grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-4">
                 <Image
-                  src={partyPopper}
+                  src="/icons/party.popper.fill.svg"
+                  width={25}
+                  height={24}
                   alt=""
                   className="mt-[calc((1.7em-1.5rem)/2)] h-6 w-auto"
                 />
@@ -372,7 +375,9 @@ const Page = () => (
           </div>
           <div className="max-md:-mx-(--gutter) lg:order-first">
             <Image
-              src={framedSwans}
+              src="/images/9-2.jpg"
+              width={2160}
+              height={2700}
               alt="Tableau d'Alain Arlettaz encadré, des cygnes blancs sur le lac, la ville et les montagnes sous un ciel d'orage"
               sizes="(min-width: 1024px) 45vw, 100vw"
               className="h-auto w-full"
@@ -448,7 +453,9 @@ const Page = () => (
         >
           <div className="max-md:-mx-(--gutter)">
             <Image
-              src={bluePortrait}
+              src="/images/tableau-alain-arlettaz.jpg"
+              width={3000}
+              height={2000}
               alt="Portrait peint d'une femme, la main sur le front, sur fond bleu"
               sizes="(min-width: 1024px) 85vw, 100vw"
               className="h-auto w-full"
@@ -463,7 +470,9 @@ const Page = () => (
                 Mur des coups de ❤️
               </h2>
               <Image
-                src={googleRating}
+                src="/images/google-widget.png"
+                width={941}
+                height={209}
                 alt="5 étoiles sur Google"
                 className="h-[1.2em] w-auto text-4xl"
               />
@@ -591,7 +600,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressFemmes}
+                    src="/press/femmes.jpg"
+                    width={553}
+                    height={646}
                     alt="Article du Nouvelliste, « Femmes de mes rêves », Alain Arlettaz pinceau en main devant une toile"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -605,7 +616,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressSonges}
+                    src="/press/songes.jpg"
+                    width={1130}
+                    height={426}
                     alt="Article de La Presse, « Le délire des songes », avec le tableau « Vision transparente »"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -619,7 +632,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressPorteOuverte}
+                    src="/press/porte_ouverte.jpg"
+                    width={438}
+                    height={657}
                     alt="Article de Coopération, « Soirée porte ouverte », Alain Arlettaz à côté d'un buste en plâtre"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -628,7 +643,9 @@ const Page = () => (
               </div>
               <div className="max-md:-mx-(--gutter)">
                 <Image
-                  src={pressDrawing}
+                  src="/press/la-liberte-de-la-presse.png"
+                  width={1744}
+                  height={2336}
                   alt="La liberté de la presse, dessin d'Alain Arlettaz"
                   sizes="(min-width: 1024px) 40vw, 100vw"
                   className="h-auto w-full"
@@ -641,7 +658,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressSurrealiste}
+                    src="/press/surrealiste.jpg"
+                    width={680}
+                    height={913}
                     alt="Article de Marguette Bouvier, « Alain Arlettaz, surréaliste de Martigny », avec un tableau et un portrait du peintre"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -656,7 +675,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressEnseignant}
+                    src="/press/enseignant.jpg"
+                    width={823}
+                    height={913}
                     alt="Article de Coopération Genève, « Peintre et enseignant », Alain Arlettaz assis dans son atelier"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -670,7 +691,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressArbalete}
+                    src="/press/arbalete.jpg"
+                    width={859}
+                    height={432}
                     alt="Article de la Tribune de Genève, « Alain Arlettaz expose à L'Arbalète », Alain Arlettaz assis sur le trottoir à côté d'un de ses tableaux"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -684,7 +707,9 @@ const Page = () => (
                 </Testimonial>
                 <div className="mt-4 max-md:-mx-(--gutter)">
                   <Image
-                    src={pressDefi}
+                    src="/press/defi.jpg"
+                    width={834}
+                    height={1133}
                     alt="Article de Coopération Genève, « Le défi du peintre », des élèves peignent à l'atelier"
                     sizes="(min-width: 1024px) 40vw, 100vw"
                     className="h-auto w-full"
@@ -703,7 +728,7 @@ const Page = () => (
         { text: "30 CHF", color: "#34c759" },
         { text: "-49 %", color: "#30d158" },
       ]}
-      icon={paintbrushTile}
+      icon="/icons/paintbrush-tile.svg"
       gildedIcon
       upright
       background="#b3c7f5"

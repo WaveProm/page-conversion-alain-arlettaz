@@ -1,7 +1,7 @@
 .brush {
-  -webkit-mask: url("../../assets/icons/paintbrush.pointed.fill.svg") center /
+  -webkit-mask: url("/icons/paintbrush.pointed.fill.svg") center /
     contain no-repeat;
-  mask: url("../../assets/icons/paintbrush.pointed.fill.svg") center / contain
+  mask: url("/icons/paintbrush.pointed.fill.svg") center / contain
     no-repeat;
 }
 

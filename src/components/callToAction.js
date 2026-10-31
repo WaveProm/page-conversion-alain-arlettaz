@@ -1,5 +1,4 @@
 import Image from "next/image";
-import checkmark from "@/assets/icons/checkmark.circle.fill.green.svg";
 import styles from "./callToAction.module.css";
 
 export const CallToAction = ({ children }) => (
@@ -25,6 +24,6 @@ export const CallToActionLink = ({ hero, children }) => (
 export const CallToActionDetail = ({ children }) => (
   <p className="mt-2 flex items-center gap-1 text-sm/[1.45]">
     {children}
-    <Image src={checkmark} alt="" className="h-[1.1em] w-auto" />
+    <Image src="/icons/checkmark.circle.fill.green.svg" width={24} height={24} alt="" className="h-[1.1em] w-auto" />
   </p>
 );
