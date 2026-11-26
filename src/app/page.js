@@ -35,36 +35,63 @@ export default function Page() {
           />
 
           <div className="mt-auto w-full pb-6 sm:pb-8 lg:pb-10">
+            <div className="flex flex-row items-center gap-6 mb-8">
+              <img src="/google.svg" className="h-14" />
+              <p className="text-2xl text-[#b99759] translate-y-0.5">
+                École ouverte <br />{" "}
+                <span className="text-[26px]">Depuis 1992</span>
+              </p>
+            </div>
             <div className="w-full">
-              <p className="mb-5 uppercase font-medium text-white/80">
+              <p className="mb-5 font-medium text-xl text-white">
                 Vous avez toujours rêvé de peindre, sans jamais oser franchir le
                 pas ?
               </p>
 
-              <h1 className="lg:max-w-1/2 text-2xl font-extralight tracking-tight text-white sm:text-3xl lg:text-4xl">
-                Vivez votre premier vrai déclic en peinture, progressez en 3h et
-                lancez-vous pour seulement 40 CHF.
+              <h1 className="lg:max-w-1/2 text-2xl tracking-tight text-white sm:text-3xl lg:text-6xl font-medium">
+                Vivez votre premier vrai déclic en peinture
               </h1>
 
               <h2 className="mt-4 max-w-[78ch] text-sm leading-relaxed text-white sm:text-base lg:text-xl">
-                Débutant ou non, vous serez guidé pas à pas dans une initiation
-                adaptée à votre niveau.
+                Débutant ou non, pour seulement 40 CHF, lancez-vous et
+                progressez 3h.
               </h2>
 
-              <ul className="mt-7 max-w-[72ch] space-y-2 text-md font-light leading-relaxed text-white/80">
-                <li>❈ Matériel entièrement fourni</li>
-                <li>❈ 3h à seulement 40 CHF</li>
-                <li>❈ 8 personnes par cours</li>
-                <li>❈ Sans engagement</li>
+              <ul className="mt-7 max-w-[72ch] space-y-2 text-md font-light leading-relaxed text-white">
+                <li>
+                  {" "}
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  Matériel entièrement fourni
+                </li>
+                <li>
+                  {" "}
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  3h à seulement 40 CHF
+                </li>
+                <li>
+                  {" "}
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  8 personnes par cours
+                </li>
+                <li>
+                  {" "}
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  Sans engagement
+                </li>
               </ul>
 
-              <div className="flex flex-row items-center gap-6 mt-8">
-                <img src="/google.svg" className="h-14" />
-                <p className="text-2xl text-[#b99759] translate-y-0.5">
-                  École ouverte <br />{" "}
-                  <span className="text-[26px]">Depuis 1992</span>
-                </p>
-              </div>
               <div className="mt-8 max-w-[78ch]">
                 <p className="text-sm font-light leading-relaxed text-white/92 sm:text-base lg:text-[1.05rem] italic translate-y-2">
                   <span className="not-italic">❈</span> Réservez en 30 secondes
@@ -122,14 +149,17 @@ export default function Page() {
               </h2>
 
               <p className="mt-6 text-base font-light leading-relaxed sm:text-lg">
-                <span className="italic text-gray-500">
-                  Diplômé des Beaux-Arts de Milan en 1983, il ouvre son
-                  atelier-école à Genève en 1992.
+                <span className="mt-6 leading-relaxed text-2xl italic">
+                  Diplômé des Beaux-Arts de Milan en{" "}
+                  <span className="text-[#b99759]">1983</span>, il ouvre son
+                  école à Genève en <span className="text-[#b99759]">1992</span>
+                  .
                 </span>
                 <br />
                 <br />
-                Depuis presque 40 ans, il accompagne des élèves de tous niveaux
-                dans l’apprentissage de la peinture.
+                Depuis presque <span className="text-[#b99759]">40 ans</span>,
+                il accompagne des élèves de tous niveaux dans l’apprentissage de
+                la peinture.
                 <br />
                 <br />
                 <span className="italic text-gray-500">
@@ -139,14 +169,14 @@ export default function Page() {
                 <br />
                 <br />
                 Avec Alain, vous êtes guidé de façon rassurante, avec des
-                repères concrets dès les premières minutes.
+                repères concrets dès les premières minutes :
                 <br />
                 <br />
-                Techniques, outils, créativité et ambiance de groupe conviviale
-                :
+                ❈ Ambiance conviviale <br /> ❈ Techniques <br /> ❈ Créativité{" "}
+                <br />❈ Outils
                 <br />
                 <br />
-                tout est réuni pour vous aider à progresser avec plaisir dans
+                Tout est réuni pour vous aider à progresser avec plaisir dans
                 une atmosphère d’échange et de bonne humeur.
               </p>
 
@@ -197,29 +227,37 @@ export default function Page() {
               </h2>
 
               <div className="flex flex-col max-w-170 gap-2">
-                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                <h3 className="text-md uppercase font-bold tracking-wider text-[#002416]">
                   Venez les mains <span className="text-[#aa8a4f]">libres</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
 
                 <p className="leading-relaxed text-gray-700 mb-6">
-                  Tout le matériel est fourni pour commencer simplement, sans
+                  <img
+                    src="/bullet3.svg"
+                    className="h-5 pb-1 w-auto inline saturate-150"
+                  />{" "}
+                  Profitez du matériel fourni pour commencer simplement, sans
                   stress ni préparation.
                 </p>
 
-                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                <h3 className="text-md uppercase font-bold tracking-wider text-[#002416]">
                   Même si vous <span className="text-[#aa8a4f]">débutez</span>
                 </h3>
 
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
 
                 <p className="leading-relaxed text-gray-700 mb-6">
-                  Vous serez accompagné pour dépasser la toile blanche et oser
-                  le premier coup de pinceau.
+                  <img
+                    src="/bullet3.svg"
+                    className="h-5 pb-1 w-auto inline saturate-150"
+                  />{" "}
+                  Soyez accompagné pour dépasser la toile blanche et oser le
+                  premier coup de pinceau.
                 </p>
 
-                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                <h3 className="text-md uppercase font-bold tracking-wider text-[#002416]">
                   Peignez et progressez en{" "}
                   <span className="text-[#aa8a4f]">3h</span>
                 </h3>
@@ -227,11 +265,15 @@ export default function Page() {
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
 
                 <p className="leading-relaxed text-gray-700 mb-6">
-                  Vous vivrez une vraie initiation avec suffisamment de temps
-                  pour sentir vos premiers progrès.
+                  <img
+                    src="/bullet3.svg"
+                    className="h-5 pb-1 w-auto inline saturate-150"
+                  />{" "}
+                  Vivez une vraie initiation avec suffisamment de temps pour
+                  sentir vos premiers progrès.
                 </p>
 
-                <h3 className="text-md uppercase font-medium tracking-wider text-[#002416]">
+                <h3 className="text-md uppercase font-bold tracking-wider text-[#002416]">
                   Repartez avec votre première{" "}
                   <span className="text-[#aa8a4f]">œuvre</span>
                 </h3>
@@ -239,8 +281,12 @@ export default function Page() {
                 <div className="h-px w-full bg-[#0f2d4a]/15" />
 
                 <p className="leading-relaxed text-gray-700 mb-6">
-                  Vous repartirez fier de votre réalisation en une séance, avec
-                  le plaisir d’avoir enfin commencé.
+                  <img
+                    src="/bullet3.svg"
+                    className="h-5 pb-1 w-auto inline saturate-150"
+                  />{" "}
+                  Repartez fier de votre réalisation en une séance, avec le
+                  plaisir d’avoir enfin commencé.
                 </p>
 
                 <a
@@ -280,21 +326,36 @@ export default function Page() {
                 Qu'allez-vous découvrir ?
               </h2>
 
-              <p className="mt-6 text-base font-light leading-relaxed">
-                Vous n’avez pas besoin de savoir dès maintenant quelle technique
-                vous convient le mieux.
+              <p className="mt-6 leading-relaxed text-2xl">
+                Vous n’avez pas besoin de savoir quelle technique vous convient.
               </p>
-              <p className="mt-6 text-base font-light leading-relaxed">
+              <p className="mt-6 leading-relaxed text-lg">
                 L’initiation existe justement pour vous orienter vers la
                 peinture qui vous correspond :
               </p>
 
               <ul className="mt-6 max-w-[72ch] space-y-2 text-base font-light leading-relaxed text-gray-700">
                 <li>
-                  ❈ La peinture à l’huile pour explorer une technique riche
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  La peinture à l’huile pour explorer une technique riche
                 </li>
-                <li>❈ La peinture intuitive pour exprimer votre créativité</li>
-                <li>❈ L'aquarelle pour une approche fluide et subtile</li>
+                <li>
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  La peinture intuitive pour exprimer votre créativité
+                </li>
+                <li>
+                  <img
+                    src="/bullet2.svg"
+                    className="h-6 w-auto inline saturate-150"
+                  />{" "}
+                  L'aquarelle pour une approche fluide et subtile
+                </li>
               </ul>
 
               <div className="mt-6">
@@ -323,7 +384,7 @@ export default function Page() {
 
           <div className="mt-12 flex max-w-[760px] flex-col gap-12">
             <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+              <h3 className="text-sm font-bold uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
                 1. Réservez votre créneau
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
@@ -337,7 +398,7 @@ export default function Page() {
             </article>
 
             <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+              <h3 className="text-sm font-bold uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
                 2. Venez sereinement à l’atelier
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
@@ -348,7 +409,7 @@ export default function Page() {
             </article>
 
             <article>
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+              <h3 className="text-sm font-bold uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
                 3. Vivez votre initiation
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
@@ -371,7 +432,7 @@ export default function Page() {
             </div>
 
             <div className="pt-2">
-              <h3 className="text-sm font-medium uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
+              <h3 className="text-sm font-bold uppercase tracking-[0.12em] leading-snug sm:text-[15px]">
                 Informations pratiques
               </h3>
               <div className="mt-4 h-px w-full bg-[#0f2d4a]/15" />
