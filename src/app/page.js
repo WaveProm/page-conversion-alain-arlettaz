@@ -8,6 +8,7 @@ import {
   CallToAction,
   CallToActionDetail,
   CallToActionLink,
+  CallToActionPhone,
   CallToActions,
 } from "@/components/callToAction";
 import CardMotion from "@/components/courseCard/cardMotion";
@@ -35,7 +36,7 @@ const Page = () => (
           />
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
-        <div className="relative flex min-h-[max(100svh,724px)] flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((59svh-149px)/502)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/513)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/595)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/549)))] md:min-h-svh">
+        <div className="relative flex min-h-[max(100svh,724px)] flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((59svh-207px)/502)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/513)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/595)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/549)))] md:min-h-svh">
           <div className="mb-auto grid">
             <Image
               src="/ge.svg"
@@ -89,10 +90,10 @@ const Page = () => (
             />
             <CallToAction>
               <CallToActions>
-                <CallToActionLink hero>Je veux mon cours d'essai</CallToActionLink>
-                <CallToActionLink hero secondary href="tel:0797410206">
+                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActionPhone href="tel:0797410206">
                   079 741 02 06
-                </CallToActionLink>
+                </CallToActionPhone>
               </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
@@ -215,9 +216,9 @@ const Page = () => (
               <CallToAction>
                 <CallToActions>
                   <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
-                  <CallToActionLink secondary href="tel:0797410206">
+                  <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
-                  </CallToActionLink>
+                  </CallToActionPhone>
                 </CallToActions>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
@@ -289,9 +290,9 @@ const Page = () => (
             <CallToAction>
               <CallToActions>
                 <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
-                <CallToActionLink secondary href="tel:0797410206">
+                <CallToActionPhone href="tel:0797410206">
                   079 741 02 06
-                </CallToActionLink>
+                </CallToActionPhone>
               </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
@@ -453,9 +454,9 @@ const Page = () => (
             <CallToAction>
               <CallToActions>
                 <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
-                <CallToActionLink secondary href="tel:0797410206">
+                <CallToActionPhone href="tel:0797410206">
                   079 741 02 06
-                </CallToActionLink>
+                </CallToActionPhone>
               </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
@@ -569,9 +570,9 @@ const Page = () => (
               <CallToAction>
                 <CallToActions>
                   <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
-                  <CallToActionLink secondary href="tel:0797410206">
+                  <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
-                  </CallToActionLink>
+                  </CallToActionPhone>
                 </CallToActions>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
