@@ -7,13 +7,24 @@ export const CallToAction = ({ children }) => (
   </div>
 );
 
-export const CallToActionLink = ({ hero, children }) => (
+export const CallToActions = ({ children }) => (
+  <div className="w-full max-md:@container">
+    <div className={`${styles.row} flex text-lg/[1.3]`}>{children}</div>
+  </div>
+);
+
+export const CallToActionLink = ({
+  hero = false,
+  secondary = false,
+  href = "#reservation",
+  children,
+}) => (
   <a
-    href="#reservation"
-    className={`${styles.button} inline-flex text-lg/[1.3] max-md:w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current`}
+    href={href}
+    className={`${styles.button} inline-flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${secondary ? "shrink-0 whitespace-nowrap" : "max-md:flex-1"}`}
   >
     <span
-      className={`${styles.face} ${hero ? styles.hero : styles.blue} relative flex min-h-[3.4em] flex-1 items-center justify-center overflow-hidden px-[1.9em] py-[1em] text-center text-balance max-md:px-[1em]`}
+      className={`${styles.face} ${hero === secondary ? styles.blue : styles.white} relative flex min-h-[3.4em] flex-1 items-center justify-center overflow-hidden px-[1.9em] py-[1em] text-center text-balance max-md:px-[1em]`}
     >
       <span className={styles.body} />
       <span className="relative">{children}</span>
