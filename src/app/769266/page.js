@@ -73,23 +73,21 @@ export default function Page() {
                 </p>
 
                 <div className="mt-6">
-                  <a
-                    href="#reserver"
-                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                  >
-                    Je réserve mon initiation
-                  </a>
+                  <div className="flex flex-wrap gap-2 md:gap-10">
+                    <a
+                      href="#reserver"
+                      className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                    >
+                      Je réserve mon initiation
+                    </a>
+                    <a
+                      href="tel:0797410206"
+                      className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                    >
+                      079 741 02 06
+                    </a>
+                  </div>
                 </div>
-
-                <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
-                  Vous avez des questions ? Appelez l’école au{" "}
-                  <a
-                    href="tel:0797410206"
-                    className="text-white underline underline-offset-4"
-                  >
-                    079 741 02 06
-                  </a>
-                </p>
               </div>
             </div>
           </div>
@@ -160,12 +158,20 @@ export default function Page() {
               </div>
 
               <div className="mt-7">
-                <a
-                  href="#reserver"
-                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                >
-                  Je résèrve mon initiation
-                </a>
+                <div className="flex flex-wrap gap-2 md:gap-10">
+                  <a
+                    href="#reserver"
+                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                  >
+                    Je résèrve mon initiation
+                  </a>
+                  <a
+                    href="tel:0797410206"
+                    className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
+                  >
+                    079 741 02 06
+                  </a>
+                </div>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -244,12 +250,20 @@ export default function Page() {
                   le plaisir d’avoir enfin commencé.
                 </p>
 
-                <a
-                  href="#reserver"
-                  className="w-fit inline-flex items-center justify-center border border-gold bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
-                >
-                  Je résèrve mon initiation
-                </a>
+                <div className="flex flex-wrap gap-2 md:gap-10">
+                  <a
+                    href="#reserver"
+                    className="w-fit inline-flex items-center justify-center border border-gold bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
+                  >
+                    Je résèrve mon initiation
+                  </a>
+                  <a
+                    href="tel:0797410206"
+                    className="w-fit inline-flex items-center justify-center border border-gold bg-transparent px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-[#002416] transition hover:brightness-110"
+                  >
+                    079 741 02 06
+                  </a>
+                </div>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -299,12 +313,20 @@ export default function Page() {
               </ul>
 
               <div className="mt-6">
-                <a
-                  href="#reserver"
-                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                >
-                  Je résèrve mon initiation
-                </a>
+                <div className="flex flex-wrap gap-2 md:gap-10">
+                  <a
+                    href="#reserver"
+                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                  >
+                    Je résèrve mon initiation
+                  </a>
+                  <a
+                    href="tel:0797410206"
+                    className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
+                  >
+                    079 741 02 06
+                  </a>
+                </div>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -360,12 +382,20 @@ export default function Page() {
             </article>
 
             <div className="mt-6">
-              <a
-                href="#reserver"
-                className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-              >
-                Je résèrve mon initiation
-              </a>
+              <div className="flex flex-wrap gap-2 md:gap-10">
+                <a
+                  href="#reserver"
+                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
+                >
+                  Je résèrve mon initiation
+                </a>
+                <a
+                  href="tel:0797410206"
+                  className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
+                >
+                  079 741 02 06
+                </a>
+              </div>
               <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                 • 8 personnes maximum par cours <br /> • Sans engagement
               </p>

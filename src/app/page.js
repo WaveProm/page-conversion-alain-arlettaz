@@ -8,6 +8,7 @@ import {
   CallToAction,
   CallToActionDetail,
   CallToActionLink,
+  CallToActions,
 } from "@/components/callToAction";
 import CardMotion from "@/components/courseCard/cardMotion";
 import card from "@/components/courseCard/courseCard.module.css";
@@ -34,7 +35,7 @@ const Page = () => (
           />
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/60" />
-        <div className="relative flex min-h-[max(100svh,724px)] flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((59svh-211px)/502)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((59svh-168px)/513)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((59svh-168px)/595)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((59svh-168px)/549)))] md:min-h-svh">
+        <div className="relative flex min-h-[max(100svh,724px)] flex-col justify-end gap-[calc(32*var(--hero-px))] pb-[calc(32*var(--hero-px))] [--hero-px:max(0.55px,min(1px,calc((59svh-149px)/502)))] md:gap-[calc(48*var(--hero-px))] md:pb-[calc(48*var(--hero-px))] md:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/513)))] lg:gap-[calc(64*var(--hero-px))] lg:pb-[min(6vw,calc(86*var(--hero-px)))] lg:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/595)))] min-[90rem]:[--hero-px:max(0.55px,min(1px,calc((59svh-129px)/549)))] md:min-h-svh">
           <div className="mb-auto grid">
             <Image
               src="/ge.svg"
@@ -87,18 +88,14 @@ const Page = () => (
               className="mt-[calc(16*var(--hero-px))] h-[1.2em] w-auto text-[calc(21.6*var(--hero-px))] max-md:self-center md:text-[calc(36*var(--hero-px))]"
             />
             <CallToAction>
-              <CallToActionLink hero>Je veux mon cours d'essai</CallToActionLink>
+              <CallToActions>
+                <CallToActionLink hero>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActionLink hero secondary href="tel:0797410206">
+                  079 741 02 06
+                </CallToActionLink>
+              </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
-            <p className="mt-4 text-sm font-light leading-relaxed text-white/82">
-              Vous avez des questions&nbsp;? Appelez l’école au{" "}
-              <a
-                href="tel:0797410206"
-                className="whitespace-nowrap text-white underline underline-offset-4"
-              >
-                079 741 02 06
-              </a>
-            </p>
           </div>
           <div className="px-8.75 md:pl-[min(6vw,86px)] lg:pr-[min(6vw,86px)]">
             <figure className="max-w-152 border border-white/60 bg-black/20 px-5 py-[calc(16*var(--hero-px))] text-[15px]/[1.45] backdrop-blur-md md:px-6 md:py-[calc(20*var(--hero-px))]">
@@ -216,7 +213,12 @@ const Page = () => (
                 atmosphère d’échange et de bonne humeur.
               </p>
               <CallToAction>
-                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActions>
+                  <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                  <CallToActionLink secondary href="tel:0797410206">
+                    079 741 02 06
+                  </CallToActionLink>
+                </CallToActions>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
             </div>
@@ -285,7 +287,12 @@ const Page = () => (
               simplement découvrir.
             </p>
             <CallToAction>
-              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+              <CallToActions>
+                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActionLink secondary href="tel:0797410206">
+                  079 741 02 06
+                </CallToActionLink>
+              </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
@@ -444,7 +451,12 @@ const Page = () => (
               </li>
             </ol>
             <CallToAction>
-              <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+              <CallToActions>
+                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActionLink secondary href="tel:0797410206">
+                  079 741 02 06
+                </CallToActionLink>
+              </CallToActions>
               <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
             </CallToAction>
           </SideVisualSection>
@@ -555,7 +567,12 @@ const Page = () => (
                 </div>
               </div>
               <CallToAction>
-                <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                <CallToActions>
+                  <CallToActionLink>Je veux mon cours d'essai</CallToActionLink>
+                  <CallToActionLink secondary href="tel:0797410206">
+                    079 741 02 06
+                  </CallToActionLink>
+                </CallToActions>
                 <CallToActionDetail>Tout le matériel est fourni</CallToActionDetail>
               </CallToAction>
               <h3 className="mt-8 text-table-heading font-medium tracking-[0.04em] text-ink-soft">
