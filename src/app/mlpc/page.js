@@ -1,3 +1,5 @@
+import { CallConversion } from "@/components/callConversion";
+
 export const metadata = {
   title: "Mentions légales & Politique de confidentialité",
   robots: {
@@ -779,6 +781,7 @@ export default function PageMentionsLegalesEtConfidentialite() {
           </p>
         </footer>
       </div>
+      <CallConversion />
     </main>
   );
 }

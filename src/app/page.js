@@ -3,6 +3,7 @@ import { ActionBadge } from "@/action-badge";
 import { badgeFinish } from "@/components/badgeFinish";
 import BrushCount from "@/components/brushCount/brushCount";
 import CalendarBox from "@/components/calendarBox";
+import { CallConversion } from "@/components/callConversion";
 import {
   CallToAction,
   CallToActionDetail,
@@ -900,6 +901,7 @@ const Page = () => (
       />
     </main>
     <Footer />
+    <CallConversion />
   </>
 );
 
