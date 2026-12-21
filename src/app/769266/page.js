@@ -156,7 +156,7 @@ export default function Page() {
 
               <div className="mt-7">
                 <CallToActions>
-                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionLink href="#reserver">Je réserve mon initiation</CallToActionLink>
                   <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
                   </CallToActionPhone>
@@ -240,7 +240,7 @@ export default function Page() {
                 </p>
 
                 <CallToActions>
-                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionLink href="#reserver">Je réserve mon initiation</CallToActionLink>
                   <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
                   </CallToActionPhone>
@@ -295,7 +295,7 @@ export default function Page() {
 
               <div className="mt-6">
                 <CallToActions>
-                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionLink href="#reserver">Je réserve mon initiation</CallToActionLink>
                   <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
                   </CallToActionPhone>
@@ -356,7 +356,7 @@ export default function Page() {
 
             <div className="mt-6">
               <CallToActions>
-                <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                <CallToActionLink href="#reserver">Je réserve mon initiation</CallToActionLink>
                 <CallToActionPhone href="tel:0797410206">
                   079 741 02 06
                 </CallToActionPhone>
