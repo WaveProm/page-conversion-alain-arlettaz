@@ -1,5 +1,4 @@
 import Image from "next/image";
-import styles from "./callToAction.module.css";
 
 export const CallToAction = ({ children }) => (
   <div className="mt-4 flex w-fit flex-col items-start max-md:w-full">
@@ -8,28 +7,37 @@ export const CallToAction = ({ children }) => (
 );
 
 export const CallToActions = ({ children }) => (
-  <div className="w-full max-md:@container">
-    <div className={`${styles.row} flex text-lg/[1.3]`}>{children}</div>
-  </div>
+  <div className="flex flex-wrap gap-4.5">{children}</div>
 );
 
-export const CallToActionLink = ({
-  hero = false,
-  secondary = false,
-  href = "#reservation",
-  children,
-}) => (
+const Pill = ({ href, color, icon, children }) => (
   <a
     href={href}
-    className={`${styles.button} inline-flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${secondary ? "shrink-0 whitespace-nowrap" : "max-md:flex-1"}`}
+    className={`${color} inline-flex items-baseline gap-[0.3em] rounded-full px-5.5 py-3 font-[system-ui,'Helvetica_Neue',Helvetica,Arial,sans-serif] text-[17px]/[1.1764805882] tracking-[-0.022em] whitespace-nowrap text-white focus-visible:outline-2 focus-visible:outline-offset-2`}
   >
-    <span
-      className={`${styles.face} ${hero === secondary ? styles.blue : styles.white} relative flex min-h-[3.4em] flex-1 items-center justify-center overflow-hidden px-[1.9em] py-[1em] text-center text-balance max-md:px-[1em]`}
-    >
-      <span className={styles.body} />
-      <span className="relative">{children}</span>
-    </span>
+    {icon}
+    {children}
   </a>
+);
+
+export const CallToActionLink = ({ href = "#reservation", children }) => (
+  <Pill
+    href={href}
+    color="bg-[#0071e3] focus-visible:outline-[#0071e3]"
+    icon={<Image src="/icons/calendar.svg" width={77} height={71} alt="" className="h-[0.7119em] w-auto" />}
+  >
+    {children}
+  </Pill>
+);
+
+export const CallToActionPhone = ({ href, children }) => (
+  <Pill
+    href={href}
+    color="bg-[#34c759] focus-visible:outline-[#34c759]"
+    icon={<Image src="/icons/phone.fill.svg" width={72} height={72} alt="" className="h-[0.7217em] w-auto" />}
+  >
+    {children}
+  </Pill>
 );
 
 export const CallToActionDetail = ({ children }) => (

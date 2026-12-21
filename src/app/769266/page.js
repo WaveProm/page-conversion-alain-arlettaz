@@ -1,5 +1,10 @@
 import Image from "next/image";
 import CalCalendar from "@/components/cal";
+import {
+  CallToActionLink,
+  CallToActionPhone,
+  CallToActions,
+} from "@/components/callToAction";
 import { CallConversion } from "@/components/callConversion";
 import ReviewsSection from "@/components/reviewCard";
 
@@ -73,20 +78,12 @@ export default function Page() {
                 </p>
 
                 <div className="mt-6">
-                  <div className="flex flex-wrap gap-2 md:gap-10">
-                    <a
-                      href="#reserver"
-                      className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                    >
-                      Je réserve mon initiation
-                    </a>
-                    <a
-                      href="tel:0797410206"
-                      className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                    >
+                  <CallToActions>
+                    <CallToActionLink href="#reserver">Je réserve mon initiation</CallToActionLink>
+                    <CallToActionPhone href="tel:0797410206">
                       079 741 02 06
-                    </a>
-                  </div>
+                    </CallToActionPhone>
+                  </CallToActions>
                 </div>
               </div>
             </div>
@@ -158,20 +155,12 @@ export default function Page() {
               </div>
 
               <div className="mt-7">
-                <div className="flex flex-wrap gap-2 md:gap-10">
-                  <a
-                    href="#reserver"
-                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                  >
-                    Je résèrve mon initiation
-                  </a>
-                  <a
-                    href="tel:0797410206"
-                    className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
-                  >
+                <CallToActions>
+                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
-                  </a>
-                </div>
+                  </CallToActionPhone>
+                </CallToActions>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -250,20 +239,12 @@ export default function Page() {
                   le plaisir d’avoir enfin commencé.
                 </p>
 
-                <div className="flex flex-wrap gap-2 md:gap-10">
-                  <a
-                    href="#reserver"
-                    className="w-fit inline-flex items-center justify-center border border-gold bg-[#002416] px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-white transition hover:brightness-110"
-                  >
-                    Je résèrve mon initiation
-                  </a>
-                  <a
-                    href="tel:0797410206"
-                    className="w-fit inline-flex items-center justify-center border border-gold bg-transparent px-8 py-3 uppercase text-[12px] font-medium tracking-widest text-[#002416] transition hover:brightness-110"
-                  >
+                <CallToActions>
+                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
-                  </a>
-                </div>
+                  </CallToActionPhone>
+                </CallToActions>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -313,20 +294,12 @@ export default function Page() {
               </ul>
 
               <div className="mt-6">
-                <div className="flex flex-wrap gap-2 md:gap-10">
-                  <a
-                    href="#reserver"
-                    className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                  >
-                    Je résèrve mon initiation
-                  </a>
-                  <a
-                    href="tel:0797410206"
-                    className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
-                  >
+                <CallToActions>
+                  <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                  <CallToActionPhone href="tel:0797410206">
                     079 741 02 06
-                  </a>
-                </div>
+                  </CallToActionPhone>
+                </CallToActions>
                 <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                   • 8 personnes maximum par cours <br /> • Sans engagement
                 </p>
@@ -382,20 +355,12 @@ export default function Page() {
             </article>
 
             <div className="mt-6">
-              <div className="flex flex-wrap gap-2 md:gap-10">
-                <a
-                  href="#reserver"
-                  className="inline-flex items-center justify-center border border-gold bg-[#002416] px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-white transition hover:brightness-110 "
-                >
-                  Je résèrve mon initiation
-                </a>
-                <a
-                  href="tel:0797410206"
-                  className="inline-flex items-center justify-center border border-gold bg-transparent px-6 py-3 uppercase text-[12px] font-medium tracking-[0.12em] text-[#002416] transition hover:brightness-110 "
-                >
+              <CallToActions>
+                <CallToActionLink href="#reserver">Je résèrve mon initiation</CallToActionLink>
+                <CallToActionPhone href="tel:0797410206">
                   079 741 02 06
-                </a>
-              </div>
+                </CallToActionPhone>
+              </CallToActions>
               <p className="text-sm mt-1 font-light leading-relaxed text-[#0f2d4a]">
                 • 8 personnes maximum par cours <br /> • Sans engagement
               </p>
